@@ -1,0 +1,406 @@
+/* Setup of Rod Machado's lessons: one page, three themes (body.theme-fsx / theme-fs2004 / theme-fs2002).
+   FSX: the dlgstd window and the controls of FSX\uires rebuilt in CSS (msfs/ui-prototype, validated on the original screens), the
+   states read from the bitmaps: btnstd (normal, hover, pressed, disabled), cbxarrow (normal, hover orange, pressed),
+   btncheckbox/btnradio. Hover is orange (20/11: "Manage" in Pilot Records > Photos).
+   FS2002: rebuilt from its uires (MISC.CAB of CD 1) and the author's screenshots of 6/12 (§5), at the end of this file.
+   FS2004: rebuilt from its Uires (MSGAME3.CAB of the English CD 1) and the author's screenshots of 6/12 (§5), at the end.
+   Every size is in rem: the root size follows the window, so the page is sharp and readable up to 4K. */
+
+html { font-size: clamp(12px, 0.95vw, 36px); }
+* { box-sizing: border-box; }
+body { margin: 0; height: 100vh; overflow: hidden; background: var(--desk); font-family: var(--font); color: var(--ink); }
+[hidden] { display: none !important; }
+
+/* ------------------------------------------------------------------ theme colours */
+.theme-fsx {
+  --desk: #10183f; --font: Tahoma, Verdana, "Segoe UI", sans-serif; --ink: #10204a; --ink-soft: #3c4a78; --accent: #20297b;
+  --frame: #20297b; --frame-hi: #9cbdd5; --frame-lo: #081041; --paper: #f6fff6; --side: linear-gradient(#41628b, #29416a);
+  --side-low: #dee6f6; --title-ink: #fff; --sel: #f7d98a; --group-line: #5d6f9e;
+}
+/* ------------------------------------------------------------------ the window (dlgstd) */
+.win {
+  position: absolute; inset: 0; overflow: hidden;
+  display: grid; grid-template-columns: 17rem 1fr; grid-template-rows: 4.6rem 1fr 4.8rem;
+  grid-template-areas: "title title" "side content" "bottom bottom";
+  background: var(--frame);
+  box-shadow: inset 0 0 0 .12rem var(--frame-lo), inset .16rem 0 0 color-mix(in srgb, var(--frame-hi) 30%, var(--frame));
+}
+.titlebar {
+  grid-area: title; display: flex; align-items: center; gap: 2rem; padding: 0 1.6rem;
+  background: linear-gradient(to bottom, var(--frame-hi) 0, color-mix(in srgb, var(--frame-hi) 35%, var(--frame)) .25rem, var(--frame) .5rem, var(--frame) 88%, var(--frame-lo) 100%);
+  color: var(--title-ink);
+}
+.brand { display: flex; align-items: center; gap: .6rem; font: italic 700 1.9rem/1 "Arial Narrow", Arial, sans-serif; letter-spacing: -.03em; text-shadow: 0 .08rem 0 #000; }
+.brand .sim { color: #ffd27a; }
+/* the logo of the theme's simulator, cut from its own bitmaps (FSX: uires\dlgstd.bmp of DVD 1, 6/12); on the
+   frame colour of dlgstd, so it keeps its shadows. The "FSX" lettering stays only if a logo is missing. */
+.brand .logo { display: none; align-self: center; height: 3.4rem; aspect-ratio: 205 / 52; background: left center / contain no-repeat; }
+.theme-fsx .brand .logo { display: block; background-image: url(img/logo_fsx.png); }
+.theme-fsx .brand .sim { display: none; }
+/* FS2004 (English CD 1, the first screen of its setup, SetupENU.dll): white with its shadow, taken off the sky behind it */
+.theme-fs2004 .brand .logo { display: block; aspect-ratio: 281 / 86; height: 4rem; background-image: url(img/logo_fs2004.png); }
+.theme-fs2004 .brand .sim { display: none; }
+/* FS2002 (CD 1, uires\\weltitlebanner.bmp of MISC.CAB): already cut out on its magenta key; the shadow of its splash added */
+.theme-fs2002 .brand .logo { display: block; aspect-ratio: 489 / 114; height: 3.1rem; background-image: url(img/logo_fs2002.png);
+  filter: drop-shadow(.12rem .14rem 0 rgba(0, 0, 0, .55)); }
+.theme-fs2002 .brand .sim { display: none; }
+.subtitle { margin-left: auto; font-size: 1.05rem; opacity: .85; }
+
+.side { grid-area: side; display: flex; flex-direction: column; background: var(--side-low); box-shadow: inset -.08rem 0 0 #7b9cb4; position: relative; }
+.side ol { list-style: none; margin: 0; padding: 1.4rem 0 1rem; counter-reset: step; position: relative; z-index: 1; }
+.side li { counter-increment: step; padding: .55rem 1.2rem; font: 700 1.05rem/1.3 var(--font); color: var(--accent); opacity: .55; }
+.side li::before { content: counter(step) ". "; }
+.side li.on { opacity: 1; background: linear-gradient(90deg, color-mix(in srgb, var(--sel) 80%, #fff), transparent); }
+.side li.done { opacity: .9; }
+.side li.done::after { content: " \2713"; color: #2f8a3a; }
+.side-art { flex: 1; background: var(--side); position: relative; overflow: hidden; color: #9fc2ff; }
+.side-art::before { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(to bottom, rgba(8,24,70,.30) 0 1px, rgba(255,255,255,.05) 1px 2px); }
+.side-art svg { position: absolute; left: -2rem; bottom: -2.5rem; width: 15rem; height: 19rem; opacity: .35; }
+
+.content {
+  grid-area: content; background: var(--paper); border-radius: 1.2rem 1.5rem 0 0; margin: .2rem .5rem 0 0;
+  box-shadow: inset 0 .15rem 0 #7b8394, inset 0 .22rem 0 #c5c5cd; padding: 1.8rem 2.2rem; overflow: auto;
+}
+.content h1 { margin: 0 0 .4rem; font: 700 1.7rem/1.2 var(--font); color: var(--accent); }
+.content .lead { margin: 0 0 1.4rem; font-size: 1.1rem; color: var(--ink-soft); max-width: 60rem; }
+.note { margin: .2rem 0 .8rem; font-size: .95rem; color: var(--ink-soft); }
+
+.bottom { grid-area: bottom; display: flex; align-items: stretch; gap: 1rem; padding: .35rem .5rem .45rem 1.6rem; }
+.status {
+  flex: 0 0 34rem; position: relative; background: var(--frame-lo);
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 1.6rem 100%);
+}
+.status::before { content: ""; position: absolute; inset: .08rem .08rem .08rem .16rem; background: var(--paper); clip-path: polygon(0 0, 100% 0, 100% 100%, 1.6rem 100%); }
+.status span { position: absolute; left: 2.6rem; right: 1rem; top: 50%; transform: translateY(-50%); font-size: 1rem; color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.buttons { flex: 1; display: flex; align-items: center; justify-content: flex-end; gap: .8rem; padding-right: 1.6rem;
+  border-radius: .5rem 0 1.7rem 0; background: linear-gradient(to bottom, #f6f6f6 0%, #eeeef6 15%, #dedeee 45%, #cdd5e6 70%, #b4bdde 100%); box-shadow: inset 0 1px 0 #fff; }
+
+/* ------------------------------------------------------------------ controls: FSX (btnstd, cbxarrow, btncheckbox, btnradio) */
+/* FSX btnstd.bmp, the same gradients as the command center (msfs/ui-prototype/bitmap_css.py): 1 normal, 6 under the
+   mouse (orange), 3 pressed (blue), 4 disabled */
+.btn {
+  min-width: 9.6rem; height: 2rem; padding: 0 1.1rem; font: 700 .9rem/1 var(--font); color: #10204a; letter-spacing: .02em; cursor: pointer;
+  border: 1px solid #62739c; border-bottom-color: #4a628b; border-radius: .4rem; box-shadow: 0 1px 0 #acbdc5;
+  background: linear-gradient(to bottom, #e6eef6 0%, #c5d5de 6%, #cdd5de 16%, #dedeee 21%, #eeeef6 27%, #eef6f6 33%, #deeef6 43%, #eef6f6 53%, #f6f6f6 59%, #f6fff6 70%, #f6fff6 100%);
+}
+.btn:hover { color: #2a1a00; border-color: #5a3139; border-bottom-color: #736a41; box-shadow: 0 1px 0 #c5c5c5;
+  background: linear-gradient(to bottom, #f6eeee 0%, #f6fff6 6%, #f6e6c5 16%, #eed57b 21%, #f6e69c 27%, #f6e6a4 33%, #f6eeac 38%, #f6eeb4 43%, #f6eebd 48%, #f6eec5 54%, #f6f6d5 65%, #f6eede 70%, #f6eed5 75%, #f6eec5 80%, #f6eebd 86%, #e6dea4 100%); }
+.btn:active { color: #10204a; border-color: #294aa4; border-bottom-color: #183194; box-shadow: 0 1px 0 #839cbd;
+  background: linear-gradient(to bottom, #d5e6f6 0%, #a4bdde 6%, #acc5e6 16%, #b4d5ee 21%, #bde6f6 27%, #b4eef6 33%, #c5eef6 38%, #94e6f6 43%, #a4eef6 48%, #bdeef6 54%, #eef6f6 59%, #eefff6 70%, #f6fff6 100%); }
+.btn:disabled { color: #9aa4c0; cursor: default; border-color: #c5d5e6; border-bottom-color: #bdcde6; box-shadow: 0 1px 0 #e6eeee;
+  background: linear-gradient(to bottom, #f6fff6 0%, #eeeef6 6%, #eef6f6 16%, #f6f6f6 21%, #f6fff6 33%, #f6fff6 100%); }
+.btn.primary { border-color: #a8873e; }
+
+.group { margin: 0 0 1.3rem; padding: .6rem 1.2rem 1rem; border: .12rem solid var(--group-line); border-radius: .9rem; max-width: 64rem; }
+.group legend { padding: 0 .4rem; font: 700 1rem/1 var(--font); color: var(--ink); }
+.row { display: flex; align-items: center; gap: .8rem; margin: .45rem 0; flex-wrap: wrap; }
+.row .label { width: 8.5rem; font-size: .95rem; }
+.sub { margin: .1rem 0 .6rem 2.4rem; }
+
+.text { flex: 1; min-width: 18rem; height: 1.9rem; padding: 0 .5rem; font: 1rem var(--font); color: var(--ink);
+  border: 1px solid #4a628b; background: #fff; box-shadow: inset 1px 1px 0 #b9c6e3; }
+
+.select { position: relative; display: inline-block; min-width: 14rem; }
+.select select { appearance: none; width: 100%; height: 1.9rem; padding: 0 2.4rem 0 .5rem; font: 700 .95rem var(--font); color: #10204a;
+  border: 1px solid #4a628b; background: #fff; cursor: pointer; }
+.select::after { /* cbxarrow: blue, orange under the mouse, green when pressed */
+  content: ""; position: absolute; right: 1px; top: 1px; bottom: 1px; width: 1.8rem; pointer-events: none; border-radius: 0 .35rem .35rem 0;
+  background: no-repeat center / .8rem .5rem url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 5'%3E%3Cpath d='M0 0l4 5 4-5' fill='none' stroke='%2320297b' stroke-width='1.4'/%3E%3C/svg%3E"),
+    linear-gradient(#cfe4ff, #8fb6e6 45%, #5d8fd8 55%, #a4c8f2);
+}
+.select:hover::after { background: no-repeat center / .8rem .5rem url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 5'%3E%3Cpath d='M0 0l4 5 4-5' fill='none' stroke='%23402000' stroke-width='1.4'/%3E%3C/svg%3E"), linear-gradient(#fff2d0, #f3d58c 45%, #e8b955 55%, #f6d996); }
+.select:active::after { background: no-repeat center / .8rem .5rem url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 5'%3E%3Cpath d='M0 0l4 5 4-5' fill='none' stroke='%23104010' stroke-width='1.4'/%3E%3C/svg%3E"), linear-gradient(#b6ffe4, #6fe6c2 45%, #46d49e 55%, #8cf0cc); }
+
+.radio, .check { display: flex; align-items: baseline; gap: .7rem; margin: .55rem 0; font-size: 1.05rem; cursor: pointer; }
+.radio input, .check input { appearance: none; flex: none; width: 1.15rem; height: 1.15rem; margin: 0; position: relative; top: .2rem;
+  border: 1px solid #6b7fa8; background: linear-gradient(#ffffff, #dfe6f2); cursor: pointer; }
+.radio input { border-radius: 50%; box-shadow: inset 0 0 0 .12rem #cfd8e8; }
+.radio input:checked { background: radial-gradient(circle, #10204a 0 32%, #e6eef6 36% 100%); }
+.check input:checked { background: linear-gradient(#ffffff, #dfe6f2); }
+.check input:checked::after { content: ""; position: absolute; left: .12rem; top: -.25rem; width: 1rem; height: 1.15rem;
+  background: no-repeat center / contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 13'%3E%3Cpath d='M1 7l3.5 4L11 1' fill='none' stroke='%2310204a' stroke-width='2'/%3E%3C/svg%3E"); }
+.radio:hover input, .check:hover input { border-color: #a8873e; background-color: #fff6e0; }
+.radio.off, .check.off { cursor: default; color: #9aa4c0; }
+.radio.off input { border-color: #b9c3dc; background: #f2f5fb; box-shadow: none; cursor: default; }
+.radio .path { color: var(--ink-soft); font-size: .9rem; margin-left: .3rem; }
+
+/* theme choice: the boxes */
+.boxes { display: flex; gap: 3rem; align-items: flex-end; justify-content: center; margin-top: 2.5rem; }
+.box { display: flex; flex-direction: column; align-items: center; gap: 1rem; cursor: pointer; padding: 1.2rem 1.4rem; border-radius: 1rem;
+  border: .16rem solid transparent; transition: transform .15s; }
+.box input { position: absolute; opacity: 0; pointer-events: none; }
+.box img { height: 22rem; width: auto; filter: drop-shadow(0 .6rem .9rem rgba(0,0,0,.45)); }
+.box span { font: 700 1.1rem var(--font); color: var(--accent); }
+.box:hover { transform: translateY(-.3rem); border-color: #d8b45c; background: color-mix(in srgb, #fff6e0 70%, transparent); }
+.box:has(input:checked) { border-color: #a8873e; background: linear-gradient(#fff6e0, #f3dc9c); }
+
+/* the notice on Microsoft's names, logos and boxes */
+.legal { max-width: 60rem; margin: 2.4rem auto 0; font-size: .85rem; line-height: 1.45; color: var(--ink-soft); text-align: center; }
+
+/* found installations */
+.found { margin: .4rem 0; padding: 0; list-style: none; }
+.found li { padding: .45rem 0; font-size: 1.05rem; }
+.found li b { color: var(--accent); }
+.found li small { display: block; color: var(--ink-soft); font-size: .9rem; }
+/* §7: what each edition installs */
+.found-aircraft { margin: .4rem 0 .2rem; font-size: 1.05rem; color: var(--accent); }
+.plan { margin: .3rem 0 .6rem; padding: 0; list-style: none; }
+.plan li { position: relative; padding: .3rem 0 .3rem 1.8rem; font-size: 1rem; }
+.plan li i { position: absolute; left: .2rem; top: .3rem; width: 1.2rem; font-style: normal; font-weight: 700; text-align: center; }
+.plan li span { color: var(--ink-soft); font-size: .9rem; }
+.plan li small { display: block; color: var(--ink-soft); font-size: .9rem; }
+.plan li.ok i { color: #1a8a2a; }
+.plan li.g1000 i { color: #c07000; }
+.plan li.skip i { color: #b01818; }
+.plan li.skip b { color: var(--ink-soft); }
+.theme-fs2002 .plan li small, .theme-fs2002 .plan li span { color: var(--ink-soft); }
+.theme-fs2002 .plan li.ok i { color: #2ee03a; }
+.theme-fs2002 .plan li.g1000 i { color: #f2b51c; }
+.theme-fs2002 .plan li.skip i { color: #ff8a7a; }
+
+/* progress (the orange striped bar of FSX's flight analysis slider) and log */
+.progress { height: 1.4rem; max-width: 64rem; border: 1px solid #4a628b; background: #fff; box-shadow: inset 1px 1px 0 #b9c6e3; margin: .4rem 0 1rem; }
+.progress .bar { height: 100%; width: 0; transition: width .3s;
+  background: repeating-linear-gradient(90deg, #e8a93c 0 .35rem, #f6c86a .35rem .55rem), linear-gradient(#ffd890, #d8902c); }
+.log { max-width: 64rem; height: calc(100vh - 25rem); min-height: 8rem; margin: 0; padding: .6rem .8rem; overflow: auto;
+  font: .9rem/1.45 Consolas, "Lucida Console", monospace; color: var(--ink); background: #fff; border: 1px solid #4a628b; white-space: pre-wrap; }
+.log .err { color: #a01010; }
+
+/* scrollbars like vsb*.bmp */
+::-webkit-scrollbar { width: 1rem; height: 1rem; }
+::-webkit-scrollbar-track { background: linear-gradient(90deg, #dfe6f2, #f6f9fd); }
+::-webkit-scrollbar-thumb { border: 1px solid #4a628b; border-radius: .4rem; background: linear-gradient(90deg, #e6eef6, #b4c8e6); }
+::-webkit-scrollbar-thumb:hover { background: linear-gradient(90deg, #fff2d0, #e8b955); border-color: #a8873e; }
+
+/* the end: a big green tick */
+.page.done:not([hidden]) { display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%; text-align: center; }
+.done .tick { width: 11rem; height: 11rem; margin-bottom: 1.6rem; filter: drop-shadow(0 .4rem .6rem rgba(0,0,0,.25)); }
+.done .tick circle { fill: #2f9a3c; stroke: #1d6b27; stroke-width: 4; }
+.done .tick path { fill: none; stroke: #fff; stroke-width: 11; stroke-linecap: round; stroke-linejoin: round;
+  stroke-dasharray: 100; stroke-dashoffset: 100; animation: tick .6s .2s ease-out forwards; }
+@keyframes tick { to { stroke-dashoffset: 0; } }
+.done h1 { font-size: 2.2rem; }
+.done .lead { font-size: 1.35rem; margin-bottom: 2rem; }
+
+/* dialog */
+.modal { position: fixed; inset: 0; background: rgba(8,16,65,.55); display: grid; place-items: center; }
+.dialog { width: 38rem; padding: 1.4rem 1.8rem 1.2rem; background: var(--paper); border: .25rem solid var(--frame); border-radius: 1rem; box-shadow: 0 1rem 3rem rgba(0,0,0,.5); }
+.dialog h2 { margin: 0 0 .6rem; font: 700 1.4rem var(--font); color: var(--accent); }
+.dialog p { font-size: 1.05rem; }
+.dialog .buttons { background: none; box-shadow: none; padding: 0; }
+
+/* "Check again" next to the drive: a plain link */
+button.link { border: 0; background: none; padding: 0 .3rem; font: inherit; font-size: .9rem; color: var(--accent); text-decoration: underline; cursor: pointer; }
+button.link:hover { color: #e07a10; }
+
+/* ================================================================== FS2002 (§5)
+   From uires of CD 1 (MISC.CAB) and the author's screenshots of 6/12 (Welcome, Settings - Display, Scenery Library, the
+   exit alert, a button in its three states, radio buttons, the open drop-down, a text field):
+   - the window is the city of dlgstdopaque.bmp (its frame lines and title tab removed), the pages a panel with a thin
+     cyan border and a teal tab with the title; the menu on the left in spaced capitals, the current item orange;
+   - btnstd: translucent teal with a turquoise border; under the mouse a bright cyan border with a light green line
+     outside (6th frame); pressed: darker, a green line inside and the text yellow (3rd frame); default: cyan border;
+   - fields and drop-downs (cbxfield/fldstd): teal with a light blue border; focused brighter, with a white line inside;
+     the open list dark teal, the item under the mouse dark navy; checkboxes with an X, round radio buttons in cyan;
+   - texts white, titles and highlighted words orange, values green. */
+.theme-fs2002 {
+  --desk: #1b2450; --font: Tahoma, Verdana, sans-serif; --ink: #eef4f8; --ink-soft: #b8c6de; --accent: #f2b51c;
+  --frame: #1b2450; --frame-hi: #18d8e8; --frame-lo: #0a1430; --paper: transparent; --side: none; --side-low: transparent;
+  --title-ink: #fff; --sel: #f2b51c; --group-line: rgba(24, 216, 232, .55);
+  --cyan: #18d8e8; --hot: #00fff6; --teal: rgba(8, 98, 123, .88); --teal-line: #009c9c; --field: #10525a; --field-line: #31cdf6;
+}
+.theme-fs2002 .win { background: #1b2450 url(img/bg_fs2002.jpg) center / cover no-repeat; box-shadow: none; grid-template-columns: 16rem 1fr; }
+.theme-fs2002 .titlebar { background: none; }
+.theme-fs2002 .subtitle { text-shadow: 0 1px 2px #000; }
+.theme-fs2002 .side { background: none; box-shadow: none; }
+.theme-fs2002 .side ol { padding-top: 3.4rem; }
+.theme-fs2002 .side li { padding: .75rem 1.2rem; font: 700 1rem/1.3 Verdana, Tahoma, sans-serif; letter-spacing: .22em; text-transform: uppercase;
+  color: #fff; opacity: .92; text-shadow: 0 1px 2px #000; }
+.theme-fs2002 .side li::before { content: ""; }
+.theme-fs2002 .side li.on { color: var(--accent); background: none; opacity: 1; }
+.theme-fs2002 .side li.done::after { color: #2ee03a; }
+.theme-fs2002 .side-art { display: none; }
+
+.wintab { display: none; }
+.theme-fs2002 .wintab { display: block; grid-area: content; align-self: start; justify-self: start; z-index: 1;
+  margin: .9rem 0 0 1.2rem; min-width: 34rem; padding: .25rem 1.6rem; border: 1px solid var(--cyan); border-bottom: 0; border-radius: .35rem .35rem 0 0;
+  background: rgba(24, 150, 140, .55); font: 700 .95rem/1.2 Tahoma, sans-serif; letter-spacing: .06em; text-transform: uppercase; color: var(--cyan); }
+.theme-fs2002 .content { margin: 2.45rem 1.4rem 0 0; padding: 2rem 2.4rem; border: 1px solid var(--cyan); border-radius: .5rem;
+  background: rgba(14, 24, 70, .32); box-shadow: none; }
+.theme-fs2002 .content h1 { color: var(--accent); font-family: Arial, sans-serif; text-shadow: 0 .1rem .15rem #000; }
+.theme-fs2002 .content .lead, .theme-fs2002 .content p, .theme-fs2002 .radio, .theme-fs2002 .check, .theme-fs2002 .row { text-shadow: 0 1px 2px rgba(0, 0, 0, .8); }
+
+/* the buttons of the window hang under the panel, like HELP / CANCEL / OK */
+.theme-fs2002 .bottom { padding: 0 1.4rem .9rem 16rem; align-items: flex-start; }
+.theme-fs2002 .status { flex: 1; align-self: stretch; background: none; clip-path: none; }
+.theme-fs2002 .status::before { display: none; }
+.theme-fs2002 .status span { left: 0; color: var(--ink-soft); text-shadow: 0 1px 2px #000; }
+.theme-fs2002 .buttons { flex: none; gap: .3rem; padding: 0 1.2rem 0 0; background: none; box-shadow: none; border-radius: 0; align-items: flex-start; }
+.theme-fs2002 .bottom .btn { height: 2.4rem; min-width: 9.4rem; border-top: 0; border-radius: 0 0 .6rem .6rem; text-transform: uppercase; letter-spacing: .05em;
+  background: rgba(14, 74, 102, .92); }
+
+/* btnstd */
+.theme-fs2002 .btn { height: 2.1rem; border: 1px solid var(--teal-line); border-radius: .55rem; background: var(--teal); color: #eef8f8;
+  font: 700 .92rem/1 Tahoma, sans-serif; box-shadow: none; text-shadow: 0 1px 1px #000; }
+.theme-fs2002 .btn:hover { border-color: var(--hot); background: var(--teal); color: #fff; box-shadow: inset 0 0 0 1px var(--hot), 0 0 0 1px #acEEC5; }
+.theme-fs2002 .btn:active { border-color: var(--hot); background: #104a4a; color: #f6e020; box-shadow: inset 0 0 0 .14rem #104a4a, inset 0 0 0 .21rem #2ee07a; }
+.theme-fs2002 .btn:disabled { border-color: #085a73; background: rgba(16, 57, 98, .8); color: #5f86a0; box-shadow: none; text-shadow: none; }
+.theme-fs2002 .btn.primary { border-color: var(--hot); background: rgba(16, 90, 74, .92); }
+
+/* group boxes as in Go To Airport: a square frame in thin cyan, the title in orange on its top line */
+.theme-fs2002 .group { border: 1px solid var(--group-line); border-radius: 0; background: rgba(8, 20, 60, .25); }
+.theme-fs2002 .group legend { color: var(--accent); font-size: 1rem; text-shadow: 0 1px 2px #000; }
+.theme-fs2002 .note, .theme-fs2002 .radio .path, .theme-fs2002 .found li small, .theme-fs2002 #driveInfo { color: var(--ink-soft); }
+.theme-fs2002 .found li b { color: #2ee03a; }
+
+/* fldstd / cbxfield / cbxarrow */
+.theme-fs2002 .text, .theme-fs2002 .select select { border: 1px solid var(--field-line); background: var(--field); color: #fff; box-shadow: none; font-weight: 700; }
+.theme-fs2002 .text::placeholder { color: #6fa0a8; font-weight: 400; }
+.theme-fs2002 .text:focus, .theme-fs2002 .select select:focus { outline: 0; border-color: #5aeef6; background: #087362; box-shadow: inset 0 0 0 1px #e6eeee; }
+.theme-fs2002 .text::selection { background: #18a018; color: #fff; }
+.theme-fs2002 .select select option { background: #1e4a5a; color: #fff; }
+.theme-fs2002 .select::after { border-radius: 0; border-left: 1px solid var(--field-line); background: no-repeat center / .8rem .55rem
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 5'%3E%3Cpath d='M0 0h8L4 5z' fill='%2331cdf6'/%3E%3C/svg%3E"), #10525a; }
+.theme-fs2002 .select:hover::after { background: no-repeat center / .8rem .55rem
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 5'%3E%3Cpath d='M0 0h8L4 5z' fill='%235aeef6'/%3E%3C/svg%3E"), #087362; }
+.theme-fs2002 .select:active::after { background: no-repeat center / .8rem .55rem
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 5'%3E%3Cpath d='M0 0h8L4 5z' fill='%232083ac'/%3E%3C/svg%3E"), #10395a; }
+
+/* btncheckbox (an X) and btnradio */
+.theme-fs2002 .radio input, .theme-fs2002 .check input { border: 1px solid #31acde; background: #084a73; box-shadow: none; }
+.theme-fs2002 .radio input { border-color: var(--teal-line); background: #104a6a; }
+.theme-fs2002 .radio input:checked { border-color: var(--hot); background: radial-gradient(circle, var(--hot) 0 34%, #08627b 40% 100%); box-shadow: 0 0 0 1px #08a4b4; }
+.theme-fs2002 .check input:checked { background: #084a73; }
+.theme-fs2002 .check input:checked::after { left: 0; top: 0; width: 100%; height: 100%;
+  background: no-repeat center / 80% url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M1.5 1.5l7 7M8.5 1.5l-7 7' stroke='%23084a73' stroke-width='3.2'/%3E%3Cpath d='M1.5 1.5l7 7M8.5 1.5l-7 7' stroke='%2352ffbd' stroke-width='1.6'/%3E%3C/svg%3E"); }
+.theme-fs2002 .radio:hover input, .theme-fs2002 .check:hover input { border-color: #31cdf6; background-color: #084a73; outline: 1px dashed #00c55a; outline-offset: -.3rem; }
+.theme-fs2002 .radio:hover input:checked { outline: 0; box-shadow: 0 0 0 1px #00ffa4; }
+.theme-fs2002 .radio.off, .theme-fs2002 .check.off { color: #6f86a8; }
+.theme-fs2002 .radio.off input { border-color: #085273; background: #103162; outline: 0; }
+
+/* theme boxes, notice, progress, log, scrollbars, dialog */
+.theme-fs2002 .box span { color: #fff; text-shadow: 0 1px 2px #000; }
+.theme-fs2002 .box:hover { border-color: var(--hot); background: rgba(0, 255, 246, .08); }
+.theme-fs2002 .box:has(input:checked) { border-color: var(--hot); background: rgba(8, 98, 123, .55); }
+.theme-fs2002 .legal { color: var(--ink-soft); }
+.theme-fs2002 .progress { border: 1px solid var(--field-line); background: #10395a; box-shadow: none; }
+.theme-fs2002 .progress .bar { background: repeating-linear-gradient(90deg, #31cdf6 0 .3rem, #0f7f9c .3rem .5rem); }
+.theme-fs2002 .log { border: 1px solid var(--field-line); background: rgba(16, 48, 70, .9); color: #e6f4f4; }
+.theme-fs2002 .log .err { color: #ff8a7a; }
+.theme-fs2002 ::-webkit-scrollbar-track { background: linear-gradient(90deg, transparent 45%, #31cdf6 45% 55%, transparent 55%); }
+.theme-fs2002 ::-webkit-scrollbar-thumb { border: 1px solid #31cdf6; border-radius: .2rem;
+  background: repeating-linear-gradient(to bottom, #31cdf6 0 2px, #0a3a5a 2px 4px); }
+.theme-fs2002 ::-webkit-scrollbar-thumb:hover { border-color: var(--hot); background: repeating-linear-gradient(to bottom, var(--hot) 0 2px, #0a4a5a 2px 4px); }
+.theme-fs2002 button.link { color: var(--accent); }
+.theme-fs2002 button.link:hover { color: #ffd45a; }
+.theme-fs2002 .modal { background: rgba(0, 4, 30, .55); }
+.theme-fs2002 .dialog { background: rgba(14, 28, 78, .96); border: 1px solid var(--cyan); border-radius: .6rem; color: var(--ink); }
+.theme-fs2002 .dialog h2 { color: var(--accent); }
+
+/* ================================================================== FS2004 (§5)
+   From Uires of the English CD 1 (MSGAME3.CAB) and the author's screenshots of 6/12 (Getting Started, Settings - Display,
+   Go To Airport, the Learning Center, the exit alert, a button in its states, radio buttons, the open drop-down, a text
+   field), the window of dlgstd.bmp:
+   - sky behind; on the left a lavender panel with the menu in white capitals, the current item dark navy; the pages a
+     panel with fine horizontal stripes (#bdcdde / #eef6ee) and the chart drawn faintly at the top, a black edge with a
+     grey bevel; above it the light tab with the title in spaced capitals; below, the status on a light blue band and the
+     buttons on a grey-blue tray;
+   - btnstd: grey-blue (1st frame); under the mouse nearly white with a dark navy border (6th); pressed pale cyan with
+     the text greyed (2nd, the author's screenshot); disabled grey (4th);
+   - fields white-blue with a dark navy border, the drop-down arrow black on grey-blue, the open list light with the
+     item under the mouse lighter; checkboxes with a red tick, radio buttons with a black dot;
+   - titles dark navy italic (New to Flight Simulator?), labels dark navy bold, group boxes with a thin light frame. */
+.theme-fs2004 {
+  --desk: #628bbd; --font: Verdana, Tahoma, sans-serif; --ink: #0e1e3a; --ink-soft: #3a4a66; --accent: #0e2c58;
+  --frame: #628bbd; --frame-hi: #e6eeee; --frame-lo: #000010; --paper: #e6eef2; --side: none; --side-low: transparent;
+  --title-ink: #fff; --sel: #ffffff; --group-line: #8b9cb4;
+  --edge: #000010; --navy: #00315a; --field: #eaf2fb;
+}
+.theme-fs2004 .win { background: linear-gradient(to bottom, #5a86bc 0%, #7ea4d2 35%, #a9c6e6 70%, #dbe7f2 92%, #eef2f6 100%); box-shadow: none;
+  grid-template-columns: 16rem 1fr; }
+.theme-fs2004 .titlebar { background: none; }
+.theme-fs2004 .subtitle { text-shadow: 0 1px 2px rgba(0, 0, 0, .6); }
+.theme-fs2004 .side { margin: 6rem 0 0 .5rem; border: 1px solid var(--edge); border-right: 0; border-radius: .8rem 0 0 .8rem;
+  background: linear-gradient(to bottom, #a4b4d5 0%, #a4b4d5 78%, #9cb4cd 88%, #accdee 100%);
+  box-shadow: inset 0 0 0 1px #001831, inset .2rem .2rem 0 #6a7b94; }
+.theme-fs2004 .side ol { padding-top: 1.6rem; }
+.theme-fs2004 .side li { padding: .6rem 1rem; font: 700 .92rem/1.3 Verdana, Tahoma, sans-serif; text-transform: uppercase; color: #fff; opacity: 1; }
+.theme-fs2004 .side li::before { content: ""; }
+.theme-fs2004 .side li.on { color: #00142b; background: none; }
+.theme-fs2004 .side li.done::after { color: #1d6b27; }
+.theme-fs2004 .side-art { display: none; }
+
+.theme-fs2004 .wintab { display: block; grid-area: content; align-self: start; justify-self: start; z-index: 1;
+  margin: .7rem 0 0 .9rem; min-width: 38rem; padding: .3rem 2rem .5rem; border: 1px solid var(--edge); border-bottom: 0; border-radius: .45rem .45rem 0 0;
+  background: #e6eeee; box-shadow: inset 0 1px 0 #fff; font: 700 1.05rem/1.2 Arial, sans-serif; letter-spacing: .32em; text-transform: uppercase; color: #142c44; }
+.theme-fs2004 .content { margin: 2.6rem 1.4rem 0 0; padding: 2rem 2.4rem; border: 1px solid var(--edge); border-radius: .6rem;
+  background: url(img/chart_fs2004.png) top center / 100% auto no-repeat,
+    repeating-linear-gradient(to bottom, #bdcdde 0 1px, #eef6ee 1px 2px);
+  box-shadow: inset 0 0 0 1px #001831, inset .18rem .18rem 0 #949cac, inset -.18rem -.18rem 0 #949cac; }
+.theme-fs2004 .content h1 { color: var(--accent); font: italic 700 1.8rem/1.2 Arial, sans-serif; border-bottom: 1px solid #142c44; padding-bottom: .2rem; display: inline-block; }
+.theme-fs2004 .content .lead { color: #1b2a40; }
+
+/* the status on a light blue band, the buttons on a grey-blue tray */
+.theme-fs2004 .bottom { padding: 0 1.4rem .6rem .5rem; align-items: stretch; gap: 0; }
+.theme-fs2004 .status { flex: 1; background: none; clip-path: none; border: 1px solid var(--edge); border-top: 0; border-right: 0; border-radius: 0 0 0 .8rem;
+  background: linear-gradient(#accdee, #a4cdee); }
+.theme-fs2004 .status::before { display: none; }
+.theme-fs2004 .status span { left: 1.2rem; color: #0e1e3a; }
+.theme-fs2004 .buttons { flex: none; padding: 0 1.4rem; gap: .5rem; border: 1px solid var(--edge); border-top: 0; border-radius: 0 0 .8rem 0;
+  background: linear-gradient(#9caccd, #94acc5); box-shadow: inset 0 0 0 1px #6a7b94; }
+.theme-fs2004 .bottom .btn { min-width: 9.6rem; height: 2.3rem; text-transform: uppercase; }
+
+/* btnstd */
+.theme-fs2004 .btn { height: 2.1rem; border: 1px solid #62629c; border-radius: .65rem; color: #0e1e3a; font: 700 .9rem/1 Verdana, Tahoma, sans-serif;
+  background: linear-gradient(to bottom, #9cacc5 0, #b4c5d5 .25rem, #b4c5d5 calc(100% - .25rem), #9cacc5 100%); box-shadow: 0 0 0 1px rgba(0, 16, 49, .35); }
+.theme-fs2004 .btn:hover { border-color: var(--navy); color: #0e1e3a; box-shadow: inset 0 0 0 1px #5a6294, 0 0 0 1px var(--navy);
+  background: linear-gradient(to bottom, #cddee6 0, #f6fff6 .25rem, #f6fff6 calc(100% - .25rem), #cddee6 100%); }
+.theme-fs2004 .btn:active { border-color: var(--navy); color: #8394ac; background: #c5dee6; box-shadow: inset 0 0 0 1px #5a6294, 0 0 0 1px var(--navy); }
+.theme-fs2004 .btn:disabled { border-color: #9ca4bd; color: #9aa6b8; background: #cdd5de; box-shadow: none; }
+.theme-fs2004 .btn.primary { border-color: var(--navy); }
+
+.theme-fs2004 .group { border: 1px solid #8b9cb4; border-radius: 0; box-shadow: inset 1px 1px 0 #fff, 1px 1px 0 #fff; background: rgba(238, 246, 238, .35); }
+.theme-fs2004 .group legend { color: #0e1e3a; }
+.theme-fs2004 .note, .theme-fs2004 .radio .path, .theme-fs2004 .found li small { color: var(--ink-soft); }
+.theme-fs2004 .row .label { font-weight: 700; color: #0e1e3a; }
+
+/* fldstd / cbxfield / cbxarrow */
+.theme-fs2004 .text, .theme-fs2004 .select select { border: 2px solid #142c44; background: var(--field); color: #0e1e3a; box-shadow: none; font-weight: 700; }
+.theme-fs2004 .text:focus, .theme-fs2004 .select select:focus { outline: 0; border-color: #000010; background: #f8fbff; }
+.theme-fs2004 .text::selection { background: #a8b4c8; color: #0e1e3a; }
+.theme-fs2004 .select select option { background: #d5e0ee; color: #0e1e3a; }
+.theme-fs2004 .select::after { right: 2px; top: 2px; bottom: 2px; border-radius: 0; border-left: 1px solid #142c44; background: no-repeat center / .75rem .55rem
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 5'%3E%3Cpath d='M0 0h8L4 5z' fill='%23000010'/%3E%3C/svg%3E"), linear-gradient(#d5dfee, #a4b4c5); }
+.theme-fs2004 .select:hover::after { background: no-repeat center / .75rem .55rem
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 5'%3E%3Cpath d='M0 0h8L4 5z' fill='%23000010'/%3E%3C/svg%3E"), linear-gradient(#ffffff, #cddeee); }
+.theme-fs2004 .select:active::after { background: no-repeat center / .75rem .55rem
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 5'%3E%3Cpath d='M0 0h8L4 5z' fill='%23000010'/%3E%3C/svg%3E"), #8b9cb4; }
+
+/* btncheckbox (a red tick) and btnradio (a black dot) */
+.theme-fs2004 .radio input, .theme-fs2004 .check input { border: 1px solid #142c44; background: #c5dee6; box-shadow: none; }
+.theme-fs2004 .check input { background: #eaf2fb; }
+.theme-fs2004 .radio input:checked { background: radial-gradient(circle, #000010 0 30%, #f6fff6 36% 100%); }
+.theme-fs2004 .check input:checked { background: #eaf2fb; }
+.theme-fs2004 .check input:checked::after { left: .05rem; top: -.3rem; width: 1.15rem; height: 1.3rem;
+  background: no-repeat center / contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 13'%3E%3Cpath d='M1.2 7.2l3.4 4.3L11 1' fill='none' stroke='%23e01818' stroke-width='2.3'/%3E%3C/svg%3E"); }
+.theme-fs2004 .radio:hover input, .theme-fs2004 .check:hover input { border-color: #000010; background-color: #ffffff; outline: 0; }
+.theme-fs2004 .radio:hover input:checked { background: radial-gradient(circle, #000010 0 30%, #ffffff 36% 100%); }
+.theme-fs2004 .radio.off, .theme-fs2004 .check.off { color: #8a98ae; }
+.theme-fs2004 .radio.off input { border-color: #9ca4bd; background: #cdd5de; }
+
+/* theme boxes, notice, progress (the striped beige track of the sliders), log, scrollbars, dialog (the red alert frame) */
+.theme-fs2004 .box span { color: #0e1e3a; }
+.theme-fs2004 .box:hover { border-color: var(--navy); background: rgba(246, 255, 246, .55); }
+.theme-fs2004 .box:has(input:checked) { border-color: var(--navy); background: rgba(246, 255, 246, .85); }
+.theme-fs2004 .legal { color: var(--ink-soft); }
+.theme-fs2004 .progress { border: 2px solid #142c44; background: #eaf2fb; box-shadow: none; }
+.theme-fs2004 .progress .bar { background: repeating-linear-gradient(90deg, #b8ae96 0 2px, #e4dcc8 2px 4px); }
+.theme-fs2004 .log { border: 2px solid #142c44; background: #f6fbff; color: #0e1e3a; }
+.theme-fs2004 ::-webkit-scrollbar-track { background: linear-gradient(90deg, #b6c5ca 0 40%, #5f6f7f 40% 60%, #b6c5ca 60%); }
+.theme-fs2004 ::-webkit-scrollbar-thumb { border: 1px solid #142c44; border-radius: .15rem; background: repeating-linear-gradient(to bottom, #4b6796 0 2px, #6a86b4 2px 3px); }
+.theme-fs2004 ::-webkit-scrollbar-thumb:hover { background: repeating-linear-gradient(to bottom, #5a7ab0 0 2px, #8aa6d4 2px 3px); }
+.theme-fs2004 button.link { color: #0e2c58; }
+.theme-fs2004 button.link:hover { color: #3a6ac8; }
+.theme-fs2004 .modal { background: rgba(20, 40, 80, .35); }
+.theme-fs2004 .dialog { background: #e6eeee; border: 2px solid #d01818; border-radius: .7rem; box-shadow: 0 0 0 1px #000010, inset 0 0 0 1px #000010, 0 1rem 3rem rgba(0, 0, 0, .4); }
+.theme-fs2004 .dialog h2 { color: var(--accent); }

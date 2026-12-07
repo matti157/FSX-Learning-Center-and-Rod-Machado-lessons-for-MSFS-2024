@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Test bench, not shipped: runs every Rod Machado lesson against a simple flight model with a robot student, to find
+       the points where a lesson cannot be completed (no MSFS needed). See README.md. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\RodMachado.Abl\RodMachado.Abl.csproj" />
+    <ProjectReference Include="..\..\src\RodMachado.Lessons\RodMachado.Lessons.csproj" />
+    <ProjectReference Include="..\..\src\RodMachado.FsxAssets\RodMachado.FsxAssets.csproj" />
+  </ItemGroup>
+</Project>

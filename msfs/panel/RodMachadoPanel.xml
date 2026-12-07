@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Developer-only project: compiles the toolbar panel of the command center (InGamePanels SPB) with the MSFS 2024 SDK.
+     "C:\MSFS 2024 SDK\Tools\bin\fspackagetool.exe" RodMachadoPanel.xml -nopause
+     then copy Packages\rodmachado-panel\InGamePanels\RodMachadoLessons.spb to bin\ and commit it.
+     7/12: bin\RodMachadoLessons.spb had its Name changed in place to "Learning Center" (the same text as the XML, sizes
+     fixed by hand, see msfs/tools/spb2xml.py for the format); compiling again with the SDK gives the same panel.
+     The validator reports "Empty string for 'package_order_hint'" (MISC package, as the bridge): the SPB is built anyway. -->
+<Project Version="2" Name="RodMachadoPanel" FolderName="Packages" MetadataFolderName="PackagesMetadata">
+  <OutputDirectory>.</OutputDirectory>
+  <TemporaryOutputDirectory>_PackageInt</TemporaryOutputDirectory>
+  <Packages>
+    <Package>PackageDefinitions\rodmachado-panel.xml</Package>
+  </Packages>
+</Project>

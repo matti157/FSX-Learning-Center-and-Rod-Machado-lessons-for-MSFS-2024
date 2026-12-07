@@ -1,0 +1,699 @@
+/* FSX Learning Center - command center, in the look of the simulator chosen in the setup (body.theme-fsx / theme-fs2004 /
+   theme-fs2002, /api/theme). The colours of the controls are read from the uires bitmaps of each simulator
+   (msfs/ui-prototype/bitmap_css.py: btnstd, tab, cbxarrow, lstheader, vsbthumb...) and checked on the author's screenshots
+   (msfs/ui-prototype/reference); the small pictures (drop-down arrows, slider knobs and tracks, logos, backgrounds) are
+   cut from the same bitmaps (cut_sprites.py) and served from wwwroot/img. FSX first, then FS2004 and FS2002 at the end.
+   Sizes in rem: app.js sets the root font size (13 px x scale), so the page grows with the screen in the MSFS panel
+   (Coherent GT does not scale by DPI as a browser does). No flex "gap" or "inset" (not in Coherent GT); the heights of
+   the scrolling areas are set by app.js (layout()).
+   Coherent GT has no border-image, no repeating gradients, no :has: bitmaps become gradients or small tiled pictures. */
+:root {
+  --frame: #20297b; --frame-dark: #081041; --frame-light: #4152a4;
+  --content: #f6fff6; --ink: #10204a; --ink-soft: #4a5a80;
+  --warn: #9a6a00; --err: #b0200c; --hint: #1060b0; --info: #6a7490;
+}
+* { box-sizing: border-box; }
+html { font-size: 13px; }
+html, body { margin: 0; height: 100%; overflow: hidden; }
+/* the fonts come with the page (wwwroot/fonts, DejaVu, Latin subset): the MSFS panel has neither Tahoma nor Verdana and its
+   own font has no degree sign nor accented letters. Condensed for FSX and FS2002 (Tahoma), the wide one for FS2004 (Verdana). */
+@font-face { font-family: "RML Condensed"; src: url(fonts/rml-cond.ttf); font-weight: normal; font-style: normal; }
+@font-face { font-family: "RML Condensed"; src: url(fonts/rml-cond-bold.ttf); font-weight: bold; font-style: normal; }
+@font-face { font-family: "RML Condensed"; src: url(fonts/rml-cond-italic.ttf); font-weight: normal; font-style: italic; }
+@font-face { font-family: "RML Condensed"; src: url(fonts/rml-cond-bolditalic.ttf); font-weight: bold; font-style: italic; }
+@font-face { font-family: "RML Sans"; src: url(fonts/rml-sans.ttf); font-weight: normal; font-style: normal; }
+@font-face { font-family: "RML Sans"; src: url(fonts/rml-sans-bold.ttf); font-weight: bold; font-style: normal; }
+@font-face { font-family: "RML Sans"; src: url(fonts/rml-sans-italic.ttf); font-weight: normal; font-style: italic; }
+@font-face { font-family: "RML Sans"; src: url(fonts/rml-sans-bolditalic.ttf); font-weight: bold; font-style: italic; }
+body { background: transparent; font-family: "RML Condensed", Tahoma, sans-serif; font-size: 1rem; line-height: 1.4; color: var(--ink); }
+button { font-family: inherit; }
+.hidden { display: none !important; }
+
+.win {
+  display: flex; flex-direction: column; height: 100%; padding: 0 0.46rem 0.46rem;
+  border-radius: 1.08rem; overflow: hidden; border: 1px solid var(--frame-dark);
+}
+/* The backgrounds of the big surfaces are drawn by a ::before layer (made for the transparency of step 3, removed on
+   7/12; the layers stay, opaque, with the backgrounds of the three themes and of the night). */
+.win, .titlebar, .statusbox, .tabs, .content { position: relative; z-index: 0; }
+.win::before, .titlebar::before, .statusbox::before, .tabs::before, .content::before {
+  content: ""; position: absolute; top: 0; left: 0; right: 0; bottom: 0; z-index: -1; border-radius: inherit; opacity: 1; pointer-events: none; }
+.win::before { background: var(--frame); }
+.titlebar { display: flex; align-items: center; justify-content: space-between; flex: 0 0 auto; height: 2.46rem; padding: 0 1.2rem; color: #fff;
+  margin: 0 -0.46rem; }
+.titlebar::before { background: linear-gradient(to bottom, #9cbdd5 0, #4152a4 0.23rem, #20317b 0.46rem, #20297b 0.7rem); }
+.brand { display: flex; align-items: center; font-weight: 700; font-style: italic; font-size: 1.31rem; font-family: "RML Condensed", "Arial Narrow", Arial, sans-serif; }
+/* the logo of the theme's simulator (from its disc, as in the setup) */
+.brand .logo { display: inline-block; height: 1.9rem; width: 7.5rem; margin-right: 0.62rem; background: url(img/logo_fsx.png) left center no-repeat; background-size: contain; }
+.conn { display: inline-block; width: 0.7rem; height: 0.7rem; border-radius: 50%; background: #7cf07c; }
+.conn.off { background: #f05a4a; }
+
+.statusbox::before { background: #dee6f6; }
+.statusbox { flex: 0 0 auto; border-radius: 0.62rem 0.62rem 0 0; padding: 0.46rem 0.77rem; border-bottom: 1px solid #7b9cb4; }
+.lesson { font-weight: 700; color: var(--frame); font-size: 1.08rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.chips { display: flex; flex-wrap: wrap; align-items: center; margin-top: 0.3rem; }
+.chips > * { margin-right: 0.46rem; }
+.chip { font-size: 0.85rem; padding: 0.08rem 0.54rem; border-radius: 0.7rem; background: #fff; border: 1px solid #b9c6e3; color: var(--ink-soft); }
+.chip:empty { display: none; }
+.chip.paused { background: #fbe9c3; border-color: #a8873e; color: #6a4a00; }
+.markers { display: inline-flex; }
+.mk { display: inline-block; font-weight: 700; font-size: 0.77rem; line-height: 1.23rem; font-style: normal; width: 1.23rem; text-align: center;
+  border-radius: 50%; background: #c8cfdf; color: #fff; margin-right: 0.23rem; }
+.mk.on.o { background: #2850d8; } .mk.on.m { background: #e0a000; } .mk.on.i { background: #f0f0f0; color: #333; border: 1px solid #888; }
+
+/* FSX tab.bmp: 1st frame unselected (flat #dee6ee, text blue-grey), 2nd selected (blue to white, text navy), 3rd under
+   the mouse; capitals, as REWARDS / LOGBOOK / PHOTOS in Pilot Records */
+.tabs { flex: 0 0 auto; display: flex; padding: 0.46rem 0.3rem 0; border-bottom: 1px solid #001831; }
+.tabs::before { background: var(--content); }
+.tab {
+  flex: 1 1 0; height: 1.85rem; border-radius: 0.62rem 0.62rem 0 0; border: 1px solid #00315a; border-bottom: 0; cursor: pointer; margin: 0 0.12rem -1px;
+  background: linear-gradient(to bottom, #dee6ee 0%, #e6eeee 76%, #eeeef6 82%, #f6f6f6 88%, #f6fff6 100%);
+  font-weight: 700; font-size: 0.8rem; text-transform: uppercase; color: #4a7b9c; padding: 0;
+}
+.tab { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.tab:hover { background: linear-gradient(to bottom, #eef6ee 0%, #e6f6f6 6%, #b4d5ee 12%, #94c5de 18%, #b4cde6 24%, #d5dee6 29%, #d5e6ee 35%, #deeeee 47%, #e6f6f6 53%, #f6f6f6 65%, #f6fff6 71%); color: #31416a; }
+.tab.on { border-color: #001831; color: #10204a; height: 1.92rem;
+  background: linear-gradient(to bottom, #6a73b4 0%, #f6fff6 6%, #b4cdde 12%, #8ba4cd 18%, #9cb4cd 24%, #a4c5de 29%, #acd5de 35%, #acdee6 41%, #b4dee6 53%, #c5e6ee 59%, #d5e6ee 65%, #deeeee 71%, #e6eef6 76%, #eef6f6 82%, #f6f6f6 88%, #f6fff6 94%); }
+
+.content { flex: 1 1 auto; border-radius: 0 0 0.77rem 0.77rem; overflow: hidden; }
+.content::before { background: var(--content); }
+.pane { display: none; padding: 0.62rem 0.77rem; overflow: hidden; }
+.pane.on { display: block; }
+#tab-commands.on, #tab-fsxdiff.on, #tab-progress.on { overflow-y: auto; }
+/* FSX group box: thin navy frame, rounded, the title sitting on the top edge (FSX Settings > Sound, Pilot Records) */
+.group { position: relative; border: 1px solid #3b4a8c; border-radius: 0.77rem; margin: 1.05rem 0 0.62rem; padding: 0.95rem 0.77rem 0.3rem; }
+.group:first-child { margin-top: 0.62rem; }
+.gtitle { position: absolute; top: -0.72rem; left: 0.77rem; padding: 0 0.38rem; background: var(--content);
+  font-weight: 700; font-size: 0.95rem; color: #10204a; white-space: nowrap; }
+.group.cur { border-color: #a8873e; }
+.group.cur > .gtitle { color: #6a4a00; }
+.hint.value { min-width: 2.8rem; text-align: center; margin: 0 0.62rem 0.46rem 0; }
+
+/* FSX grid (Pilot Records > Logbook): navy frame and column lines, peach column headers, white rows */
+/* FSX grids (Pilot Records, lists): background RGB 255,255,246, not white (7/12) */
+.grid { border: 1px solid #20297b; background: #fffff6; margin: 0.15rem 0 0.62rem; }
+.grow { display: flex; border-top: 1px solid #d6dcec; }
+.grow:first-child { border-top: 0; }
+.grow.gh { border-bottom: 1px solid #20297b; }
+.gc { padding: 0.15rem 0.46rem; font-size: 0.92rem; }
+.gc + .gc { border-left: 1px solid #20297b; }
+.gc.w { flex: 0 0 40%; color: var(--ink); }
+.gc.n { flex: 1 1 0; color: var(--hint); }
+/* lstheader.bmp: cream with a brown line at the top and a blue-grey one at the bottom (Logbook: Date, Time, Aircraft...) */
+.gh .gc { font-weight: 700; color: #10204a; font-size: 0.85rem; padding: 0.1rem 0.46rem;
+  background: linear-gradient(to bottom, #996f45 0%, #cdb79b 6%, #fffff4 12%, #fefdf2 22%, #f3edde 30%, #efe7d6 36%, #f3edde 78%, #ece4dc 88%, #8489a6 95%, #303868 100%); }
+.grow.none .gc { color: var(--ink-soft); font-style: italic; }
+/* Progression tab: the phases of the lesson in an FSX grid, the current one in gold, the past ones greyed */
+.gc.pn { flex: 0 0 2.2rem; text-align: right; color: var(--ink-soft); }
+.gc.pt { flex: 0 0 24%; font-weight: 700; color: var(--frame); }
+.gc.pr { flex: 1 1 0; color: var(--ink); font-size: 0.85rem; }
+.gc.pa { flex: 0 0 8rem; text-align: center; font-size: 0.85rem; }
+.gc.pa .btn { margin: 0.1rem 0; white-space: nowrap; }
+.gc.pr div { margin: 0.05rem 0; }
+.gc.pr .clip { color: var(--ink-soft); font-size: 0.77rem; margin-right: 0.3rem; }
+.grow.past .gc { color: #9aa4c0; }
+.gc.pr div.saying { font-weight: 700; color: #10204a; background: #f3dc9e; border-radius: 0.23rem; padding: 0 0.2rem; }
+.gc.pr div.lastinstr { margin-top: 0.3rem; color: var(--hint); }
+.gc.pa div { margin: 0.1rem 0; }
+.grow.past .gc.pr .clip { color: #b9c3dc; }
+.grow.cur { background: #fbefd2; box-shadow: inset 0.23rem 0 0 #a8873e; }
+.grow.cur .gc.pa { color: #6a4a00; font-weight: 700; }
+.dfintro { margin: 0.2rem 0 0.4rem; color: var(--ink-soft); font-size: 0.85rem; }
+/* lesson charts (§6): cards of the list, and the chart moved by dragging */
+.chartindex { overflow-y: auto; margin-top: 0.31rem; }
+.chartcards { display: flex; flex-wrap: wrap; margin: 0.15rem 0 0.31rem; }
+.chartcard { display: block; width: 9.2rem; margin: 0 0.62rem 0.62rem 0; padding: 0.31rem; border: 1px solid #20297b; background: #fff; cursor: pointer;
+  text-align: center; font: inherit; color: var(--ink); }
+.chartcard:hover { border-color: #e48a00; }
+.chartthumb { display: block; width: 8.6rem; height: 11.5rem; overflow: hidden; margin: 0 auto 0.23rem; background: #fff; }
+.chartthumb img { display: block; width: 100%; }
+.chartcap { display: block; font-size: 0.8rem; line-height: 1.15; }
+.chartname { flex: 1 1 auto; margin-left: 0.46rem; font-size: 0.85rem; font-weight: 700; color: var(--frame); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.chartview { margin-top: 0.31rem; overflow: auto; border: 1px solid #b9c6e3; background: #fff; cursor: move; }
+.chartview img { display: block; }
+.theme-fs2004 .chartcard { border-color: #00315a; background: #f4f8fc; }
+.theme-fs2004 .chartcard:hover { border-color: #fff; }
+.theme-fs2004 .chartname { color: #0e2c58; }
+.theme-fs2004 .chartview { border-color: #142c44; }
+.theme-fs2002 .chartcard { border-color: #31cdf6; background: rgba(32, 74, 98, .92); color: #eef4f8; }
+.theme-fs2002 .chartcard:hover { border-color: #fff; }
+.theme-fs2002 .chartname { color: #f2b51c; }
+.theme-fs2002 .chartview { border-color: #31cdf6; }
+.dflesson { margin: 0.46rem 0 0.15rem; font-size: 0.95rem; font-weight: 700; color: var(--frame); }
+.pane h3 { margin: 0.77rem 0 0.46rem; font-size: 1rem; color: var(--frame); }
+.pane h3:first-child { margin-top: 0.15rem; }
+.row { display: flex; flex-wrap: wrap; align-items: center; }
+.row > * { margin: 0 0.62rem 0.46rem 0; }
+.hint { margin: 0.3rem 0 0; font-size: 0.85rem; color: var(--ink-soft); }
+
+/* ------------------------------------------------------------------ messages */
+/* the newest lesson message, during the flight: a box in the style of the FSX buttons, coloured by its level */
+.lastmsg {
+  margin-bottom: 0.62rem; padding: 0.62rem 0.92rem; border-radius: 0.62rem; font-size: 1.15rem; font-weight: 700; color: #10204a;
+  border: 1px solid #2d5fae;
+  background: linear-gradient(to bottom, #ffffff 0%, #eaf5ff 40%, #b9dcfa 52%, #d9ecfd 100%);
+  box-shadow: inset 0 1px 0 #fff, 0 1px 0 rgba(8,16,65,.35);
+}
+.lastmsg .lvl { display: block; font-size: 0.77rem; font-weight: 700; color: #3a5a90; text-transform: uppercase; margin-bottom: 0.15rem; }
+.lastmsg.l1 { border-color: #a8873e; color: #4a3200; background: linear-gradient(to bottom, #fffdf3 0%, #fff3cf 40%, #f2d27c 52%, #fae6ac 100%); }
+.lastmsg.l1 .lvl { color: #8a6400; }
+.lastmsg.l2 { border-color: #a03020; color: #5a0e04; background: linear-gradient(to bottom, #fff6f4 0%, #ffe0da 40%, #f2a08e 52%, #f9c6bb 100%); }
+.lastmsg.l2 .lvl { color: #a02010; }
+
+.messages { overflow-y: scroll; padding-right: 0.3rem; }
+.msg { padding: 0.23rem 0; border-bottom: 1px dotted #d4dde8; }
+.msg .time { color: #9aa4c0; font-size: 0.85rem; margin-right: 0.46rem; }
+.msg.l1 { color: var(--warn); }
+.msg.l2 { color: var(--err); font-weight: 700; }
+.msg.hint { color: var(--hint); font-weight: 700; }
+.msg.info { color: var(--info); font-style: italic; }
+.followbar { padding-top: 0.3rem; }
+.followbar .tb + .tb { margin-left: 0.23rem; }
+/* vsbtrack.bmp / vsbthumb.bmp (1st frame; 2nd blue under the mouse) */
+::-webkit-scrollbar { width: 0.92rem; height: 0.92rem; }
+::-webkit-scrollbar-track { background: linear-gradient(to right, #738ba4 0%, #cdcdcd 8%, #d5d5d5 25%, #dedede 33%, #e6e6e6 55%, #eeeeee 67%, #f6f6f6 80%, #f6f6f6 92%, #8ba4bd 100%); }
+::-webkit-scrollbar-thumb { border: 1px solid #5a6273; border-radius: 0.3rem;
+  background: linear-gradient(to right, #b4bdc5 0%, #eeeef6 9%, #d5dee6 18%, #bdc5de 27%, #a4b4cd 36%, #7b8bb4 45%, #8ba4bd 55%, #bdd5de 64%, #cddee6 73%, #d5eeee 82%, #e6f6f6 91%, #a4b4bd 100%); }
+::-webkit-scrollbar-thumb:hover { border-color: #31399c; background: linear-gradient(to right, #418be6 0%, #d5e6f6 20%, #9cc2ee 50%, #6a9ce6 80%, #397bcd 100%); }
+
+/* ------------------------------------------------------------------ buttons */
+/* FSX btnstd.bmp, 6 frames: 1 normal (a darker band at the top, white below), 6 under the mouse (orange, the author's
+   screenshot of "Manage"), 3 pressed (blue), 4 disabled; a selected button (difficulty, toggles) stays pressed (3) */
+.btn {
+  min-width: 7rem; height: 2rem; padding: 0 0.92rem; cursor: pointer;
+  font-weight: 700; font-size: 0.85rem; color: #10204a;
+  border: 1px solid #62739c; border-bottom-color: #4a628b; border-radius: 0.38rem; box-shadow: 0 1px 0 #acbdc5;
+  background: linear-gradient(to bottom, #e6eef6 0%, #c5d5de 6%, #cdd5de 16%, #dedeee 21%, #eeeef6 27%, #eef6f6 33%, #deeef6 43%, #eef6f6 53%, #f6f6f6 59%, #f6fff6 70%, #f6fff6 100%);
+}
+.btn:hover { color: #2a1a00; border-color: #5a3139; border-bottom-color: #736a41; box-shadow: 0 1px 0 #c5c5c5;
+  background: linear-gradient(to bottom, #f6eeee 0%, #f6fff6 6%, #f6e6c5 16%, #eed57b 21%, #f6e69c 27%, #f6e6a4 33%, #f6eeac 38%, #f6eeb4 43%, #f6eebd 48%, #f6eec5 54%, #f6f6d5 65%, #f6eede 70%, #f6eed5 75%, #f6eec5 80%, #f6eebd 86%, #e6dea4 100%); }
+.btn:active, .btn.selected { color: #10204a; border-color: #294aa4; border-bottom-color: #183194; box-shadow: 0 1px 0 #839cbd;
+  background: linear-gradient(to bottom, #d5e6f6 0%, #a4bdde 6%, #acc5e6 16%, #b4d5ee 21%, #bde6f6 27%, #b4eef6 33%, #c5eef6 38%, #94e6f6 43%, #a4eef6 48%, #bdeef6 54%, #eef6f6 59%, #eefff6 70%, #f6fff6 100%); }
+.btn.disabled, .btn.disabled:hover { color: #9aa4c0; cursor: default; border-color: #c5d5e6; border-bottom-color: #bdcde6; box-shadow: 0 1px 0 #e6eeee;
+  background: linear-gradient(to bottom, #f6fff6 0%, #eeeef6 6%, #eef6f6 16%, #f6f6f6 21%, #f6fff6 33%, #f6fff6 100%); }
+/* Restart (amber) and End lesson (red): coloured buttons, not only coloured text (22/11) */
+/* "Fly this lesson" (FSX btnFLYNOW): green, two-colour gradient like Restart / End lesson */
+body .btn.fly { color: #fff; font-weight: bold; margin-left: auto; background: linear-gradient(to bottom, #b9f0a8 0%, #5fc444 40%, #3a9a22 52%, #57b83c 100%); border-color: #2a6e18; text-shadow: 0 1px 0 #1f5212; }
+body .btn.fly:hover { background: linear-gradient(to bottom, #c8f5ba 0%, #6fd254 40%, #44aa2a 52%, #64c748 100%); }
+body .btn.fly:active { background: linear-gradient(to bottom, #4f9e38 0%, #3a8a22 40%, #2e7a18 52%, #3f8f28 100%); }
+.flynote { margin: 4px 0 6px; padding: 6px 10px; border: 1px solid #a8731c; border-radius: 4px; background: #fff4dc; color: #3a2400; }
+body .btn.restart { color: #3a2400; background: linear-gradient(to bottom, #fff4dc 0%, #fbd98f 40%, #f0b23e 52%, #f7cd74 100%); border-color: #a8731c; }
+body .btn.restart:hover { background: linear-gradient(to bottom, #fff0cc 0%, #f8cc6a 40%, #e79d1c 52%, #f1bb4c 100%); }
+body .btn.restart:active { background: linear-gradient(to bottom, #f4d48a 0%, #e9a531 40%, #d68a10 52%, #e7a53a 100%); }
+body .btn.danger { color: #ffffff; background: linear-gradient(to bottom, #f6b2a6 0%, #e0705c 40%, #c8432c 52%, #d9614b 100%); border-color: #8a1a0a; text-shadow: 0 1px 0 #7a1608; }
+body .btn.danger:hover { background: linear-gradient(to bottom, #f9c2b7 0%, #e8806b 40%, #d24c33 52%, #e06e57 100%); }
+body .btn.danger:active { background: linear-gradient(to bottom, #d9614b 0%, #c23d27 40%, #a92f1b 52%, #bc432d 100%); }
+body .btn.restart.disabled, body .btn.danger.disabled { color: #9aa4c0; text-shadow: none; background: linear-gradient(#ffffff, #f2f5fb); border-color: #b9c3dc; }
+.btn.small { min-width: 2.6rem; padding: 0 0.6rem; }
+
+/* toolbar buttons with SVG icons (the fonts of Coherent GT have no ⏪ ▶ ⌖ glyphs) */
+/* toolbar buttons (Flight Analysis toolbar and player): small btnstd, same frames; a toggle that is on stays pressed */
+.tb { display: inline-block; vertical-align: middle; min-width: 2.15rem; height: 1.85rem; padding: 0 0.38rem; cursor: pointer; font-weight: 700; font-size: 0.92rem;
+  color: #10204a; border: 1px solid #62739c; border-bottom-color: #4a628b; border-radius: 0.3rem; margin-right: 0.23rem; box-shadow: 0 1px 0 #acbdc5;
+  background: linear-gradient(to bottom, #e6eef6 0%, #c5d5de 6%, #cdd5de 16%, #dedeee 21%, #eeeef6 27%, #eef6f6 33%, #deeef6 43%, #eef6f6 53%, #f6f6f6 59%, #f6fff6 70%, #f6fff6 100%); }
+.tb:hover { color: #2a1a00; border-color: #5a3139; border-bottom-color: #736a41;
+  background: linear-gradient(to bottom, #f6eeee 0%, #f6fff6 6%, #f6e6c5 16%, #eed57b 21%, #f6e69c 27%, #f6eeb4 43%, #f6eec5 54%, #f6f6d5 65%, #f6eec5 80%, #e6dea4 100%); }
+.tb:active, .tb.tog.on, .tb.on { color: #10204a; border-color: #294aa4; border-bottom-color: #183194;
+  background: linear-gradient(to bottom, #d5e6f6 0%, #a4bdde 6%, #acc5e6 16%, #b4d5ee 21%, #bde6f6 27%, #b4eef6 33%, #c5eef6 38%, #94e6f6 43%, #a4eef6 48%, #bdeef6 54%, #eef6f6 59%, #f6fff6 100%); }
+.tb svg { width: 1.15rem; height: 1.15rem; vertical-align: middle; }
+.tb.tog { color: #9aa4c0; }
+.tb.disabled, .tb.disabled:hover { color: #9aa4c0; cursor: default; border-color: #c5d5e6; border-bottom-color: #bdcde6;
+  background: linear-gradient(to bottom, #f6fff6 0%, #eeeef6 6%, #f6f6f6 21%, #f6fff6 33%); }
+
+/* ------------------------------------------------------------------ summary at the end of the lesson (unchanged look) */
+.summary { margin-bottom: 0.62rem; padding: 0.62rem 0.77rem; border-radius: 0.77rem; overflow-y: auto;
+  border: 1px solid #b9c6e3; background: linear-gradient(#ffffff, #eef3fa 60%, #dfe8f6); }
+.summary h4 { margin: 0 0 0.15rem; font-size: 1.15rem; color: var(--frame); }
+.summary.ok h4 { color: #1d7a2a; } .summary.bad h4 { color: var(--err); }
+.summary .meta { font-size: 0.85rem; color: var(--ink-soft); margin-bottom: 0.46rem; }
+.summary ul { margin: 0.3rem 0 0.46rem 1.23rem; padding: 0; }
+.summary blockquote { margin: 0.3rem 0; padding-left: 0.62rem; border-left: 0.23rem solid #8e9fd1; font-style: italic; }
+.summary .count { display: inline-block; min-width: 1.85rem; font-weight: 700; color: var(--warn); }
+.summary .close { float: right; min-width: 0; }
+
+.doc { display: block; width: 100%; border: 1px solid #b9c6e3; border-radius: 0.46rem; background: #fff; }
+
+/* ------------------------------------------------------------------ flight analysis (FSX "Flight Analysis") */
+.antools, .anplay, .anhead { display: flex; align-items: center; }
+.antools { flex-wrap: wrap; margin-bottom: 0.3rem; }
+.antools .sep { width: 0.62rem; }
+.anhead { margin-bottom: 0.3rem; position: relative; }
+.antitle { flex: 1 1 auto; font-size: 0.85rem; font-weight: 700; color: var(--frame); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-left: 0.46rem; }
+.anbody { display: flex; }
+.anstats { font-size: 0.85rem; color: var(--ink-soft); margin: -0.1rem 0 0.3rem 0.15rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.aninfo { margin: 0 0.46rem 0 0; width: 8.3rem; flex: 0 0 auto; font-size: 0.85rem; overflow: hidden; }
+.aninfo dt { color: var(--ink-soft); margin-top: 0.46rem; }
+.aninfo dd { margin: 0; font-weight: 700; color: var(--ink); white-space: nowrap; font-size: 1rem; }
+.anmap { display: block; background: #d9e3c6; border: 1px solid #8e9fd1; cursor: grab; }
+.anprofile { display: block; background: #fff; border: 1px solid #8e9fd1; cursor: pointer; margin-top: 0.3rem; }
+.anplay { margin-top: 0.3rem; }
+.slider { flex: 1 1 auto; height: 1.4rem; position: relative; margin: 0 0.46rem; cursor: pointer; }
+/* the playback slider of FSX Flight Analysis: a grey bar edged in blue-grey, filled with orange and grey columns up to
+   the knob (sldthumb.bmp, a blue upright pill; 2nd frame under the mouse) */
+.slider .track { position: absolute; left: 0; right: 0; top: 0.35rem; height: 0.85rem; background: #cecece; border-top: 1px solid #5a6b94; border-bottom: 1px solid #6b7b8c; }
+.slider .fill { position: absolute; left: 0; top: 0.62rem; height: 0.55rem; background: url(img/fsx_sldfill.png) left top repeat; background-size: 0.3rem 100%; }
+.slider .knob { position: absolute; top: 0; width: 0.85rem; height: 1.55rem; margin-left: -0.42rem; background: url(img/fsx_sldthumb_1.png) center no-repeat; background-size: 100% 100%; }
+.slider:hover .knob { background-image: url(img/fsx_sldthumb_2.png); }
+
+/* drop-down list of flights (Coherent GT has no native <select> pop-up) */
+.dd { position: relative; flex: 0 0 auto; max-width: 55%; }
+/* FSX combo box: the white cbxfield with a navy edge and the cbxarrow (blue; orange under the mouse; green pressed) */
+.dd > .tb { position: relative; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 700; text-align: left;
+  padding: 0 2.1rem 0 0.38rem; border-radius: 0; border: 1px solid #20297b; box-shadow: inset 1px 1px 0 #b4c5de; background: #fff; color: #10204a; }
+.dd > .tb:hover, .dd > .tb:active { background: #fff; color: #10204a; border-color: #20297b; }
+.dd > .tb:after { content: ""; position: absolute; right: 0; top: 0; bottom: 0; width: 1.77rem; background: url(img/fsx_cbxarrow_1.png) center no-repeat; background-size: 100% 100%; }
+.dd > .tb:hover:after { background-image: url(img/fsx_cbxarrow_2.png); }
+.dd > .tb:active:after { background-image: url(img/fsx_cbxarrow_3.png); }
+.ddlist { position: absolute; left: 0; top: 1.95rem; z-index: 10; min-width: 24rem; max-height: 20rem; overflow-y: auto;
+  background: #fff; border: 1px solid #20297b; box-shadow: 0 0.2rem 0.6rem rgba(8,16,65,.35); }
+.ddlist div { padding: 0.23rem 0.46rem; font-size: 0.92rem; font-weight: 700; color: #10204a; cursor: pointer; white-space: nowrap; }
+.ddlist div:hover, .ddlist div.on { background: #c6d8f0; }
+
+.narrow .anbody { flex-direction: column; }
+.narrow .aninfo { width: auto; margin: 0 0 0.3rem 0; }
+.narrow .aninfo dt, .narrow .aninfo dd { display: inline; margin: 0 0.3rem 0 0; }
+
+.anmap .grid line { stroke: #9fb08f; stroke-width: .6; }
+.anmap .lbl { font-family: "RML Condensed", Tahoma, sans-serif; paint-order: stroke; stroke: #eef3e4; stroke-width: 3px; }
+.anmap .rwy { stroke: #3c3c46; stroke-linecap: butt; }
+.anmap .apt { fill: none; stroke: #b0108c; stroke-width: 1.2; }
+.anmap .vor { fill: none; stroke: #1d6f7d; stroke-width: 1.5; }
+.anmap .vordot { fill: #1d6f7d; }
+.anmap .ndb { fill: none; stroke: #8b2252; stroke-width: 1.4; stroke-dasharray: 1.5 2; }
+.anmap .ndbdot { fill: #8b2252; }
+.anmap .ils { fill: rgba(176,16,140,.06); stroke: #b0108c; stroke-width: 1; }
+.anmap .ils.used { fill: rgba(176,16,140,.16); stroke-width: 1.6; }
+.anmap .ilsc { stroke: #b0108c; stroke-width: 1; stroke-dasharray: 5 3; }
+.anmap .path { fill: none; stroke: #e01818; stroke-width: 2; stroke-linejoin: round; }
+.anmap .start { fill: none; stroke: #202020; stroke-width: 2; }
+.anmap .plane { fill: #111; stroke: #fff; stroke-width: .8; }
+.anmap .osm { font-family: "RML Condensed", Tahoma, sans-serif; fill: #333; paint-order: stroke; stroke: rgba(255,255,255,.85); stroke-width: 3px; }
+.anprofile .pgrid line { stroke: #d4dbe8; stroke-width: 1; }
+.anprofile .plbl { font-family: "RML Condensed", Tahoma, sans-serif; fill: #4a5a80; }
+.anprofile .ilslbl { fill: #b0108c; font-weight: 700; }
+.anprofile .ground { fill: none; stroke: #d08020; stroke-width: 1.5; }
+.anprofile .palt { fill: none; stroke: #e01818; stroke-width: 2; stroke-linejoin: round; }
+.anprofile .cone { fill: rgba(176,16,140,.15); stroke: #b0108c; stroke-width: 1; }
+.anprofile .conec { fill: none; stroke: #b0108c; stroke-width: 1; stroke-dasharray: 4 3; }
+.anprofile .cursor { fill: #ff1493; opacity: .85; }
+
+/* size buttons: reduce and enlarge in two colours (text, documentation, map zoom) */
+body .btn.minus, body .tb.minus { background: linear-gradient(to bottom, #ffffff 0%, #e6f0ff 40%, #a9c6ef 52%, #d2e2f8 100%); border-color: #3a62a8; }
+body .btn.plus, body .tb.plus { background: linear-gradient(to bottom, #ffffff 0%, #e9f8e6 40%, #9fd394 52%, #cdebc6 100%); border-color: #3d8a32; }
+body .btn.minus:hover, body .tb.minus:hover { background: linear-gradient(to bottom, #f4f9ff, #8fb6ea); }
+body .btn.plus:hover, body .tb.plus:hover { background: linear-gradient(to bottom, #f6fff4, #86c879); }
+#docbar svg { width: 1rem; height: 1rem; vertical-align: middle; }
+/* map: OpenStreetMap tiles as HTML images under the SVG drawing (SVG <image> does not show in Coherent GT) */
+.mapwrap { position: relative; overflow: hidden; background: #d9e3c6; border: 1px solid #8e9fd1; }
+.mapwrap .tiles { position: absolute; left: 0; top: 0; right: 0; bottom: 0; overflow: hidden; }
+.mapwrap .tiles img { position: absolute; opacity: .92; }
+.mapwrap .anmap { position: absolute; left: 0; top: 0; background: transparent; border: 0; }
+
+
+/* ================================================================== FS2004 (§5)
+   Uires of the English CD 1 (MSGAME3.CAB) and the author's screenshots of 6/12 (msfs/ui-prototype/reference/fs2004): the
+   window of dlgstd.bmp (sky, a lavender side panel, pages with fine horizontal stripes and the chart drawn faintly at the
+   top, black edges), btnstd (1 normal grey-blue, 6 under the mouse nearly white with a navy edge, 2 pressed pale cyan,
+   4 disabled, 3 selected), tab (light blue-grey, the selected one nearly white), lstheader (beige), cbxarrow (a black
+   triangle on grey-blue), the beige striped slider of Settings - Display, checkboxes with a red tick. */
+.theme-fs2004 { --frame: #a4b4d5; --frame-dark: #000010; --content: #e6eef2; --ink: #0e1e3a; --ink-soft: #3a4a66;
+  --warn: #8a5a00; --err: #b0200c; --hint: #0e4ea0; --info: #5a6a88; }
+body.theme-fs2004 { font-family: "RML Sans", Verdana, sans-serif; }
+.theme-fs2004 .win { border: 1px solid #000010; }
+.theme-fs2004 .win::before { background: linear-gradient(to bottom, #5a86bc 0%, #7ea4d2 40%, #a9c6e6 75%, #dbe7f2 100%); }
+.theme-fs2004 .titlebar { text-shadow: 0 1px 2px rgba(0, 0, 0, .6); }
+.theme-fs2004 .titlebar::before { background: none; }
+.theme-fs2004 .brand .logo { width: 6.4rem; height: 2.15rem; background-image: url(img/logo_fs2004.png); }
+.theme-fs2004 .statusbox { border: 1px solid #000010; border-bottom: 0; }
+.theme-fs2004 .statusbox::before { background: linear-gradient(to bottom, #a4b4d5 0%, #a4b4d5 70%, #accdee 100%); }
+.theme-fs2004 .lesson { color: #00142b; }
+.theme-fs2004 .chip { background: #eaf2fb; border-color: #142c44; color: #0e1e3a; border-radius: 0.3rem; }
+.theme-fs2004 .tabs { border-left: 1px solid #000010; border-right: 1px solid #000010; border-bottom-color: #00315a; }
+.theme-fs2004 .tabs::before { background: url(img/fs2004_stripes.png) left top repeat; }
+.theme-fs2004 .tab { border-color: #00315a; border-radius: 0.62rem 0.62rem 0 0; color: #5a768c; font-family: "RML Sans", Verdana, sans-serif;
+  background: linear-gradient(to bottom, #dee6ee 0%, #dee6ee 80%, #c8d2dc 100%); }
+.theme-fs2004 .tab:hover { color: #31416a; background: linear-gradient(to bottom, #f6fff6 0%, #acb4c5 8%, #f6fff6 16%, #f6fff6 100%); }
+.theme-fs2004 .tab.on { color: #0e1e3a; border-color: #001831; background: #eef6f6; }
+.theme-fs2004 .content { border: 1px solid #000010; border-top: 0; border-radius: 0 0 0.62rem 0.62rem; }
+.theme-fs2004 .content::before {
+  background: url(img/chart_fs2004.png) center top no-repeat, url(img/fs2004_stripes.png) left top repeat; background-size: 100% auto, 2px 2px; }
+.theme-fs2004 .group { border: 1px solid #8b9cb4; border-radius: 0; box-shadow: inset 1px 1px 0 #fff, 1px 1px 0 #fff; }
+.theme-fs2004 .gtitle { background: #e6eef2; color: #0e1e3a; }
+.theme-fs2004 .group.cur { border-color: #00315a; }
+.theme-fs2004 .group.cur > .gtitle { color: #00315a; }
+/* grid of Go To Airport: beige headers edged in navy, the selected row white with a black frame */
+.theme-fs2004 .grid { border: 1px solid #00315a; background: #f4f8fc; }
+.theme-fs2004 .grow { border-top-color: #d4dde8; }
+.theme-fs2004 .grow.gh { border-bottom-color: #00355c; }
+.theme-fs2004 .gc + .gc { border-left-color: #00315a; }
+.theme-fs2004 .grow.gh .gc { color: #0e1e3a; background: linear-gradient(to bottom, #e0eeee 0%, #eae0d2 12%, #ebe8d9 60%, #e2dccc 100%); }
+.theme-fs2004 .grow.cur { background: #f7f7ff; box-shadow: inset 0 0 0 1px #000010; }
+.theme-fs2004 .grow.cur .gc.pa { color: #00315a; }
+.theme-fs2004 .gc.pr div.saying { background: #c5dee6; color: #00142b; }
+.theme-fs2004 .gc.pt, .theme-fs2004 .dflesson, .theme-fs2004 .pane h3, .theme-fs2004 .antitle { color: #0e2c58; }
+.theme-fs2004 .msg { border-bottom-color: #c4d2e0; }
+.theme-fs2004 .lastmsg { border-color: #00315a; border-radius: 0.65rem; color: #0e1e3a;
+  background: linear-gradient(to bottom, #cddee6 0%, #f6fff6 12%, #f6fff6 88%, #cddee6 100%); box-shadow: inset 0 0 0 1px #5a6294; }
+.theme-fs2004 .lastmsg .lvl { color: #3a5a90; }
+.theme-fs2004 .lastmsg.l1 { border-color: #8a6400; background: linear-gradient(to bottom, #f1e2b4 0%, #fff8e4 12%, #fff8e4 88%, #f1e2b4 100%); box-shadow: inset 0 0 0 1px #c8a24a; }
+.theme-fs2004 .lastmsg.l2 { border-color: #d01818; background: linear-gradient(to bottom, #f6c8c0 0%, #fff4f2 12%, #fff4f2 88%, #f6c8c0 100%); box-shadow: inset 0 0 0 1px #000010; }
+/* btnstd */
+.theme-fs2004 .btn, .theme-fs2004 .tb { color: #0e1e3a; border: 1px solid #62629c; border-radius: 0.65rem; box-shadow: 0 0 0 1px rgba(0, 16, 49, .3);
+  font-family: "RML Sans", Verdana, sans-serif;
+  background: linear-gradient(to bottom, #9cacc5 0%, #7b94b4 6%, #b4c5d5 14%, #b4c5d5 86%, #7b94b4 94%, #9cacc5 100%); }
+.theme-fs2004 .tb { border-radius: 0.38rem; }
+.theme-fs2004 .btn:hover, .theme-fs2004 .tb:hover { color: #0e1e3a; border-color: #00315a; box-shadow: 0 0 0 1px #00315a;
+  background: linear-gradient(to bottom, #5a6294 0%, #cddee6 5%, #8bb4d5 10%, #f6fff6 16%, #f6fff6 84%, #8bb4d5 90%, #cddee6 95%, #5a6294 100%); }
+.theme-fs2004 .btn:active, .theme-fs2004 .tb:active { color: #8394ac; border-color: #00315a; box-shadow: 0 0 0 1px #00315a;
+  background: linear-gradient(to bottom, #c5dee6 0%, #8bb4d5 6%, #c5dee6 14%, #c5dee6 86%, #8bb4d5 94%, #c5dee6 100%); }
+.theme-fs2004 .btn.selected, .theme-fs2004 .tb.on, .theme-fs2004 .tb.tog.on { color: #0e1e3a; border-color: #00315a; box-shadow: 0 0 0 1px #00315a;
+  background: linear-gradient(to bottom, #5a6294 0%, #cddee6 5%, #8bb4d5 10%, #deeeee 16%, #deeeee 84%, #8bb4d5 90%, #cddee6 95%, #5a6294 100%); }
+.theme-fs2004 .btn.disabled, .theme-fs2004 .btn.disabled:hover, .theme-fs2004 .tb.disabled, .theme-fs2004 .tb.disabled:hover {
+  color: #9aa6b8; border-color: #9ca4bd; box-shadow: none; background: linear-gradient(to bottom, #cdd5de 0%, #bdc5d5 6%, #cdd5de 14%, #cdd5de 86%, #bdc5d5 94%, #cdd5de 100%); }
+.theme-fs2004 .tb.tog { color: #6a7a94; }
+/* drop-down: a white-blue field edged in navy, the arrow of cbxarrow */
+.theme-fs2004 .dd > .tb { border: 2px solid #142c44; border-radius: 0; box-shadow: none; background: #eaf2fb; color: #0e1e3a; }
+.theme-fs2004 .dd > .tb:hover, .theme-fs2004 .dd > .tb:active { background: #f8fbff; color: #0e1e3a; border-color: #000010; }
+.theme-fs2004 .dd > .tb:after { width: 1.31rem; background-image: url(img/fs2004_cbxarrow_1.png); }
+.theme-fs2004 .dd > .tb:hover:after, .theme-fs2004 .dd > .tb:active:after { background-image: url(img/fs2004_cbxarrow_2.png); }
+.theme-fs2004 .ddlist { background: #d5e0ee; border: 1px solid #142c44; }
+.theme-fs2004 .ddlist div { color: #0e1e3a; }
+.theme-fs2004 .ddlist div:hover, .theme-fs2004 .ddlist div.on { background: #eef3f8; }
+/* the beige striped slider of Settings - Display, the knob of sldthumb */
+.theme-fs2004 .slider .track { background: #eef6f9; border-top: 2px solid #403e4b; border-bottom: 2px solid #444041; }
+.theme-fs2004 .slider .fill { background-image: url(img/fs2004_sldfill.png); background-size: 2px 100%; }
+.theme-fs2004 .slider .knob { width: 0.55rem; background-image: url(img/fs2004_sldthumb_1.png); }
+.theme-fs2004 .slider:hover .knob { background-image: url(img/fs2004_sldthumb_2.png); }
+.theme-fs2004 ::-webkit-scrollbar-track { background: linear-gradient(to right, #b6c5ca 0%, #b6c5ca 44%, #5f6f7f 44%, #5f6f7f 56%, #b6c5ca 56%); }
+.theme-fs2004 ::-webkit-scrollbar-thumb { border: 1px solid #00315a; border-radius: 0.15rem; background: linear-gradient(to right, #00315a 0%, #5a6294 30%, #4b6796 70%, #00315a 100%); }
+.theme-fs2004 ::-webkit-scrollbar-thumb:hover { background: linear-gradient(to right, #00315a 0%, #8bb4d5 30%, #6a86b4 70%, #00315a 100%); }
+.theme-fs2004 .summary { border-color: #00315a; border-radius: 0.3rem; background: #f6fbff; }
+.theme-fs2004 .summary blockquote { border-left-color: #8b9cb4; }
+.theme-fs2004 .doc { border-color: #142c44; border-radius: 0; }
+.theme-fs2004 .anmap, .theme-fs2004 .anprofile, .theme-fs2004 .mapwrap { border-color: #142c44; }
+
+/* ================================================================== FS2002 (§5)
+   uires of CD 1 (MISC.CAB) and the author's screenshots of 6/12 (msfs/ui-prototype/reference/fs2002): the city of
+   dlgstdopaque.bmp behind translucent dark panels with thin cyan edges, text white, titles orange, values green; btnstd
+   (1 translucent teal, 6 under the mouse a bright cyan edge with a light green line outside, 3 pressed darker with a green
+   line inside and yellow text, 4 disabled, 2 selected), tab (teal with cyan text; the selected one open, text white),
+   lstheader (blue with white text), the selected row of the grids dark navy with cyan text, cbxarrow and sldthumb in cyan. */
+.theme-fs2002 { --frame: #1b2450; --frame-dark: #18d8e8; --content: rgba(14, 24, 70, .55); --ink: #eef4f8; --ink-soft: #b8c6de;
+  --warn: #ffd35a; --err: #ff7a6a; --hint: #5aeef6; --info: #9fb4d6; }
+.theme-fs2002 .win { border: 1px solid #18d8e8; }
+.theme-fs2002 .win::before { background: #1b2450 url(img/bg_fs2002.jpg) center center no-repeat; background-size: cover; }
+.theme-fs2002 .titlebar { text-shadow: 0 1px 2px #000; }
+.theme-fs2002 .titlebar::before { background: none; }
+.theme-fs2002 .brand .logo { width: 8.2rem; height: 1.9rem; background-image: url(img/logo_fs2002.png); }
+.theme-fs2002 .statusbox { border: 1px solid #18d8e8; }
+.theme-fs2002 .statusbox::before { background: rgba(14, 24, 70, .6); }
+.theme-fs2002 .lesson { color: #f2b51c; text-shadow: 0 1px 2px #000; }
+.theme-fs2002 .chip { background: #10525a; border-color: #31cdf6; color: #eef8f8; border-radius: 0.3rem; }
+.theme-fs2002 .chip.paused { background: #4a3a08; border-color: #f2b51c; color: #ffe08a; }
+.theme-fs2002 .tabs { border-bottom-color: #7bfff6; }
+.theme-fs2002 .tabs::before { background: none; }
+.theme-fs2002 .tab { border-color: #00c5c5; color: #31cdf6; background: rgba(16, 74, 106, .95); border-radius: 0.5rem 0.5rem 0 0; }
+.theme-fs2002 .tab:hover { border-color: #7bfff6; color: #7bfff6; background: rgba(16, 74, 106, .95); }
+.theme-fs2002 .tab.on { border-color: #7bfff6; color: #fff; background: rgba(14, 24, 70, .55); text-shadow: 0 1px 2px #000; }
+.theme-fs2002 .content { border: 1px solid #7bfff6; border-top: 0; border-radius: 0 0 0.4rem 0.4rem; }
+.theme-fs2002 .content::before { background: rgba(14, 24, 70, .55); }
+.theme-fs2002 .msg, .theme-fs2002 .hint, .theme-fs2002 .aninfo, .theme-fs2002 .dfintro { text-shadow: 0 1px 1px rgba(0, 0, 0, .7); }
+.theme-fs2002 .group { border: 1px solid rgba(24, 216, 232, .7); border-radius: 0; }
+.theme-fs2002 .gtitle { background: #1c2652; color: #f2b51c; }
+.theme-fs2002 .group.cur { border-color: #f2b51c; }
+.theme-fs2002 .group.cur > .gtitle { color: #ffd35a; }
+/* grids of Scenery Library / Go To Airport */
+.theme-fs2002 .grid { border: 1px solid #31cdf6; background: rgba(32, 74, 98, .92); }
+.theme-fs2002 .grow { border-top-color: #2a6a82; }
+.theme-fs2002 .grow.gh { border-bottom-color: #008b8b; }
+.theme-fs2002 .gc + .gc { border-left-color: #008b8b; }
+.theme-fs2002 .gc.w, .theme-fs2002 .gc.pr { color: #eef8f8; }
+.theme-fs2002 .grow.gh .gc { color: #fff; background: #399cbd; box-shadow: inset 0 0 0 1px #008b8b; text-shadow: none; }
+.theme-fs2002 .grow.cur { background: #101130; box-shadow: inset 0.23rem 0 0 #5aeef6; }
+.theme-fs2002 .grow.cur .gc, .theme-fs2002 .grow.cur .gc.pa { color: #5aeef6; }
+.theme-fs2002 .grow.past .gc { color: #6f8aa8; }
+.theme-fs2002 .gc.pr div.saying { background: #f2b51c; color: #10204a; }
+.theme-fs2002 .gc.pt, .theme-fs2002 .dflesson, .theme-fs2002 .pane h3, .theme-fs2002 .antitle { color: #f2b51c; }
+.theme-fs2002 .msg { border-bottom-color: #2a5a7a; }
+.theme-fs2002 .msg .time { color: #7f9fc0; }
+.theme-fs2002 .lastmsg { border-color: #31cdf6; color: #fff; background: rgba(16, 82, 90, .95); box-shadow: inset 0 0 0 1px #087362; text-shadow: 0 1px 1px #000; }
+.theme-fs2002 .lastmsg .lvl { color: #5aeef6; }
+.theme-fs2002 .lastmsg.l1 { border-color: #f2b51c; color: #ffe08a; background: rgba(74, 58, 8, .95); box-shadow: none; }
+.theme-fs2002 .lastmsg.l1 .lvl { color: #f2b51c; }
+.theme-fs2002 .lastmsg.l2 { border-color: #ff6a5a; color: #ffd0c8; background: rgba(90, 20, 16, .95); box-shadow: none; }
+.theme-fs2002 .lastmsg.l2 .lvl { color: #ff8a7a; }
+/* btnstd */
+.theme-fs2002 .btn, .theme-fs2002 .tb { color: #eef8f8; border: 1px solid #009c9c; border-radius: 0.55rem; box-shadow: none; background: rgba(8, 98, 123, .92);
+  text-shadow: 0 1px 1px #000; }
+.theme-fs2002 .tb { border-radius: 0.3rem; }
+.theme-fs2002 .btn:hover, .theme-fs2002 .tb:hover { color: #fff; border-color: #00fff6; background: rgba(8, 98, 123, .92); box-shadow: inset 0 0 0 1px #00fff6, 0 0 0 1px #aceec5; }
+.theme-fs2002 .btn:active, .theme-fs2002 .tb:active { color: #f6e020; border-color: #00fff6; background: #104a4a; box-shadow: inset 0 0 0 0.14rem #104a4a, inset 0 0 0 0.21rem #08c531; }
+.theme-fs2002 .btn.selected, .theme-fs2002 .tb.on, .theme-fs2002 .tb.tog.on { color: #fff; border-color: #00fff6; background: #105a4a; box-shadow: inset 0 0 0 0.14rem #105a4a, inset 0 0 0 0.21rem #08c531; }
+.theme-fs2002 .btn.disabled, .theme-fs2002 .btn.disabled:hover, .theme-fs2002 .tb.disabled, .theme-fs2002 .tb.disabled:hover {
+  color: #5f86a0; border-color: #085a73; background: rgba(16, 57, 98, .85); box-shadow: none; text-shadow: none; }
+.theme-fs2002 .tb.tog { color: #6fa0b8; }
+.theme-fs2002 .tb svg path { fill: #cdeff0; }
+.theme-fs2002 .tb svg circle { stroke: #cdeff0; }
+.theme-fs2002 #docbar svg path { fill: #cdeff0; }
+/* drop-down: cbxfield and cbxarrow */
+.theme-fs2002 .dd > .tb { border: 1px solid #31cdf6; border-radius: 0; box-shadow: none; background: #10525a; color: #fff; }
+.theme-fs2002 .dd > .tb:hover, .theme-fs2002 .dd > .tb:active { background: #087362; color: #fff; border-color: #5aeef6; box-shadow: inset 0 0 0 1px #e6eeee; }
+.theme-fs2002 .dd > .tb:after { width: 1.31rem; background-image: url(img/fs2002_cbxarrow_1.png); }
+.theme-fs2002 .dd > .tb:hover:after { background-image: url(img/fs2002_cbxarrow_2.png); }
+.theme-fs2002 .dd > .tb:active:after { background-image: url(img/fs2002_cbxarrow_3.png); }
+.theme-fs2002 .ddlist { background: #1e4a5a; border: 1px solid #31cdf6; }
+.theme-fs2002 .ddlist div { color: #fff; }
+.theme-fs2002 .ddlist div:hover, .theme-fs2002 .ddlist div.on { background: #101130; }
+/* slider of Settings - Display: a dark blue bar edged in cyan, the cyan knob */
+.theme-fs2002 .slider .track { background: #10395a; border-top: 1px solid #31cdf6; border-bottom: 1px solid #31cdf6; }
+.theme-fs2002 .slider .fill { background: linear-gradient(to bottom, #2083ac 0%, #31cdf6 50%, #2083ac 100%); }
+.theme-fs2002 .slider .knob { width: 0.55rem; background-image: url(img/fs2002_sldthumb_1.png); }
+.theme-fs2002 .slider:hover .knob { background-image: url(img/fs2002_sldthumb_2.png); }
+.theme-fs2002 ::-webkit-scrollbar-track { background: linear-gradient(to right, rgba(0,0,0,0) 0%, rgba(0,0,0,0) 44%, #31cdf6 44%, #31cdf6 56%, rgba(0,0,0,0) 56%); }
+.theme-fs2002 ::-webkit-scrollbar-thumb { border: 1px solid #31cdf6; border-radius: 0.15rem; background: linear-gradient(to right, #0a3a5a 0%, #31cdf6 30%, #31cdf6 70%, #0a3a5a 100%); }
+.theme-fs2002 ::-webkit-scrollbar-thumb:hover { border-color: #00fff6; background: linear-gradient(to right, #0a4a5a 0%, #00fff6 30%, #00fff6 70%, #0a4a5a 100%); }
+.theme-fs2002 .summary { border-color: #31cdf6; border-radius: 0.3rem; background: rgba(14, 28, 78, .95); }
+.theme-fs2002 .summary h4 { color: #f2b51c; }
+.theme-fs2002 .summary.ok h4 { color: #2ee03a; }
+.theme-fs2002 .summary blockquote { border-left-color: #31cdf6; }
+.theme-fs2002 .flynote { background: rgba(74, 58, 8, .95); border-color: #f2b51c; color: #ffe08a; }
+.theme-fs2002 .doc { border-color: #31cdf6; border-radius: 0; }
+.theme-fs2002 .aninfo dd { color: #2ee03a; }
+.theme-fs2002 .anmap, .theme-fs2002 .anprofile, .theme-fs2002 .mapwrap { border-color: #31cdf6; }
+
+/* ================================================================== Mission Center / Control Center (step 3, 7/12) */
+/* the title bar: the name of the mode after the simulator's logo, the compact button and the connection light */
+.hright { display: flex; align-items: center; }
+.titlebar .hbtn { height: 1.62rem; min-width: 0; font-size: 0.8rem; margin: 0 0.77rem 0 0; font-style: normal; text-shadow: none; }
+/* Control Center (no lesson flight loaded): the tabs and commands of the lesson go */
+.ctrl .mission { display: none !important; }
+.controlonly { display: none; }
+.ctrl .controlonly { display: block; }
+/* compact view (Mission Center): Rod's last message and Skip sentence, nothing else */
+.compactview .statusbox, .compactview .tabs, .compactview #messages, .compactview #autoscroll { display: none !important; }
+.compactview .pane { display: none; }
+.compactview #tab-messages { display: block; }
+.compactview .lastmsg { font-size: 1.38rem; }
+.compactwait { margin-bottom: 0.62rem; padding: 0.62rem 0.92rem; border: 1px dashed #8e9fd1; border-radius: 0.62rem; color: var(--ink-soft); font-style: italic; }
+.nightrow { margin-top: 0.46rem; }
+
+/* ================================================================== FSX Learning (step 4) */
+#lcbar svg { width: 1rem; height: 1rem; vertical-align: middle; }
+.lcsearch { display: inline-flex; align-items: center; }
+/* the search field: the white field of the FSX combo boxes (cbxfield), navy edge */
+#lcQuery { width: 13rem; height: 2rem; padding: 0 0.46rem; margin-right: 0.3rem; font: inherit; font-size: 0.92rem; color: #10204a;
+  background: #fff; border: 1px solid #20297b; box-shadow: inset 1px 1px 0 #b4c5de; border-radius: 0; outline: none; }
+#lcQuery:focus { border-color: #e48a00; }
+.lcpanel { overflow-y: auto; margin-top: 0.31rem; padding-right: 0.3rem; }
+#tab-learning .doc { margin-top: 0.31rem; }
+.grid.keys .gc.kf { flex: 0 0 34%; color: var(--ink); }
+.grid.keys .gc.kk { flex: 0 0 22%; font-weight: 700; color: var(--frame); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.grid.keys .gc.km { flex: 1 1 0; color: var(--hint); }
+.grid.keys .grow.lsn .gc.kf { font-weight: 700; }
+.knote { color: var(--ink-soft); font-size: 0.85em; font-style: italic; }
+.lchit { padding: 0.38rem 0.3rem; border-bottom: 1px dotted #b9c6e3; cursor: pointer; }
+.lchit:hover { background: rgba(228, 138, 0, .12); }
+.lctitle { font-weight: 700; color: var(--frame); text-decoration: none; }
+.lcwhere { font-size: 0.77em; color: var(--ink-soft); }
+.lcsnip { font-size: 0.88em; color: var(--ink); }
+.theme-fs2004 #lcQuery { border: 2px solid #142c44; box-shadow: none; background: #eaf2fb; color: #0e1e3a; }
+.theme-fs2004 .grid.keys .gc.kk, .theme-fs2004 .lctitle { color: #0e2c58; }
+.theme-fs2002 #lcQuery { background: rgba(16, 74, 106, .95); border: 1px solid #31cdf6; box-shadow: none; color: #fff; }
+.theme-fs2002 .grid.keys .gc.kk, .theme-fs2002 .lctitle { color: #f2b51c; }
+.theme-fs2002 .lchit { border-bottom-color: rgba(49, 205, 246, .4); }
+
+/* ================================================================== Logbook (step 6): the FSX Pilot Records grid */
+.lbcaption { font-size: 0.85rem; color: var(--ink); margin: 0 0 0.23rem 0.1rem; }
+.grid.logbook { font-size: 0.8rem; }
+.grid.logbook .grow { flex-wrap: nowrap; }
+.grid.logbook .gc { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; padding: 0.1rem 0.3rem; }
+.grid.logbook .gc.num { text-align: right; }
+.lbbody { overflow-y: auto; }
+.lbbody .grow { cursor: default; }
+.lbbody .grow.sel { box-shadow: inset 0 0 0 1px #20297b; background: #e8eef9; }
+.grid.logbook .lb-date { flex: 0 0 9%; } .grid.logbook .lb-time { flex: 0 0 6%; }
+.grid.logbook .lb-flight { flex: 1 1 16%; } .grid.logbook .lb-aircraft { flex: 1 1 13%; }
+.grid.logbook .lb-from, .grid.logbook .lb-to { flex: 0 0 6%; } .grid.logbook .lb-result { flex: 1 1 11%; }
+.grid.logbook .lb-diff { flex: 0 0 7%; } .grid.logbook .lb-landings { flex: 0 0 6.5%; }
+.grid.logbook .lb-day, .grid.logbook .lb-night, .grid.logbook .lb-instr, .grid.logbook .lb-total { flex: 0 0 5%; }
+.grid.logbook .gtot { border-top: 1px solid #20297b; font-weight: 700; color: var(--frame); }
+.grid.logbook .gtot .lb-date { overflow: visible; }
+.grid.logbook .gtot .gc + .gc { border-left-color: transparent; }
+.lbfoot { margin-top: 0.46rem; align-items: center; }
+.lbfoot #lbNote { margin: 0 0 0 0.62rem; flex: 1 1 auto; font-size: 0.77rem; }
+/* the confirmation of Delete entry: a small window over the tab */
+.modal { position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; align-items: center; justify-content: center; background: rgba(0, 10, 40, .35); z-index: 5; }
+.modalbox { min-width: 22rem; max-width: 80%; padding: 0.92rem 1.08rem; border: 1px solid #20297b; border-radius: 0.46rem; background: var(--content); color: var(--ink);
+  box-shadow: 0 0.3rem 1rem rgba(0, 0, 0, .45); }
+.modalbox .gtitle { position: static; padding: 0; margin-bottom: 0.46rem; font-weight: 700; }
+#tab-logbook { position: relative; }
+.theme-fs2004 .lbbody .grow.sel { box-shadow: inset 0 0 0 1px #0e2c58; background: #dbe7f2; }
+.theme-fs2004 .grid.logbook .gtot { border-top-color: #0e2c58; color: #0e2c58; }
+.theme-fs2002 .lbbody .grow.sel { box-shadow: inset 0 0 0 1px #f2b51c; background: rgba(242, 181, 28, .18); }
+.theme-fs2002 .grid.logbook .gtot { border-top-color: #31cdf6; color: #f2b51c; }
+.theme-fs2002 .modalbox { background: rgba(14, 24, 70, .97); border-color: #31cdf6; }
+
+/* ================================================================== report a problem (8/12) */
+.logpath { margin: 0.2rem 0 0.46rem; padding: 0.3rem 0.46rem; font-family: Consolas, monospace; font-size: 0.85rem; word-break: break-all;
+  background: #fff; border: 1px solid #b4c5de; color: #10204a; }
+.night .logpath { background: #0e1530; color: #dfe7f6; border-color: #4a5a9a; }
+#logMsg { word-break: break-all; text-align: left; }
+.theme-fs2002 .logpath { background: rgba(16, 74, 106, .95); border-color: #31cdf6; color: #fff; }
+
+/* ================================================================== export of a flight (step 9) */
+.ddexport { margin-left: 0.46rem; }
+.ddexport .ddlist { left: auto; right: 0; min-width: 15rem; }
+.anexportmsg { font-size: 0.8rem; color: var(--ink-soft); margin: -0.15rem 0 0.3rem; word-break: break-all; }
+
+/* ================================================================== radios from the map (step 8) */
+.anradio { position: absolute; z-index: 5; min-width: 12rem; max-width: 18rem; padding: 0.3rem 0.46rem 0.4rem; background: #fffff6;
+  border: 1px solid #20297b; box-shadow: 2px 2px 0 rgba(0,0,0,.25); color: #10204a; cursor: default; }
+.anrhead { font-weight: 700; color: var(--frame); position: relative; padding-right: 1.4rem; }
+.anrclose { position: absolute; right: 0; top: -0.1rem; width: 1.3rem; height: 1.3rem; padding: 0; border: 0; background: transparent; color: inherit; font-size: 1.1rem; line-height: 1; cursor: pointer; }
+.anrinfo { font-size: 0.85rem; margin: 0.1rem 0 0.3rem; }
+.anradio .btn { margin: 0 0.3rem 0.2rem 0; }
+.anrmsg { font-size: 0.78rem; color: var(--ink-soft); }
+.anrmsg:empty { display: none; }
+.theme-fs2004 .anradio { border: 2px solid #142c44; background: #f4f8fc; }
+.theme-fs2002 .anradio { background: rgba(16, 52, 76, .96); border-color: #31cdf6; color: #fff; }
+.theme-fs2002 .anrhead { color: #f2b51c; }
+
+/* ================================================================== certificates (step 7) */
+.lbcerts { margin-bottom: 0.3rem; }
+.certstrip { display: flex; flex-wrap: wrap; align-items: flex-start; }
+.certstrip > .hint { margin: 0.2rem 0 0.3rem 0.1rem; }
+.certcard { width: 7.2rem; margin: 0 0.46rem 0.3rem 0; padding: 0.23rem; border: 1px solid #20297b; background: #fffff6; cursor: pointer; text-align: center; }
+.certcard:hover { border-color: #e48a00; box-shadow: 0 0 0 1px #e48a00; }
+.certcard img { display: block; width: 100%; height: auto; }
+.certname { font-size: 0.72rem; font-weight: 700; color: var(--frame); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-top: 0.15rem; }
+.certdate { font-size: 0.68rem; color: var(--ink-soft); }
+.certbox { max-width: 92%; }
+.certimg { display: block; width: 46rem; max-width: 100%; height: auto; margin: 0 auto 0.46rem; border: 1px solid #8e9fd1; }
+.certbox .hint { word-break: break-all; }
+/* the text field of the panel (pilot's name): as the search field, the white field of FSX */
+.textfield { width: 14rem; height: 2rem; padding: 0 0.46rem; margin: 0 0.46rem 0.46rem 0; font: inherit; font-size: 0.92rem; color: #10204a;
+  background: #fff; border: 1px solid #20297b; box-shadow: inset 1px 1px 0 #b4c5de; border-radius: 0; outline: none; }
+.textfield:focus { border-color: #e48a00; }
+.theme-fs2004 .textfield { border: 2px solid #142c44; box-shadow: none; background: #eaf2fb; color: #0e1e3a; }
+.theme-fs2002 .textfield { background: rgba(16, 74, 106, .95); border: 1px solid #31cdf6; box-shadow: none; color: #fff; }
+.theme-fs2004 .certcard { border-color: #0e2c58; background: #f4f8fc; }
+.theme-fs2002 .certcard { border-color: #31cdf6; background: rgba(32, 74, 98, .92); }
+.theme-fs2002 .certname { color: #f2b51c; }
+
+/* ================================================================== night look of FSX and FS2004 (step 3, the pilot's
+   choice in Commands > Theme; FS2002 has one look for day and night). Dark navy surfaces, light text, the FSX colours kept
+   for the states of the controls (orange under the mouse, blue pressed or selected, gold for the current phase); the
+   charts, the map and the FSX pages of Lesson Briefing stay as they are. Placed last: same specificity, the night wins. */
+body.night { --frame: #0c1440; --frame-dark: #03071e; --content: #121a38; --ink: #dfe7f6; --ink-soft: #9aa8c8;
+  --warn: #e8b44a; --err: #ff7a66; --hint: #6cb4ff; --info: #8e9ab8; }
+body.night.theme-fs2004 { --frame: #16263e; --frame-dark: #02060e; --content: #182230; }
+.night .titlebar::before { background: linear-gradient(to bottom, #3a4a78 0, #1a2460 0.23rem, #0e1648 0.46rem, #0c1440 0.7rem); }
+.night .statusbox { border-bottom-color: #34407a; }
+.night .statusbox::before { background: #18214a; }
+.night .lesson, .night .dflesson, .night .pane h3, .night .chartname, .night .antitle, .night .summary h4, .night .gc.pt { color: #9ec0ff; }
+.night .chip { background: #1e2950; border-color: #4a5a90; color: #c8d4ee; }
+.night .chip.paused { background: #4a3a10; border-color: #a8873e; color: #ffe0a0; }
+.night .mk { background: #3a4470; color: #c8d4ee; }
+.night .tabs { border-bottom-color: #3a4680; }
+.night .tab { border-color: #3a4680; color: #8ea2c8; background: linear-gradient(to bottom, #26305e 0%, #1c2550 100%); }
+.night .tab:hover { color: #dfe7f6; background: linear-gradient(to bottom, #34407a 0%, #26305e 100%); }
+.night .tab.on { border-color: #5a6bb0; color: #fff; background: linear-gradient(to bottom, #5a6bb0 0%, #24306a 10%, #121a38 100%); }
+.night .group { border-color: #4a5a9a; }
+.night .gtitle { color: #c8d6f4; }
+.night .group.cur { border-color: #a8873e; }
+.night .group.cur > .gtitle { color: #e8c070; }
+.night .grid { border-color: #4a5a9a; background: #151f42; }
+.night .grow { border-top-color: #24305a; }
+.night .grow.gh { border-bottom-color: #4a5a9a; }
+.night .gc + .gc { border-left-color: #34407a; }
+.night .grow.gh .gc { color: #f0e2c4; background: linear-gradient(to bottom, #6a5634 0%, #463c28 14%, #3a3324 80%, #22263e 100%); }
+.night .grow.past .gc, .night .grow.past .gc.pr .clip { color: #5e6a8c; }
+.night .grow.cur { background: #34300f; box-shadow: inset 0.23rem 0 0 #a8873e; }
+.night .grow.cur .gc.pa { color: #e8c070; }
+.night .gc.pr div.saying { background: #5a4a18; color: #fff0c8; }
+.night .lastmsg { border-color: #4a6ab8; color: #e6eeff; box-shadow: none;
+  background: linear-gradient(to bottom, #2e3e78 0%, #22306a 45%, #1a2658 55%, #1e2c5e 100%); }
+.night .lastmsg .lvl { color: #8fb0e8; }
+.night .lastmsg.l1 { border-color: #a8873e; color: #ffe6a8; background: linear-gradient(to bottom, #54421a 0%, #3e3010 50%, #32280e 100%); }
+.night .lastmsg.l1 .lvl { color: #e8b44a; }
+.night .lastmsg.l2 { border-color: #c04030; color: #ffd0c6; background: linear-gradient(to bottom, #642418 0%, #48160e 50%, #3a120c 100%); }
+.night .lastmsg.l2 .lvl { color: #ff8a74; }
+.night .compactwait { border-color: #4a5a9a; }
+.night .msg { border-bottom-color: #2a3560; }
+.night .msg .time { color: #6e7aa0; }
+.night ::-webkit-scrollbar-track { background: linear-gradient(to right, #0a1030 0%, #1a2350 20%, #1a2350 80%, #0a1030 100%); }
+.night ::-webkit-scrollbar-thumb { border: 1px solid #6878b0; border-radius: 0.3rem; background: linear-gradient(to right, #2c3766 0%, #4a5a9a 50%, #2c3766 100%); }
+.night ::-webkit-scrollbar-thumb:hover { border-color: #c89a40; background: linear-gradient(to right, #4a360c 0%, #8a6a20 50%, #4a360c 100%); }
+.night .btn, .night .tb { color: #e3ebf8; border-color: #6878b0; border-bottom-color: #4a5890; box-shadow: 0 1px 0 #03071e;
+  background: linear-gradient(to bottom, #3e4a7e 0%, #2e3968 45%, #232d58 100%); }
+.night .btn:hover, .night .tb:hover { color: #ffe6a8; border-color: #c89a40; border-bottom-color: #a07a2a; box-shadow: 0 1px 0 #03071e;
+  background: linear-gradient(to bottom, #7e5e1c 0%, #5a4210 50%, #4a360c 100%); }
+.night .btn:active, .night .btn.selected, .night .tb:active, .night .tb.on, .night .tb.tog.on { color: #fff; border-color: #6a9ae6; border-bottom-color: #4a7ac8;
+  background: linear-gradient(to bottom, #2e62b4 0%, #1e4488 50%, #183a78 100%); }
+.night .btn.disabled, .night .btn.disabled:hover, .night .tb.disabled, .night .tb.disabled:hover { color: #5a6688; border-color: #2e3866; border-bottom-color: #2e3866;
+  box-shadow: none; background: #1c2448; }
+.night .tb.tog { color: #7d8bb0; }
+.night .tb.tog.on { color: #fff; }
+.night .tb svg path, .night .tb svg circle { fill: #dfe7f6; }
+.night .tb svg circle[fill="none"] { fill: none; stroke: #dfe7f6; }
+.night .dd > .tb { background: #0e1530; color: #dfe7f6; border-color: #6878b0; box-shadow: none; }
+.night .dd > .tb:hover, .night .dd > .tb:active { background: #18214a; color: #fff; border-color: #c89a40; }
+.night .ddlist { background: #18214a; border-color: #6878b0; }
+.night .ddlist div { color: #dfe7f6; }
+.night .ddlist div:hover, .night .ddlist div.on { background: #2a3a72; }
+.night .summary { border-color: #4a5a9a; background: linear-gradient(#202c5c, #162048); }
+.night .summary blockquote { border-left-color: #5a6bb0; }
+.night .summary.ok h4 { color: #7ad88a; }
+.night .flynote { background: #3a2a08; color: #ffe6a8; border-color: #a8731c; }
+.night .chartcard { border-color: #4a5a9a; background: #18214a; color: #dfe7f6; }
+.night .chartcard:hover { border-color: #c89a40; }
+.night .chartview, .night .doc { border-color: #4a5a9a; }
+.night .anmap, .night .anprofile, .night .mapwrap { border-color: #4a5a9a; }
+.night .slider .track { background: #2a3360; border-top-color: #6878b0; border-bottom-color: #6878b0; }
+/* FS2004 at night: the steel blue of its window, without the stripes and the faint chart of the pages */
+.night.theme-fs2004 .win::before { background: linear-gradient(to bottom, #0e1a30 0%, #16263e 40%, #1c2e46 75%, #22364c 100%); }
+.night.theme-fs2004 .statusbox::before { background: linear-gradient(to bottom, #22304a 0%, #22304a 70%, #2a3a56 100%); }
+.night.theme-fs2004 .tabs::before, .night.theme-fs2004 .content::before { background: #182230; }
+.night.theme-fs2004 .group { border-color: #4a5a78; box-shadow: none; }
+.night.theme-fs2004 .gtitle { background: #182230; }
+.night.theme-fs2004 .tab { border-color: #3a4a66; background: linear-gradient(to bottom, #24324a 0%, #1e2a3e 100%); }
+.night.theme-fs2004 .tab.on { border-color: #6a7a9a; background: #182230; }
+.night.theme-fs2004 .grid { border-color: #4a5a78; background: #1c2838; }
+.night.theme-fs2004 .gc + .gc { border-left-color: #3a4a66; }
+.night.theme-fs2004 .chip { background: #22304a; border-color: #4a5a78; }
+/* the buttons: the night ones of FSX (same specificity as the coloured Restart / End lesson / Fly, which keep their colours) */
+.night .btn svg path { fill: #dfe7f6; }
+.night .tb.plus svg path, .night .tb.minus svg path, .night .btn.plus svg path, .night .btn.minus svg path { fill: #1a2a5a; }
+.night .btn.minus, .night .btn.plus, .night .tb.minus, .night .tb.plus { color: #10204a; }
+.theme-fs2002 .btn.minus, .theme-fs2002 .btn.plus, .theme-fs2002 .tb.minus, .theme-fs2002 .tb.plus { color: #10204a; text-shadow: none; }
+.night #lcQuery { background: #0e1530; color: #dfe7f6; border-color: #6878b0; box-shadow: none; }
+.night .grid.keys .gc.kk, .night .lctitle { color: #9ec0ff; }
+.night .lchit { border-bottom-color: #2a3560; }
+.night .lbbody .grow.sel { background: #26305e; box-shadow: inset 0 0 0 1px #9ec0ff; }
+.night .grid.logbook .gtot { border-top-color: #4a5a9a; color: #9ec0ff; }
+.night .modalbox { border-color: #6878b0; }
+.night .certcard { background: #18214a; border-color: #4a5a9a; }
+.night .certname { color: #9ec0ff; }
+.night .textfield { background: #0e1530; color: #dfe7f6; border-color: #6878b0; box-shadow: none; }
+.night .anradio { background: #18214a; border-color: #4a5a9a; color: #dfe7f6; }
+.night .anrhead { color: #9ec0ff; }

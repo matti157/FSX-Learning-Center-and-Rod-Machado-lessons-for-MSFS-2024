@@ -1,0 +1,9833 @@
+[
+{
+"kind": "ILS",
+"type": 4,
+"flags": 13,
+"lat": 49.6988744661212,
+"lon": -124.8698303103447,
+"alt_m": 25.603,
+"freq": 111.7,
+"range_m": 50017.0,
+"magvar": 341.0,
+"ident": "IQQ",
+"region": "",
+"airport": "CYQQ",
+"loc_runway": 12,
+"loc_designator": 0,
+"loc_heading": 135.0,
+"loc_width": 5.0,
+"gs_lat": 49.699405543506145,
+"gs_lon": -124.8687806725502,
+"gs_alt_m": 25.603,
+"gs_pitch": 3.0,
+"name": "ILS 12"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 29,
+"lat": 46.96974389255047,
+"lon": -123.94839406013489,
+"alt_m": 5.486,
+"freq": 108.7,
+"range_m": 50017.0,
+"magvar": 340.0,
+"ident": "IHQM",
+"region": "",
+"airport": "KHQM",
+"loc_runway": 24,
+"loc_designator": 0,
+"loc_heading": 259.82000732421875,
+"loc_width": 7.289999961853027,
+"gs_lat": 46.97290554642677,
+"gs_lon": -123.9304581284523,
+"gs_alt_m": 5.486,
+"gs_pitch": 3.0,
+"dme_lat": 46.96974456310272,
+"dme_lon": -123.94839450716972,
+"dme_alt_m": 5.486,
+"name": "ILS/DME 24"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 13,
+"lat": 46.15992363542318,
+"lon": -123.89102429151535,
+"alt_m": 4.572,
+"freq": 109.5,
+"range_m": 50017.0,
+"magvar": 341.1000061035156,
+"ident": "IAST",
+"region": "",
+"airport": "KAST",
+"loc_runway": 26,
+"loc_designator": 0,
+"loc_heading": 275.5199890136719,
+"loc_width": 6.0,
+"gs_lat": 46.15775004029274,
+"gs_lon": -123.87405574321747,
+"gs_alt_m": 4.572,
+"gs_pitch": 3.0,
+"name": "ILS 26"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 236.0,
+"lat": 46.98769725859165,
+"lon": -123.7976610660553,
+"alt_m": 111.556,
+"range_m": 69469.0,
+"magvar": 341.0,
+"ident": "HQ",
+"region": "K1",
+"airport": "KHQM",
+"name": "ABERN (HOQUIAM)"
+},
+{
+"kind": "MKR",
+"type": 2,
+"heading": 258.75,
+"lat": 46.98769725859165,
+"lon": -123.7976610660553,
+"alt_m": 5.486,
+"ident": "HQ",
+"region": ""
+},
+{
+"kind": "MKR",
+"type": 2,
+"heading": 274.21875,
+"lat": 46.15116387605667,
+"lon": -123.73902797698975,
+"alt_m": 4.572,
+"ident": "",
+"region": ""
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 53,
+"lat": 50.70499990135431,
+"lon": -120.46000018715858,
+"alt_m": 345.338,
+"freq": 109.9,
+"range_m": 50017.0,
+"magvar": 341.0,
+"ident": "XPP",
+"region": "",
+"airport": "CYKA",
+"loc_runway": 26,
+"loc_designator": 0,
+"loc_heading": 285.0,
+"loc_width": 5.0,
+"dme_lat": 50.70499990135431,
+"dme_lon": -120.46000018715858,
+"dme_alt_m": 345.338,
+"name": "LOC/DME 26"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 29,
+"lat": 49.190639443695545,
+"lon": -123.2125537097454,
+"alt_m": 4.267,
+"freq": 110.7,
+"range_m": 50017.0,
+"magvar": 341.0,
+"ident": "IFZ",
+"region": "",
+"airport": "CYVR",
+"loc_runway": 26,
+"loc_designator": 1,
+"loc_heading": 279.94000244140625,
+"loc_width": 3.4200000762939453,
+"gs_lat": 49.18416392058134,
+"gs_lon": -123.16553324460983,
+"gs_alt_m": 4.267,
+"gs_pitch": 3.0,
+"dme_lat": 49.183888994157314,
+"dme_lon": -123.16555559635162,
+"dme_alt_m": 4.267,
+"name": "ILS/DME 26L"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 29,
+"lat": 49.18404020369053,
+"lon": -123.15503373742104,
+"alt_m": 4.267,
+"freq": 109.5,
+"range_m": 50017.0,
+"magvar": 341.0,
+"ident": "IVR",
+"region": "",
+"airport": "CYVR",
+"loc_runway": 8,
+"loc_designator": 2,
+"loc_heading": 99.94000244140625,
+"loc_width": 3.240000009536743,
+"gs_lat": 49.18805547058582,
+"gs_lon": -123.20138901472092,
+"gs_alt_m": 4.267,
+"gs_pitch": 3.0,
+"dme_lat": 49.18805547058582,
+"dme_lon": -123.20138901472092,
+"dme_alt_m": 4.267,
+"name": "CAT II ILS/DME 08R"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 29,
+"lat": 49.18181195855141,
+"lon": -123.17920133471489,
+"alt_m": 4.267,
+"freq": 111.1,
+"range_m": 50017.0,
+"magvar": 341.0,
+"ident": "IMK",
+"region": "",
+"airport": "CYVR",
+"loc_runway": 12,
+"loc_designator": 0,
+"loc_heading": 141.8699951171875,
+"loc_width": 4.778681755065918,
+"gs_lat": 49.19669151306152,
+"gs_lon": -123.19969162344933,
+"gs_alt_m": 4.267,
+"gs_pitch": 3.0,
+"dme_lat": 49.196666702628136,
+"dme_lon": -123.19972202181816,
+"dme_alt_m": 4.267,
+"name": "ILS/DME 12"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 29,
+"lat": 49.205397963523865,
+"lon": -123.20301756262779,
+"alt_m": 4.267,
+"freq": 111.95,
+"range_m": 50017.0,
+"magvar": 341.0,
+"ident": "IRD",
+"region": "",
+"airport": "CYVR",
+"loc_runway": 26,
+"loc_designator": 2,
+"loc_heading": 279.239990234375,
+"loc_width": 5.0,
+"gs_lat": 49.2018561065197,
+"gs_lon": -123.16385418176651,
+"gs_alt_m": 4.267,
+"gs_pitch": 3.0,
+"dme_lat": 49.20189902186394,
+"dme_lon": -123.16369369626045,
+"dme_alt_m": 4.267,
+"name": "CAT III ILS/DME 26R"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 29,
+"lat": 49.19996581971645,
+"lon": -123.15604135394096,
+"alt_m": 4.267,
+"freq": 110.55,
+"range_m": 50017.0,
+"magvar": 341.0,
+"ident": "ITL",
+"region": "",
+"airport": "CYVR",
+"loc_runway": 8,
+"loc_designator": 1,
+"loc_heading": 100.01000213623047,
+"loc_width": 3.6700000762939453,
+"gs_lat": 49.2051887512207,
+"gs_lon": -123.19614619016647,
+"gs_alt_m": 4.267,
+"gs_pitch": 3.0,
+"dme_lat": 49.2051887512207,
+"dme_lon": -123.19614619016647,
+"dme_alt_m": 4.267,
+"name": "CAT III ILS/DME 08L"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 61,
+"lat": 48.65277774631977,
+"lon": -123.43555569648743,
+"alt_m": 19.202,
+"freq": 108.7,
+"range_m": 50017.0,
+"magvar": 340.0,
+"ident": "IYJ",
+"region": "",
+"airport": "CYYJ",
+"loc_runway": 27,
+"loc_designator": 0,
+"loc_heading": 286.0,
+"loc_width": 5.0,
+"gs_lat": 48.64861126989126,
+"gs_lon": -123.41583341360092,
+"gs_alt_m": 19.202,
+"gs_pitch": 3.0,
+"dme_lat": 48.65277774631977,
+"dme_lon": -123.43555569648743,
+"dme_alt_m": 19.202,
+"name": "ILS/DME 27"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 29,
+"lat": 48.64609267562628,
+"lon": -123.4089244902134,
+"alt_m": 19.202,
+"freq": 108.7,
+"range_m": 50017.0,
+"magvar": 340.0,
+"ident": "IKH",
+"region": "",
+"airport": "CYYJ",
+"loc_runway": 9,
+"loc_designator": 0,
+"loc_heading": 106.0199966430664,
+"loc_width": 5.179999828338623,
+"gs_lat": 48.65250013768673,
+"gs_lon": -123.43583330512047,
+"gs_alt_m": 19.202,
+"gs_pitch": 3.0,
+"dme_lat": 48.65250013768673,
+"dme_lon": -123.43583330512047,
+"dme_alt_m": 19.202,
+"name": "ILS/DME 09"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 13,
+"lat": 48.781455382704735,
+"lon": -122.53747120499611,
+"alt_m": 51.816,
+"freq": 108.5,
+"range_m": 50017.0,
+"magvar": 340.0,
+"ident": "IBLI",
+"region": "",
+"airport": "KBLI",
+"loc_runway": 16,
+"loc_designator": 0,
+"loc_heading": 179.80999755859375,
+"loc_width": 5.380000114440918,
+"gs_lat": 48.798972219228745,
+"gs_lon": -122.53870278596878,
+"gs_alt_m": 51.816,
+"gs_pitch": 3.0,
+"name": "ILS 16"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 13,
+"lat": 49.02103766798973,
+"lon": -122.34052240848541,
+"alt_m": 57.912,
+"freq": 109.7,
+"range_m": 50017.0,
+"magvar": 341.0,
+"ident": "IXX",
+"region": "",
+"airport": "CYXX",
+"loc_runway": 7,
+"loc_designator": 0,
+"loc_heading": 85.76000213623047,
+"loc_width": 4.099999904632568,
+"gs_lat": 49.018333330750465,
+"gs_lon": -122.37611129879951,
+"gs_alt_m": 57.912,
+"gs_pitch": 3.0,
+"name": "ILS 07"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 13,
+"lat": 48.11644859611988,
+"lon": -123.48516494035721,
+"alt_m": 88.696,
+"freq": 108.9,
+"range_m": 50017.0,
+"magvar": 340.29998779296875,
+"ident": "ICLM",
+"region": "",
+"airport": "KCLM",
+"loc_runway": 8,
+"loc_designator": 0,
+"loc_heading": 104.58999633789062,
+"loc_width": 6.0,
+"gs_lat": 48.121255449950695,
+"gs_lon": -123.507100045681,
+"gs_alt_m": 88.696,
+"gs_pitch": 3.0,
+"name": "ILS 08"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 13,
+"lat": 48.33699155598879,
+"lon": -122.64492630958557,
+"alt_m": 14.325,
+"freq": 110.1,
+"range_m": 50017.0,
+"magvar": 339.0,
+"ident": "INUW",
+"region": "",
+"airport": "KNUW",
+"loc_runway": 13,
+"loc_designator": 0,
+"loc_heading": 157.0,
+"loc_width": 5.0,
+"gs_lat": 48.35889983922243,
+"gs_lon": -122.66128331422806,
+"gs_alt_m": 14.325,
+"gs_pitch": 3.0,
+"name": "ILS 13"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 13,
+"lat": 47.89274733513594,
+"lon": -122.28522151708603,
+"alt_m": 184.708,
+"freq": 109.3,
+"range_m": 50017.0,
+"magvar": 340.29998779296875,
+"ident": "IPAE",
+"region": "",
+"airport": "KPAE",
+"loc_runway": 16,
+"loc_designator": 2,
+"loc_heading": 179.13999938964844,
+"loc_width": 3.8499999046325684,
+"gs_lat": 47.91870843619108,
+"gs_lon": -122.28712767362595,
+"gs_alt_m": 184.708,
+"gs_pitch": 2.799999952316284,
+"name": "ILS 16R"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 5,
+"lat": 48.17145835608244,
+"lon": -122.15657830238342,
+"alt_m": 41.757,
+"freq": 111.5,
+"range_m": 50017.0,
+"magvar": 340.20001220703125,
+"ident": "IAWO",
+"region": "",
+"airport": "KAWO",
+"loc_runway": 34,
+"loc_designator": 0,
+"loc_heading": 359.0899963378906,
+"loc_width": 6.0,
+"name": "LOC 34"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 368.0,
+"lat": 49.19138878583908,
+"lon": -123.21972236037254,
+"alt_m": 4.267,
+"range_m": 69469.0,
+"magvar": 341.0,
+"ident": "ZVR",
+"region": "CY",
+"airport": "CYVR",
+"name": "SEA ISLAND (VANCOUVER)"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 338.0,
+"lat": 48.899100087583065,
+"lon": -122.53477200865746,
+"alt_m": 13.411,
+"range_m": 69469.0,
+"magvar": 340.0,
+"ident": "BL",
+"region": "K1",
+"airport": "KBLI",
+"name": "BENZA (BELLINGHAM)"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 515.0,
+"lat": 48.15020553767681,
+"lon": -123.67025837302208,
+"alt_m": 325.831,
+"range_m": 69469.0,
+"magvar": 338.0,
+"ident": "CL",
+"region": "K1",
+"airport": "KCLM",
+"name": "ELWHA (PORT ANGELES)"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 396.0,
+"lat": 48.052777983248234,
+"lon": -122.28874996304512,
+"alt_m": 3.048,
+"range_m": 69469.0,
+"magvar": 340.0,
+"ident": "PA",
+"region": "K1",
+"airport": "KPAE",
+"name": "RITTS (EVERETT)"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 382.0,
+"lat": 48.07605553418398,
+"lon": -122.1539443731308,
+"alt_m": 18.592,
+"range_m": 69469.0,
+"magvar": 340.0,
+"ident": "AW",
+"region": "K1",
+"airport": "KAWO",
+"name": "WATON (ARLINGTON)"
+},
+{
+"kind": "MKR",
+"type": 1,
+"heading": 178.59375,
+"lat": 48.80899731069803,
+"lon": -122.53758609294891,
+"alt_m": 51.816,
+"ident": "",
+"region": ""
+},
+{
+"kind": "MKR",
+"type": 2,
+"heading": 178.59375,
+"lat": 48.899100087583065,
+"lon": -122.53477200865746,
+"alt_m": 51.816,
+"ident": "BL",
+"region": ""
+},
+{
+"kind": "MKR",
+"type": 1,
+"heading": 104.0625,
+"lat": 48.12286410480738,
+"lon": -123.52203592658043,
+"alt_m": 88.696,
+"ident": "",
+"region": ""
+},
+{
+"kind": "MKR",
+"type": 2,
+"heading": 104.0625,
+"lat": 48.15020553767681,
+"lon": -123.67025837302208,
+"alt_m": 88.696,
+"ident": "CL",
+"region": ""
+},
+{
+"kind": "MKR",
+"type": 2,
+"heading": 178.59375,
+"lat": 48.052777983248234,
+"lon": -122.28874996304512,
+"alt_m": 184.708,
+"ident": "PA",
+"region": ""
+},
+{
+"kind": "MKR",
+"type": 2,
+"heading": 358.59375,
+"lat": 48.07605553418398,
+"lon": -122.1539443731308,
+"alt_m": 41.757,
+"ident": "AW",
+"region": ""
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 29,
+"lat": 47.515460439026356,
+"lon": -122.29047685861588,
+"alt_m": 5.486,
+"freq": 110.9,
+"range_m": 50017.0,
+"magvar": 340.0,
+"ident": "IBFI",
+"region": "",
+"airport": "KBFI",
+"loc_runway": 13,
+"loc_designator": 2,
+"loc_heading": 150.24000549316406,
+"loc_width": 3.819999933242798,
+"gs_lat": 47.53909304738045,
+"gs_lon": -122.30917096138,
+"gs_alt_m": 5.486,
+"gs_pitch": 3.0,
+"dme_lat": 47.515459433197975,
+"dme_lon": -122.29047909379005,
+"dme_alt_m": 5.486,
+"name": "ILS/DME 13R"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 29,
+"lat": 47.54480514675379,
+"lon": -122.31528460979462,
+"alt_m": 5.486,
+"freq": 110.9,
+"range_m": 50017.0,
+"magvar": 340.0,
+"ident": "ICHJ",
+"region": "",
+"airport": "KBFI",
+"loc_runway": 31,
+"loc_designator": 1,
+"loc_heading": 330.239990234375,
+"loc_width": 3.640000104904175,
+"gs_lat": 47.52137068659067,
+"gs_lon": -122.29423999786377,
+"gs_alt_m": 5.486,
+"gs_pitch": 3.0999999046325684,
+"dme_lat": 47.51497630029917,
+"dme_lon": -122.29149028658867,
+"dme_alt_m": 5.486,
+"name": "ILS/DME 31L"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 13,
+"lat": 47.25840289145708,
+"lon": -122.57983312010765,
+"alt_m": 89.001,
+"freq": 109.1,
+"range_m": 50017.0,
+"magvar": 340.29998779296875,
+"ident": "ITIW",
+"region": "",
+"airport": "KTIW",
+"loc_runway": 17,
+"loc_designator": 0,
+"loc_heading": 187.0,
+"loc_width": 6.0,
+"gs_lat": 47.27260284125805,
+"gs_lon": -122.57869184017181,
+"gs_alt_m": 89.001,
+"gs_pitch": 3.0,
+"name": "ILS 17"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 13,
+"lat": 47.15885002166033,
+"lon": -122.47660920023918,
+"alt_m": 98.45,
+"freq": 108.5,
+"range_m": 50017.0,
+"magvar": 340.0,
+"ident": "ITCM",
+"region": "",
+"airport": "KTCM",
+"loc_runway": 34,
+"loc_designator": 0,
+"loc_heading": 359.75,
+"loc_width": 5.0,
+"gs_lat": 47.12694447487593,
+"gs_lon": -122.47419700026512,
+"gs_alt_m": 98.45,
+"gs_pitch": 3.0,
+"name": "CAT II ILS 34"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 13,
+"lat": 47.12084446102381,
+"lon": -122.4763660132885,
+"alt_m": 98.45,
+"freq": 109.9,
+"range_m": 50017.0,
+"magvar": 340.0,
+"ident": "IMAR",
+"region": "",
+"airport": "KTCM",
+"loc_runway": 16,
+"loc_designator": 0,
+"loc_heading": 179.75,
+"loc_width": 3.5829684734344482,
+"gs_lat": 47.14866667985916,
+"gs_lon": -122.474475055933,
+"gs_alt_m": 98.45,
+"gs_pitch": 3.0,
+"name": "ILS 16"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 29,
+"lat": 47.464918568730354,
+"lon": -122.31099933385849,
+"alt_m": 131.978,
+"freq": 111.7,
+"range_m": 50017.0,
+"magvar": 341.0,
+"ident": "ITUC",
+"region": "",
+"airport": "KSEA",
+"loc_runway": 34,
+"loc_designator": 1,
+"loc_heading": 0.3400000035762787,
+"loc_width": 4.050000190734863,
+"gs_lat": 47.44026839733124,
+"gs_lon": -122.31285005807877,
+"gs_alt_m": 131.978,
+"gs_pitch": 3.299999952316284,
+"dme_lat": 47.43561007082462,
+"dme_lon": -122.31231138110161,
+"dme_alt_m": 131.978,
+"name": "ILS/DME 34L"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 29,
+"lat": 47.43560168892145,
+"lon": -122.31125593185425,
+"alt_m": 131.978,
+"freq": 111.7,
+"range_m": 50017.0,
+"magvar": 341.0,
+"ident": "ISZI",
+"region": "",
+"airport": "KSEA",
+"loc_runway": 16,
+"loc_designator": 2,
+"loc_heading": 180.33999633789062,
+"loc_width": 3.950000047683716,
+"gs_lat": 47.46057137846947,
+"gs_lon": -122.31265559792519,
+"gs_alt_m": 131.978,
+"gs_pitch": 3.0,
+"dme_lat": 47.43560168892145,
+"dme_lon": -122.31125593185425,
+"dme_alt_m": 131.978,
+"name": "CAT III ILS/DME 16R"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 29,
+"lat": 47.42923278361559,
+"lon": -122.30802789330482,
+"alt_m": 131.978,
+"freq": 110.3,
+"range_m": 50017.0,
+"magvar": 341.0,
+"ident": "ISNQ",
+"region": "",
+"airport": "KSEA",
+"loc_runway": 16,
+"loc_designator": 1,
+"loc_heading": 180.33999633789062,
+"loc_width": 3.190000057220459,
+"gs_lat": 47.4606578797102,
+"gs_lon": -122.3093694448471,
+"gs_alt_m": 131.978,
+"gs_pitch": 3.0,
+"dme_lat": 47.4341744184494,
+"dme_lon": -122.30627462267876,
+"dme_alt_m": 131.978,
+"name": "ILS/DME 16L"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 29,
+"lat": 47.464916221797466,
+"lon": -122.30771541595459,
+"alt_m": 131.978,
+"freq": 110.3,
+"range_m": 50017.0,
+"magvar": 341.0,
+"ident": "ISEA",
+"region": "",
+"airport": "KSEA",
+"loc_runway": 34,
+"loc_designator": 2,
+"loc_heading": 0.3400000035762787,
+"loc_width": 3.309999942779541,
+"gs_lat": 47.43411876261234,
+"gs_lon": -122.30637207627296,
+"gs_alt_m": 131.978,
+"gs_pitch": 2.799999952316284,
+"dme_lat": 47.43411876261234,
+"dme_lon": -122.30637207627296,
+"dme_alt_m": 131.978,
+"name": "ILS/DME 34R"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 13,
+"lat": 47.48100444674492,
+"lon": -122.77359321713448,
+"alt_m": 133.807,
+"freq": 111.1,
+"range_m": 50017.0,
+"magvar": 340.6000061035156,
+"ident": "IPWT",
+"region": "",
+"airport": "KPWT",
+"loc_runway": 19,
+"loc_designator": 0,
+"loc_heading": 212.75,
+"loc_width": 5.699999809265137,
+"gs_lat": 47.49422773718834,
+"gs_lon": -122.7593444287777,
+"gs_alt_m": 133.807,
+"gs_pitch": 3.0,
+"name": "ILS 19"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 13,
+"lat": 46.95889435708523,
+"lon": -122.90749177336693,
+"alt_m": 62.788,
+"freq": 111.9,
+"range_m": 50017.0,
+"magvar": 340.6000061035156,
+"ident": "IOLM",
+"region": "",
+"airport": "KOLM",
+"loc_runway": 17,
+"loc_designator": 0,
+"loc_heading": 191.2899932861328,
+"loc_width": 5.940000057220459,
+"gs_lat": 46.97454437613487,
+"gs_lon": -122.90455296635628,
+"gs_alt_m": 62.788,
+"gs_pitch": 3.0,
+"name": "ILS 17"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 13,
+"lat": 47.068688571453094,
+"lon": -122.57723540067673,
+"alt_m": 92.049,
+"freq": 108.3,
+"range_m": 50017.0,
+"magvar": 339.8999938964844,
+"ident": "IGRF",
+"region": "",
+"airport": "KGRF",
+"loc_runway": 15,
+"loc_designator": 0,
+"loc_heading": 167.11000061035156,
+"loc_width": 5.730000019073486,
+"gs_lat": 47.0850694924593,
+"gs_lon": -122.58119434118271,
+"gs_alt_m": 92.049,
+"gs_pitch": 3.0,
+"name": "ILS 15"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 13,
+"lat": 46.57295398414135,
+"lon": -120.56112170219421,
+"alt_m": 333.756,
+"freq": 110.1,
+"range_m": 50017.0,
+"magvar": 341.3999938964844,
+"ident": "IYKM",
+"region": "",
+"airport": "KYKM",
+"loc_runway": 27,
+"loc_designator": 0,
+"loc_heading": 290.0199890136719,
+"loc_width": 5.010000228881836,
+"gs_lat": 46.56547497957945,
+"gs_lon": -120.53526654839516,
+"gs_alt_m": 333.756,
+"gs_pitch": 3.0,
+"name": "ILS 27"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 21,
+"lat": 45.762769281864166,
+"lon": -122.85945430397987,
+"alt_m": 17.678,
+"freq": 111.1,
+"range_m": 50017.0,
+"magvar": 340.0,
+"ident": "IFKO",
+"region": "",
+"airport": "KSPB",
+"loc_runway": 15,
+"loc_designator": 0,
+"loc_heading": 168.6699981689453,
+"loc_width": 3.559999942779541,
+"dme_lat": 45.762769281864166,
+"dme_lon": -122.85945296287537,
+"dme_alt_m": 17.678,
+"name": "LOC/DME 15"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 13,
+"lat": 45.190196111798286,
+"lon": -123.15160140395164,
+"alt_m": 49.682,
+"freq": 110.9,
+"range_m": 50017.0,
+"magvar": 341.6000061035156,
+"ident": "IMMV",
+"region": "",
+"airport": "KMMV",
+"loc_runway": 22,
+"loc_designator": 0,
+"loc_heading": 237.14999389648438,
+"loc_width": 6.0,
+"gs_lat": 45.19739717245102,
+"gs_lon": -123.13315540552139,
+"gs_alt_m": 49.682,
+"gs_pitch": 3.0,
+"name": "ILS 22"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 13,
+"lat": 45.53282752633095,
+"lon": -122.94188931584358,
+"alt_m": 62.179,
+"freq": 110.7,
+"range_m": 50017.0,
+"magvar": 339.0,
+"ident": "IHIO",
+"region": "",
+"airport": "KHIO",
+"loc_runway": 12,
+"loc_designator": 0,
+"loc_heading": 143.63999938964844,
+"loc_width": 5.269999980926514,
+"gs_lat": 45.54824151098728,
+"gs_lon": -122.95636385679245,
+"gs_alt_m": 62.179,
+"gs_pitch": 3.0,
+"name": "ILS 12"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 29,
+"lat": 45.5967915058136,
+"lon": -122.60071724653244,
+"alt_m": 9.144,
+"freq": 111.3,
+"range_m": 50017.0,
+"magvar": 341.70001220703125,
+"ident": "IIAP",
+"region": "",
+"airport": "KPDX",
+"loc_runway": 28,
+"loc_designator": 2,
+"loc_heading": 299.0799865722656,
+"loc_width": 4.21999979019165,
+"gs_lat": 45.58434437960386,
+"gs_lon": -122.57361397147179,
+"gs_alt_m": 9.144,
+"gs_pitch": 3.0,
+"dme_lat": 45.596788823604584,
+"dme_lon": -122.60071948170662,
+"dme_alt_m": 9.144,
+"name": "ILS/DME 28R"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 29,
+"lat": 45.57875767350197,
+"lon": -122.57939502596855,
+"alt_m": 9.144,
+"freq": 110.5,
+"range_m": 50017.0,
+"magvar": 341.70001220703125,
+"ident": "IPDX",
+"region": "",
+"airport": "KPDX",
+"loc_runway": 10,
+"loc_designator": 2,
+"loc_heading": 119.05999755859375,
+"loc_width": 3.25,
+"gs_lat": 45.59275008738041,
+"gs_lon": -122.61868044734001,
+"gs_alt_m": 9.144,
+"gs_pitch": 3.0,
+"dme_lat": 45.57875834405422,
+"dme_lon": -122.57939457893372,
+"dme_alt_m": 9.144,
+"name": "CAT III ILS/DME 10R"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 29,
+"lat": 45.58280747383833,
+"lon": -122.56484538316727,
+"alt_m": 9.144,
+"freq": 111.3,
+"range_m": 50017.0,
+"magvar": 341.70001220703125,
+"ident": "IVDG",
+"region": "",
+"airport": "KPDX",
+"loc_runway": 10,
+"loc_designator": 1,
+"loc_heading": 119.08000183105469,
+"loc_width": 4.449999809265137,
+"gs_lat": 45.59437785297632,
+"gs_lon": -122.59171396493912,
+"gs_alt_m": 9.144,
+"gs_pitch": 3.0,
+"dme_lat": 45.59750262647867,
+"dme_lon": -122.6002112030983,
+"dme_alt_m": 9.144,
+"name": "ILS/DME 10L"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 21,
+"lat": 45.23758068680763,
+"lon": -122.77174204587936,
+"alt_m": 60.96,
+"freq": 111.15,
+"range_m": 50017.0,
+"magvar": 341.70001220703125,
+"ident": "IUAO",
+"region": "",
+"airport": "KUAO",
+"loc_runway": 17,
+"loc_designator": 0,
+"loc_heading": 187.1300048828125,
+"loc_width": 6.679999828338623,
+"dme_lat": 45.23758068680763,
+"dme_lon": -122.77174159884453,
+"dme_alt_m": 60.96,
+"name": "LOC/DME 17"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 21,
+"lat": 45.58177348226309,
+"lon": -122.61774078011513,
+"alt_m": 9.144,
+"freq": 108.9,
+"range_m": 50017.0,
+"magvar": 341.70001220703125,
+"ident": "IGPO",
+"region": "",
+"airport": "KPDX",
+"loc_runway": 21,
+"loc_designator": 0,
+"loc_heading": 224.97000122070312,
+"loc_width": 5.0,
+"dme_lat": 45.58177214115858,
+"dme_lon": -122.61773899197578,
+"dme_alt_m": 9.144,
+"name": "LOC/DME 21"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 29,
+"lat": 45.59736683964729,
+"lon": -122.62716919183731,
+"alt_m": 9.144,
+"freq": 110.5,
+"range_m": 50017.0,
+"magvar": 341.70001220703125,
+"ident": "IJMJ",
+"region": "",
+"airport": "KPDX",
+"loc_runway": 28,
+"loc_designator": 1,
+"loc_heading": 299.05999755859375,
+"loc_width": 3.1600000858306885,
+"gs_lat": 45.58128599077463,
+"gs_lon": -122.58797496557236,
+"gs_alt_m": 9.144,
+"gs_pitch": 3.0,
+"dme_lat": 45.57964984327555,
+"dme_lon": -122.57923051714897,
+"dme_alt_m": 9.144,
+"name": "ILS/DME 28L"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 216.0,
+"lat": 47.149913907051086,
+"lon": -122.60457247495651,
+"alt_m": 104.546,
+"range_m": 69469.0,
+"magvar": 340.0,
+"ident": "GR",
+"region": "K1",
+"airport": "KGRF",
+"name": "GRAYE (FT LEWIS)"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 281.0,
+"lat": 47.53238618373871,
+"lon": -122.3069554567337,
+"alt_m": 5.181,
+"range_m": 69469.0,
+"magvar": 341.0,
+"ident": "SZ",
+"region": "K1",
+"airport": "KSEA",
+"name": "PARKK (SEATTLE)"
+},
+{
+"kind": "NDB",
+"type": 2,
+"freq": 362.0,
+"lat": 47.63247214257717,
+"lon": -122.38952770829201,
+"alt_m": 43.281,
+"range_m": 138937.0,
+"magvar": 340.0,
+"ident": "BF",
+"region": "K1",
+"airport": "KBFI",
+"name": "NOLLA (SEATTLE)"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 371.0,
+"lat": 46.525638811290264,
+"lon": -120.37219449877739,
+"alt_m": 366.674,
+"range_m": 69469.0,
+"magvar": 339.0,
+"ident": "YK",
+"region": "K1",
+"airport": "KYKM",
+"name": "DONNY (YAKIMA)"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 383.0,
+"lat": 45.24613056331873,
+"lon": -123.02973613142967,
+"alt_m": 48.463,
+"range_m": 69469.0,
+"magvar": 341.0,
+"ident": "MM",
+"region": "K1",
+"airport": "KMMV",
+"name": "MINNE (MC MINNVILLE)"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 356.0,
+"lat": 45.63025273382664,
+"lon": -123.04583072662354,
+"alt_m": 63.398,
+"range_m": 69469.0,
+"magvar": 339.0,
+"ident": "HI",
+"region": "K1",
+"airport": "KHIO",
+"name": "ABATE (PORTLAND)"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 332.0,
+"lat": 45.54112795740366,
+"lon": -122.46243864297867,
+"alt_m": 38.404,
+"range_m": 69469.0,
+"magvar": 340.0,
+"ident": "IA",
+"region": "K1",
+"airport": "KPDX",
+"name": "LAKER (PORTLAND)"
+},
+{
+"kind": "MKR",
+"type": 2,
+"heading": 149.0625,
+"lat": 47.63242620974779,
+"lon": -122.38981515169144,
+"alt_m": 5.486,
+"ident": "BF",
+"region": ""
+},
+{
+"kind": "MKR",
+"type": 2,
+"heading": 185.625,
+"lat": 47.3577918112278,
+"lon": -122.56221368908882,
+"alt_m": 89.001,
+"ident": "",
+"region": ""
+},
+{
+"kind": "MKR",
+"type": 2,
+"heading": 165.9375,
+"lat": 47.149913907051086,
+"lon": -122.60457247495651,
+"alt_m": 92.049,
+"ident": "GR",
+"region": ""
+},
+{
+"kind": "MKR",
+"type": 1,
+"heading": 185.625,
+"lat": 47.281930558383465,
+"lon": -122.5755724310875,
+"alt_m": 89.001,
+"ident": "",
+"region": ""
+},
+{
+"kind": "MKR",
+"type": 1,
+"heading": 358.59375,
+"lat": 47.11509715765715,
+"lon": -122.47623324394226,
+"alt_m": 98.45,
+"ident": "",
+"region": ""
+},
+{
+"kind": "MKR",
+"type": 0,
+"heading": 358.59375,
+"lat": 47.12065268307924,
+"lon": -122.47623324394226,
+"alt_m": 98.45,
+"ident": "",
+"region": ""
+},
+{
+"kind": "MKR",
+"type": 2,
+"heading": 180.0,
+"lat": 47.532210163772106,
+"lon": -122.30698049068451,
+"alt_m": 131.978,
+"ident": "SZ",
+"region": ""
+},
+{
+"kind": "MKR",
+"type": 1,
+"heading": 180.0,
+"lat": 47.47205760329962,
+"lon": -122.31105029582977,
+"alt_m": 131.978,
+"ident": "",
+"region": ""
+},
+{
+"kind": "MKR",
+"type": 0,
+"heading": 180.0,
+"lat": 47.46609639376402,
+"lon": -122.31093898415565,
+"alt_m": 131.978,
+"ident": "",
+"region": ""
+},
+{
+"kind": "MKR",
+"type": 1,
+"heading": 180.0,
+"lat": 47.47207436710596,
+"lon": -122.31099978089333,
+"alt_m": 131.978,
+"ident": "",
+"region": ""
+},
+{
+"kind": "MKR",
+"type": 1,
+"heading": 212.34375,
+"lat": 47.505416572093964,
+"lon": -122.75094464421272,
+"alt_m": 133.807,
+"ident": "",
+"region": ""
+},
+{
+"kind": "MKR",
+"type": 2,
+"heading": 212.34375,
+"lat": 47.571611143648624,
+"lon": -122.68627792596817,
+"alt_m": 133.807,
+"ident": "",
+"region": ""
+},
+{
+"kind": "MKR",
+"type": 2,
+"heading": 191.25,
+"lat": 47.05491676926613,
+"lon": -122.88038894534111,
+"alt_m": 62.788,
+"ident": "",
+"region": ""
+},
+{
+"kind": "MKR",
+"type": 1,
+"heading": 165.9375,
+"lat": 47.09607224911451,
+"lon": -122.58644163608551,
+"alt_m": 92.049,
+"ident": "",
+"region": ""
+},
+{
+"kind": "MKR",
+"type": 1,
+"heading": 289.6875,
+"lat": 46.562000177800655,
+"lon": -120.51741689443588,
+"alt_m": 333.756,
+"ident": "",
+"region": ""
+},
+{
+"kind": "MKR",
+"type": 2,
+"heading": 289.6875,
+"lat": 46.525638811290264,
+"lon": -120.37219449877739,
+"alt_m": 333.756,
+"ident": "YK",
+"region": ""
+},
+{
+"kind": "MKR",
+"type": 2,
+"heading": 236.25,
+"lat": 45.24613056331873,
+"lon": -123.02973613142967,
+"alt_m": 49.682,
+"ident": "MM",
+"region": ""
+},
+{
+"kind": "MKR",
+"type": 2,
+"heading": 143.4375,
+"lat": 45.63025273382664,
+"lon": -123.04583072662354,
+"alt_m": 62.179,
+"ident": "HI",
+"region": ""
+},
+{
+"kind": "MKR",
+"type": 1,
+"heading": 143.4375,
+"lat": 45.555644407868385,
+"lon": -122.96582758426666,
+"alt_m": 62.179,
+"ident": "",
+"region": ""
+},
+{
+"kind": "MKR",
+"type": 0,
+"heading": 118.125,
+"lat": 45.59630837291479,
+"lon": -122.6244530081749,
+"alt_m": 9.144,
+"ident": "",
+"region": ""
+},
+{
+"kind": "MKR",
+"type": 1,
+"heading": 118.125,
+"lat": 45.599480755627155,
+"lon": -122.63260826468468,
+"alt_m": 9.144,
+"ident": "",
+"region": ""
+},
+{
+"kind": "MKR",
+"type": 2,
+"heading": 298.125,
+"lat": 45.54112795740366,
+"lon": -122.46243864297867,
+"alt_m": 9.144,
+"ident": "IA",
+"region": ""
+},
+{
+"kind": "VOR",
+"type": 3,
+"flags": 16,
+"lat": 49.71250008791685,
+"lon": -124.89444449543953,
+"alt_m": 30.48,
+"freq": 110.4,
+"range_m": 361237.0,
+"magvar": 341.0,
+"ident": "UQQ",
+"region": "CY",
+"airport": "",
+"dme_lat": 49.71250008791685,
+"dme_lon": -124.89444449543953,
+"dme_alt_m": 30.48,
+"name": "COMOX"
+},
+{
+"kind": "VOR",
+"type": 3,
+"flags": 16,
+"lat": 49.83555547893047,
+"lon": -124.49916690587997,
+"alt_m": 129.54,
+"freq": 109.3,
+"range_m": 361237.0,
+"magvar": 0.0,
+"ident": "9S",
+"region": "CY",
+"airport": "",
+"dme_lat": 49.83555547893047,
+"dme_lon": -124.49916690587997,
+"dme_alt_m": 129.54,
+"name": "POWELL RIVER"
+},
+{
+"kind": "VOR",
+"type": 3,
+"flags": 16,
+"lat": 49.057222343981266,
+"lon": -123.87027785181999,
+"alt_m": 25.298,
+"freq": 111.4,
+"range_m": 361237.0,
+"magvar": 0.0,
+"ident": "1CD",
+"region": "CY",
+"airport": "",
+"dme_lat": 49.057222343981266,
+"dme_lon": -123.87027785181999,
+"dme_alt_m": 25.298,
+"name": "NANAIMO"
+},
+{
+"kind": "VOR",
+"type": 3,
+"flags": 49,
+"lat": 48.29989995807409,
+"lon": -124.62704166769981,
+"alt_m": 503.529,
+"freq": 112.2,
+"range_m": 361237.0,
+"magvar": 338.0,
+"ident": "TOU",
+"region": "K1",
+"airport": "",
+"dme_lat": 48.29989995807409,
+"dme_lon": -124.62704166769981,
+"dme_alt_m": 503.529,
+"name": "TATOOSH (NEAH BAY)"
+},
+{
+"kind": "VOR",
+"type": 3,
+"flags": 49,
+"lat": 49.38166670501232,
+"lon": -120.37388876080513,
+"alt_m": 1624.279,
+"freq": 113.9,
+"range_m": 361237.0,
+"magvar": 339.0,
+"ident": "YDC",
+"region": "CY",
+"airport": "",
+"dme_lat": 49.38166670501232,
+"dme_lon": -120.37388876080513,
+"dme_alt_m": 1624.279,
+"name": "PRINCETON"
+},
+{
+"kind": "VOR",
+"type": 3,
+"flags": 49,
+"lat": 49.07722223550081,
+"lon": -123.1491668522358,
+"alt_m": 5.181,
+"freq": 115.9,
+"range_m": 361237.0,
+"magvar": 339.0,
+"ident": "YVR",
+"region": "CY",
+"airport": "",
+"dme_lat": 49.07722223550081,
+"dme_lon": -123.1491668522358,
+"dme_alt_m": 5.181,
+"name": "VANCOUVER"
+},
+{
+"kind": "VOR",
+"type": 3,
+"flags": 49,
+"lat": 48.726944513618946,
+"lon": -123.48444432020187,
+"alt_m": 609.6,
+"freq": 113.7,
+"range_m": 361237.0,
+"magvar": 339.0,
+"ident": "YYJ",
+"region": "CY",
+"airport": "",
+"dme_lat": 48.726944513618946,
+"dme_lon": -123.48444432020187,
+"dme_alt_m": 609.6,
+"name": "VICTORIA"
+},
+{
+"kind": "VOR",
+"type": 3,
+"flags": 1,
+"lat": 49.21583343297243,
+"lon": -122.71499991416931,
+"alt_m": 13.411,
+"freq": 112.4,
+"range_m": 361237.0,
+"magvar": 339.0,
+"ident": "YPK",
+"region": "CY",
+"airport": "",
+"name": "PITT MEADOWS"
+},
+{
+"kind": "VOR",
+"type": 3,
+"flags": 49,
+"lat": 48.94528605043888,
+"lon": -122.57925555109978,
+"alt_m": 25.603,
+"freq": 113.0,
+"range_m": 361237.0,
+"magvar": 340.0,
+"ident": "HUH",
+"region": "K1",
+"airport": "",
+"dme_lat": 48.94528605043888,
+"dme_lon": -122.57925555109978,
+"dme_alt_m": 25.603,
+"name": "WHATCOM"
+},
+{
+"kind": "VOR",
+"type": 2,
+"flags": 49,
+"lat": 48.24469439685345,
+"lon": -122.72441670298576,
+"alt_m": 60.96,
+"freq": 117.2,
+"range_m": 111150.0,
+"magvar": 341.0,
+"ident": "CVV",
+"region": "K1",
+"airport": "",
+"dme_lat": 48.24469439685345,
+"dme_lon": -122.72441670298576,
+"dme_alt_m": 60.96,
+"name": "PENN COVE"
+},
+{
+"kind": "VOR",
+"type": 3,
+"flags": 16,
+"lat": 48.35489731281996,
+"lon": -122.66173616051674,
+"alt_m": 15.544,
+"freq": 113.8,
+"range_m": 361237.0,
+"magvar": 339.0,
+"ident": "NUW",
+"region": "K1",
+"airport": "",
+"dme_lat": 48.35489731281996,
+"dme_lon": -122.66173616051674,
+"dme_alt_m": 15.544,
+"name": "WHIDBEY ISLAND (OAK HARBOR)"
+},
+{
+"kind": "VOR",
+"type": 2,
+"flags": 49,
+"lat": 47.9198332875967,
+"lon": -122.27783337235451,
+"alt_m": 204.216,
+"freq": 110.6,
+"range_m": 111150.0,
+"magvar": 340.0,
+"ident": "PAE",
+"region": "K1",
+"airport": "",
+"dme_lat": 47.9198332875967,
+"dme_lon": -122.27783337235451,
+"dme_alt_m": 204.216,
+"name": "PAINE (EVERETT)"
+},
+{
+"kind": "VOR",
+"type": 3,
+"flags": 49,
+"lat": 46.94704167544842,
+"lon": -124.14926916360855,
+"alt_m": 3.048,
+"freq": 117.7,
+"range_m": 361237.0,
+"magvar": 341.0,
+"ident": "HQM",
+"region": "K1",
+"airport": "",
+"dme_lat": 46.94704167544842,
+"dme_lon": -124.14926916360855,
+"dme_alt_m": 3.048,
+"name": "HOQUIAM"
+},
+{
+"kind": "VOR",
+"type": 2,
+"flags": 49,
+"lat": 46.16168886423111,
+"lon": -123.88036385178566,
+"alt_m": 3.048,
+"freq": 114.0,
+"range_m": 111150.0,
+"magvar": 341.0,
+"ident": "AST",
+"region": "K1",
+"airport": "",
+"dme_lat": 46.16168886423111,
+"dme_lon": -123.88036385178566,
+"dme_alt_m": 3.048,
+"name": "ASTORIA"
+},
+{
+"kind": "VOR",
+"type": 3,
+"flags": 49,
+"lat": 47.43537772446871,
+"lon": -122.30960860848427,
+"alt_m": 103.632,
+"freq": 116.8,
+"range_m": 361237.0,
+"magvar": 341.0,
+"ident": "SEA",
+"region": "K1",
+"airport": "",
+"dme_lat": 47.43537772446871,
+"dme_lon": -122.30960860848427,
+"dme_alt_m": 103.632,
+"name": "SEATTLE"
+},
+{
+"kind": "VOR",
+"type": 1,
+"flags": 49,
+"lat": 47.14765548706055,
+"lon": -122.47503876686096,
+"alt_m": 86.563,
+"freq": 109.6,
+"range_m": 69469.0,
+"magvar": 338.0,
+"ident": "TCM",
+"region": "K1",
+"airport": "",
+"dme_lat": 47.14765548706055,
+"dme_lon": -122.47503876686096,
+"dme_alt_m": 86.563,
+"name": "MC CHORD (TACOMA)"
+},
+{
+"kind": "VOR",
+"type": 3,
+"flags": 49,
+"lat": 46.97163887321949,
+"lon": -122.90183320641518,
+"alt_m": 60.96,
+"freq": 113.4,
+"range_m": 361237.0,
+"magvar": 341.0,
+"ident": "OLM",
+"region": "K1",
+"airport": "",
+"dme_lat": 46.97163887321949,
+"dme_lon": -122.90183320641518,
+"dme_alt_m": 60.96,
+"name": "OLYMPIA"
+},
+{
+"kind": "VOR",
+"type": 2,
+"flags": 49,
+"lat": 47.39969730377197,
+"lon": -120.21086096763611,
+"alt_m": 373.075,
+"freq": 111.0,
+"range_m": 111150.0,
+"magvar": 341.0,
+"ident": "EAT",
+"region": "K1",
+"airport": "",
+"dme_lat": 47.39969730377197,
+"dme_lon": -120.21086096763611,
+"dme_alt_m": 373.075,
+"name": "WENATCHEE"
+},
+{
+"kind": "VOR",
+"type": 3,
+"flags": 49,
+"lat": 47.024349980056286,
+"lon": -120.45839712023735,
+"alt_m": 539.496,
+"freq": 117.9,
+"range_m": 361237.0,
+"magvar": 339.0,
+"ident": "ELN",
+"region": "K1",
+"airport": "",
+"dme_lat": 47.024349980056286,
+"dme_lon": -120.45839712023735,
+"dme_alt_m": 539.496,
+"name": "ELLENSBURG"
+},
+{
+"kind": "VOR",
+"type": 3,
+"flags": 49,
+"lat": 46.57024998217821,
+"lon": -120.44463872909546,
+"alt_m": 298.704,
+"freq": 116.0,
+"range_m": 361237.0,
+"magvar": 339.0,
+"ident": "YKM",
+"region": "K1",
+"airport": "",
+"dme_lat": 46.57024998217821,
+"dme_lon": -120.44463872909546,
+"dme_alt_m": 298.704,
+"name": "YAKIMA"
+},
+{
+"kind": "VOR",
+"type": 3,
+"flags": 49,
+"lat": 45.74780825525522,
+"lon": -122.59153604507446,
+"alt_m": 77.114,
+"freq": 116.6,
+"range_m": 361237.0,
+"magvar": 339.0,
+"ident": "BTG",
+"region": "K1",
+"airport": "",
+"dme_lat": 45.74780825525522,
+"dme_lon": -122.59153604507446,
+"dme_alt_m": 77.114,
+"name": "BATTLE GROUND"
+},
+{
+"kind": "VOR",
+"type": 3,
+"flags": 49,
+"lat": 45.35322781652212,
+"lon": -122.9781585931778,
+"alt_m": 438.912,
+"freq": 117.4,
+"range_m": 361237.0,
+"magvar": 339.0,
+"ident": "UBG",
+"region": "K1",
+"airport": "",
+"dme_lat": 45.35322781652212,
+"dme_lon": -122.9781585931778,
+"dme_alt_m": 438.912,
+"name": "NEWBERG"
+},
+{
+"kind": "VOR",
+"type": 3,
+"flags": 16,
+"lat": 45.58863054960966,
+"lon": -122.61124983429909,
+"alt_m": 6.705,
+"freq": 109.2,
+"range_m": 361237.0,
+"magvar": 340.0,
+"ident": "CBU",
+"region": "K1",
+"airport": "",
+"dme_lat": 45.58863054960966,
+"dme_lon": -122.61124983429909,
+"dme_alt_m": 6.705,
+"name": "COLUMBIA (PORTLAND)"
+},
+{
+"kind": "VOR",
+"type": 2,
+"flags": 49,
+"lat": 45.59369456022978,
+"lon": -122.60626941919327,
+"alt_m": 7.01,
+"freq": 111.8,
+"range_m": 111150.0,
+"magvar": 340.0,
+"ident": "PDX",
+"region": "K1",
+"airport": "",
+"dme_lat": 45.59369456022978,
+"dme_lon": -122.60626941919327,
+"dme_alt_m": 7.01,
+"name": "PORTLAND"
+},
+{
+"kind": "VOR",
+"type": 3,
+"flags": 49,
+"lat": 45.71356683969498,
+"lon": -121.10084742307663,
+"alt_m": 981.456,
+"freq": 112.3,
+"range_m": 361237.0,
+"magvar": 339.0,
+"ident": "LTJ",
+"region": "K1",
+"airport": "",
+"dme_lat": 45.71356683969498,
+"dme_lon": -121.10084742307663,
+"dme_alt_m": 981.456,
+"name": "KLICKITAT (THE DALLES)"
+},
+{
+"kind": "NDB",
+"type": 3,
+"freq": 236.0,
+"lat": 50.702777691185474,
+"lon": -121.32055565714836,
+"alt_m": 603.808,
+"range_m": 208406.0,
+"magvar": 339.0,
+"ident": "YZA",
+"region": "CY",
+"airport": "",
+"name": "ASHCROFT"
+},
+{
+"kind": "NDB",
+"type": 2,
+"freq": 223.0,
+"lat": 50.683611296117306,
+"lon": -120.33527791500092,
+"alt_m": 354.177,
+"range_m": 138937.0,
+"magvar": 340.0,
+"ident": "YKA",
+"region": "CY",
+"airport": "",
+"name": "KAMLOOPS"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 382.0,
+"lat": 49.83666658401489,
+"lon": -124.50138911604881,
+"alt_m": 109.118,
+"range_m": 69469.0,
+"magvar": 339.0,
+"ident": "YPW",
+"region": "CY",
+"airport": "",
+"name": "POWELL RIVER"
+},
+{
+"kind": "NDB",
+"type": 2,
+"freq": 359.0,
+"lat": 49.046944454312325,
+"lon": -125.70416674017906,
+"alt_m": 4.572,
+"range_m": 138937.0,
+"magvar": 341.0,
+"ident": "YAZ",
+"region": "CY",
+"airport": "",
+"name": "TOFINO"
+},
+{
+"kind": "NDB",
+"type": 2,
+"freq": 251.0,
+"lat": 49.127777852118015,
+"lon": -123.87166678905487,
+"alt_m": 3.352,
+"range_m": 138937.0,
+"magvar": 340.0,
+"ident": "YCD",
+"region": "CY",
+"airport": "",
+"name": "NANAIMO"
+},
+{
+"kind": "NDB",
+"type": 2,
+"freq": 245.0,
+"lat": 49.38638906925917,
+"lon": -121.42416670918465,
+"alt_m": 107.594,
+"range_m": 138937.0,
+"magvar": 340.0,
+"ident": "HE",
+"region": "CY",
+"airport": "",
+"name": "HOPE"
+},
+{
+"kind": "NDB",
+"type": 2,
+"freq": 326.0,
+"lat": 49.46944434195757,
+"lon": -120.51666676998138,
+"alt_m": 742.797,
+"range_m": 138937.0,
+"magvar": 342.0,
+"ident": "DC",
+"region": "CY",
+"airport": "",
+"name": "PRINCETON"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 266.0,
+"lat": 49.17277794331312,
+"lon": -123.05722206830978,
+"alt_m": 4.267,
+"range_m": 69469.0,
+"magvar": 341.0,
+"ident": "VR",
+"region": "CY",
+"airport": "",
+"name": "VANCOUVER"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 284.0,
+"lat": 48.52684736251831,
+"lon": -123.02790552377701,
+"alt_m": 54.864,
+"range_m": 69469.0,
+"magvar": 340.0,
+"ident": "FHR",
+"region": "K1",
+"airport": "",
+"name": "FRIDAY HARBOR"
+},
+{
+"kind": "NDB",
+"type": 2,
+"freq": 200.0,
+"lat": 48.644166849553585,
+"lon": -123.39944422245026,
+"alt_m": 2.438,
+"range_m": 138937.0,
+"magvar": 341.0,
+"ident": "YJ",
+"region": "CY",
+"airport": "",
+"name": "VICTORIA"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 378.0,
+"lat": 48.87388899922371,
+"lon": -123.29000025987625,
+"alt_m": 0.0,
+"range_m": 69469.0,
+"magvar": 340.0,
+"ident": "AP",
+"region": "CY",
+"airport": "",
+"name": "ACTIVE PASS"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 293.0,
+"lat": 48.67083337157965,
+"lon": -123.53694453835487,
+"alt_m": 61.874,
+"range_m": 69469.0,
+"magvar": 341.0,
+"ident": "MB",
+"region": "CY",
+"airport": "",
+"name": "MILL BAY (VICTORIA)"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 332.0,
+"lat": 49.00323048233986,
+"lon": -122.75039747357368,
+"alt_m": 11.277,
+"range_m": 69469.0,
+"magvar": 341.0,
+"ident": "WC",
+"region": "CY",
+"airport": "",
+"name": "WHITE ROCK"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 344.0,
+"lat": 49.01555556803942,
+"lon": -122.4877779185772,
+"alt_m": 67.97,
+"range_m": 69469.0,
+"magvar": 341.0,
+"ident": "XX",
+"region": "CY",
+"airport": "",
+"name": "ABBOTSFORD"
+},
+{
+"kind": "NDB",
+"type": 2,
+"freq": 214.0,
+"lat": 49.02111109346151,
+"lon": -122.04972222447395,
+"alt_m": 255.117,
+"range_m": 138937.0,
+"magvar": 340.0,
+"ident": "LU",
+"region": "CY",
+"airport": "",
+"name": "CULTUS"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 515.0,
+"lat": 48.15020553767681,
+"lon": -123.67025837302208,
+"alt_m": 325.831,
+"range_m": 69469.0,
+"magvar": 338.0,
+"ident": "CL",
+"region": "K1",
+"airport": "",
+"name": "ELWHA (PORT ANGELES)"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 356.0,
+"lat": 48.47926665097475,
+"lon": -122.92101100087166,
+"alt_m": 60.35,
+"range_m": 69469.0,
+"magvar": 339.0,
+"ident": "OPZ",
+"region": "K1",
+"airport": "",
+"name": "LOPEZ ISLAND"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 396.0,
+"lat": 48.052777983248234,
+"lon": -122.28874996304512,
+"alt_m": 3.048,
+"range_m": 69469.0,
+"magvar": 340.0,
+"ident": "PA",
+"region": "K1",
+"airport": "",
+"name": "RITTS (EVERETT)"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 240.0,
+"lat": 48.468597158789635,
+"lon": -122.41869449615479,
+"alt_m": 28.346,
+"range_m": 69469.0,
+"magvar": 339.0,
+"ident": "BVS",
+"region": "K1",
+"airport": "",
+"name": "SKAGIT/BAYVIEW (BURLINGTON)"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 271.0,
+"lat": 45.48480022698641,
+"lon": -123.85623872280121,
+"alt_m": 6.096,
+"range_m": 69469.0,
+"magvar": 341.0,
+"ident": "TKW",
+"region": "K1",
+"airport": "",
+"name": "WILSON (TILLAMOOK)"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 348.0,
+"lat": 47.24811125546694,
+"lon": -123.08636114001274,
+"alt_m": 64.008,
+"range_m": 69469.0,
+"magvar": 341.0,
+"ident": "MNC",
+"region": "K1",
+"airport": "",
+"name": "MASON CO. (SHELTON)"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 274.0,
+"lat": 47.41059444844723,
+"lon": -122.83878073096275,
+"alt_m": 89.916,
+"range_m": 69469.0,
+"magvar": 340.0,
+"ident": "CAN",
+"region": "K1",
+"airport": "",
+"name": "CARNEY (BREMERTON)"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 206.0,
+"lat": 47.49230559915304,
+"lon": -122.75659158825874,
+"alt_m": 149.961,
+"range_m": 69469.0,
+"magvar": 340.0,
+"ident": "PWT",
+"region": "K1",
+"airport": "",
+"name": "KITSAP (BREMERTON)"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 224.0,
+"lat": 47.3640862852335,
+"lon": -122.30897203087807,
+"alt_m": 97.536,
+"range_m": 69469.0,
+"magvar": 341.0,
+"ident": "ODD",
+"region": "K1",
+"airport": "",
+"name": "DONDO (SEATTLE)"
+},
+{
+"kind": "NDB",
+"type": 2,
+"freq": 362.0,
+"lat": 47.63247214257717,
+"lon": -122.38952770829201,
+"alt_m": 41.148,
+"range_m": 138937.0,
+"magvar": 340.0,
+"ident": "BF",
+"region": "K1",
+"airport": "",
+"name": "NOLLA (SEATTLE)"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 216.0,
+"lat": 47.149913907051086,
+"lon": -122.60457247495651,
+"alt_m": 104.546,
+"range_m": 69469.0,
+"magvar": 342.0,
+"ident": "GR",
+"region": "K1",
+"airport": "",
+"name": "GRAYE (FT LEWIS)"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 353.0,
+"lat": 47.49543339014053,
+"lon": -122.21473351120949,
+"alt_m": 6.096,
+"range_m": 69469.0,
+"magvar": 340.0,
+"ident": "RNT",
+"region": "K1",
+"airport": "",
+"name": "RENTON"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 219.0,
+"lat": 46.47600017488003,
+"lon": -122.81691670417786,
+"alt_m": 113.08,
+"range_m": 69469.0,
+"magvar": 339.0,
+"ident": "TDO",
+"region": "K1",
+"airport": "",
+"name": "TOLEDO"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 328.0,
+"lat": 47.007958330214024,
+"lon": -122.55643039941788,
+"alt_m": 93.878,
+"range_m": 69469.0,
+"magvar": 342.0,
+"ident": "LAC",
+"region": "K1",
+"airport": "",
+"name": "LACOMAS (FT LEWIS)"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 371.0,
+"lat": 46.525638811290264,
+"lon": -120.37219449877739,
+"alt_m": 366.674,
+"range_m": 69469.0,
+"magvar": 339.0,
+"ident": "YK",
+"region": "K1",
+"airport": "",
+"name": "DONNY (YAKIMA)"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 256.0,
+"lat": 46.15547217428684,
+"lon": -122.9126389324665,
+"alt_m": 7.01,
+"range_m": 69469.0,
+"magvar": 339.0,
+"ident": "LSO",
+"region": "K1",
+"airport": "",
+"name": "KELSO"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 201.0,
+"lat": 46.13952778279781,
+"lon": -123.58729988336563,
+"alt_m": 220.065,
+"range_m": 69469.0,
+"magvar": 339.0,
+"ident": "PEN",
+"region": "K1",
+"airport": "",
+"name": "KARPEN (ASTORIA)"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 332.0,
+"lat": 45.54112795740366,
+"lon": -122.46243864297867,
+"alt_m": 38.1,
+"range_m": 69469.0,
+"magvar": 340.0,
+"ident": "IA",
+"region": "K1",
+"airport": "",
+"name": "LAKER (PORTLAND)"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 13,
+"lat": 44.57125023007393,
+"lon": -124.05835255980492,
+"alt_m": 48.768,
+"freq": 111.5,
+"range_m": 50017.0,
+"magvar": 341.70001220703125,
+"ident": "IONP",
+"region": "",
+"airport": "KONP",
+"loc_runway": 16,
+"loc_designator": 0,
+"loc_heading": 177.3300018310547,
+"loc_width": 6.0,
+"gs_lat": 44.58381939679384,
+"gs_lon": -124.05773609876633,
+"gs_alt_m": 48.768,
+"gs_pitch": 3.0,
+"name": "ILS 16"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 350.0,
+"lat": 44.67600021511316,
+"lon": -124.06533345580101,
+"alt_m": 103.327,
+"range_m": 69469.0,
+"magvar": 341.0,
+"ident": "ON",
+"region": "K1",
+"airport": "KONP",
+"name": "AGGET (NEWPORT)"
+},
+{
+"kind": "MKR",
+"type": 2,
+"heading": 177.1875,
+"lat": 44.67600021511316,
+"lon": -124.06533345580101,
+"alt_m": 48.768,
+"ident": "ON",
+"region": ""
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 29,
+"lat": 44.919297359883785,
+"lon": -123.00921902060509,
+"alt_m": 65.227,
+"freq": 110.3,
+"range_m": 50017.0,
+"magvar": 342.0,
+"ident": "ISLE",
+"region": "",
+"airport": "KSLE",
+"loc_runway": 31,
+"loc_designator": 0,
+"loc_heading": 330.1300048828125,
+"loc_width": 5.400000095367432,
+"gs_lat": 44.90566670894623,
+"gs_lon": -122.99639984965324,
+"gs_alt_m": 65.227,
+"gs_pitch": 3.0,
+"dme_lat": 44.919297359883785,
+"dme_lon": -123.00921946763992,
+"dme_alt_m": 65.227,
+"name": "ILS/DME 31"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 13,
+"lat": 44.483861178159714,
+"lon": -123.2944205403328,
+"alt_m": 74.98,
+"freq": 111.9,
+"range_m": 50017.0,
+"magvar": 341.79998779296875,
+"ident": "ICVO",
+"region": "",
+"airport": "KCVO",
+"loc_runway": 17,
+"loc_designator": 0,
+"loc_heading": 186.9499969482422,
+"loc_width": 5.559999942779541,
+"gs_lat": 44.50134448707104,
+"gs_lon": -123.29298332333565,
+"gs_alt_m": 74.98,
+"gs_pitch": 3.0,
+"name": "ILS 17"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 29,
+"lat": 44.10942245274782,
+"lon": -123.2187531888485,
+"alt_m": 112.471,
+"freq": 109.5,
+"range_m": 50017.0,
+"magvar": 342.0,
+"ident": "IEUG",
+"region": "",
+"airport": "KEUG",
+"loc_runway": 16,
+"loc_designator": 0,
+"loc_heading": 179.3699951171875,
+"loc_width": 5.210000038146973,
+"gs_lat": 44.132830426096916,
+"gs_lon": -123.22063878178596,
+"gs_alt_m": 112.471,
+"gs_pitch": 3.0,
+"dme_lat": 44.109422117471695,
+"dme_lon": -123.21876391768456,
+"dme_alt_m": 112.471,
+"name": "CAT II ILS/DME 16"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 13,
+"lat": 44.24815133213997,
+"lon": -121.16510152816772,
+"alt_m": 937.869,
+"freq": 109.1,
+"range_m": 50017.0,
+"magvar": 342.20001220703125,
+"ident": "IRDM",
+"region": "",
+"airport": "KRDM",
+"loc_runway": 22,
+"loc_designator": 0,
+"loc_heading": 240.30999755859375,
+"loc_width": 4.989999771118164,
+"gs_lat": 44.25693891942501,
+"gs_lon": -121.14053070545197,
+"gs_alt_m": 937.869,
+"gs_pitch": 3.0,
+"name": "ILS 22"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 266.0,
+"lat": 44.847433269023895,
+"lon": -122.95101955533028,
+"alt_m": 92.964,
+"range_m": 69469.0,
+"magvar": 341.0,
+"ident": "SL",
+"region": "K1",
+"airport": "KSLE",
+"name": "TURNO (SALEM)"
+},
+{
+"kind": "MKR",
+"type": 3,
+"heading": 329.0625,
+"lat": 44.99896936118603,
+"lon": -123.07722240686417,
+"alt_m": 65.227,
+"ident": "",
+"region": ""
+},
+{
+"kind": "MKR",
+"type": 2,
+"heading": 329.0625,
+"lat": 44.847433269023895,
+"lon": -122.95101955533028,
+"alt_m": 65.227,
+"ident": "SL",
+"region": ""
+},
+{
+"kind": "MKR",
+"type": 2,
+"heading": 185.625,
+"lat": 44.57742769271135,
+"lon": -123.27585026621819,
+"alt_m": 74.98,
+"ident": "",
+"region": ""
+},
+{
+"kind": "MKR",
+"type": 1,
+"heading": 178.59375,
+"lat": 44.14230566471815,
+"lon": -123.21924984455109,
+"alt_m": 112.471,
+"ident": "",
+"region": ""
+},
+{
+"kind": "MKR",
+"type": 0,
+"heading": 178.59375,
+"lat": 44.13799736648798,
+"lon": -123.21919441223145,
+"alt_m": 112.471,
+"ident": "",
+"region": ""
+},
+{
+"kind": "VOR",
+"type": 3,
+"flags": 49,
+"lat": 44.575366750359535,
+"lon": -124.06061947345734,
+"alt_m": 45.72,
+"freq": 117.1,
+"range_m": 361237.0,
+"magvar": 341.0,
+"ident": "ONP",
+"region": "K1",
+"airport": "",
+"dme_lat": 44.575366750359535,
+"dme_lon": -124.06061947345734,
+"dme_alt_m": 45.72,
+"name": "NEWPORT"
+},
+{
+"kind": "VOR",
+"type": 3,
+"flags": 49,
+"lat": 44.49956953525543,
+"lon": -123.29366952180862,
+"alt_m": 76.2,
+"freq": 115.4,
+"range_m": 361237.0,
+"magvar": 342.0,
+"ident": "CVO",
+"region": "K1",
+"airport": "",
+"dme_lat": 44.49956953525543,
+"dme_lon": -123.29366952180862,
+"dme_alt_m": 76.2,
+"name": "CORVALLIS"
+},
+{
+"kind": "VOR",
+"type": 3,
+"flags": 49,
+"lat": 44.12088889628649,
+"lon": -123.22283327579498,
+"alt_m": 109.728,
+"freq": 112.9,
+"range_m": 361237.0,
+"magvar": 340.0,
+"ident": "EUG",
+"region": "K1",
+"airport": "",
+"dme_lat": 44.12088889628649,
+"dme_lon": -123.22283327579498,
+"dme_alt_m": 109.728,
+"name": "EUGENE"
+},
+{
+"kind": "VOR",
+"type": 3,
+"flags": 49,
+"lat": 44.25277780741453,
+"lon": -121.30352765321732,
+"alt_m": 1249.68,
+"freq": 117.6,
+"range_m": 361237.0,
+"magvar": 342.0,
+"ident": "DSD",
+"region": "K1",
+"airport": "",
+"dme_lat": 44.25277780741453,
+"dme_lon": -121.30352765321732,
+"dme_alt_m": 1249.68,
+"name": "DESCHUTES (REDMOND)"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 225.0,
+"lat": 44.613594599068165,
+"lon": -123.27065527439117,
+"alt_m": 100.584,
+"range_m": 69469.0,
+"magvar": 342.0,
+"ident": "LWG",
+"region": "K1",
+"airport": "",
+"name": "LEWISBURG (CORVALLIS)"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 260.0,
+"lat": 44.21283334493637,
+"lon": -123.22050020098686,
+"alt_m": 98.755,
+"range_m": 69469.0,
+"magvar": 341.0,
+"ident": "EU",
+"region": "K1",
+"airport": "",
+"name": "FRAKK (EUGENE)"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 411.0,
+"lat": 44.30797230452299,
+"lon": -121.01894438266754,
+"alt_m": 917.143,
+"range_m": 69469.0,
+"magvar": 342.0,
+"ident": "RD",
+"region": "K1",
+"airport": "",
+"name": "BODEY"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 29,
+"lat": 49.943917728960514,
+"lon": -119.37608510255814,
+"alt_m": 429.463,
+"freq": 111.3,
+"range_m": 50017.0,
+"magvar": 342.0,
+"ident": "ILW",
+"region": "",
+"airport": "CYLW",
+"loc_runway": 16,
+"loc_designator": 0,
+"loc_heading": 175.4600067138672,
+"loc_width": 4.817574977874756,
+"gs_lat": 49.96291112154722,
+"gs_lon": -119.37580570578575,
+"gs_alt_m": 429.463,
+"gs_pitch": 3.200000047683716,
+"dme_lat": 49.9630556255579,
+"dme_lon": -119.37694430351257,
+"dme_alt_m": 429.463,
+"name": "ILS/DME 16"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 53,
+"lat": 49.45250015705824,
+"lon": -119.60361108183861,
+"alt_m": 344.119,
+"freq": 110.3,
+"range_m": 50017.0,
+"magvar": 340.0,
+"ident": "XYF",
+"region": "",
+"airport": "CYYF",
+"loc_runway": 16,
+"loc_designator": 0,
+"loc_heading": 180.0,
+"loc_width": 5.0,
+"dme_lat": 49.45250015705824,
+"dme_lon": -119.60361108183861,
+"dme_alt_m": 344.119,
+"name": "LOC/DME 16"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 53,
+"lat": 49.25249990075827,
+"lon": -117.66249999403954,
+"alt_m": 494.995,
+"freq": 110.1,
+"range_m": 50017.0,
+"magvar": 341.0,
+"ident": "XCG",
+"region": "",
+"airport": "CYCG",
+"loc_runway": 15,
+"loc_designator": 0,
+"loc_heading": 196.0,
+"loc_width": 5.0,
+"dme_lat": 49.25249990075827,
+"dme_lon": -117.66249999403954,
+"dme_alt_m": 494.995,
+"name": "LOC/DME 15"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 21,
+"lat": 48.30828186124563,
+"lon": -116.55191704630852,
+"alt_m": 649.528,
+"freq": 109.1,
+"range_m": 50017.0,
+"magvar": 342.0,
+"ident": "IRPO",
+"region": "",
+"airport": "KSZT",
+"loc_runway": 1,
+"loc_designator": 0,
+"loc_heading": 32.08000183105469,
+"loc_width": 6.0,
+"dme_lat": 48.30826677381992,
+"dme_lon": -116.55188038945198,
+"dme_alt_m": 649.528,
+"name": "LOC/DME 01"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 13,
+"lat": 47.22825821489096,
+"lon": -119.3277333676815,
+"alt_m": 361.188,
+"freq": 109.5,
+"range_m": 50017.0,
+"magvar": 342.0,
+"ident": "IMWH",
+"region": "",
+"airport": "KMWH",
+"loc_runway": 32,
+"loc_designator": 2,
+"loc_heading": 342.1499938964844,
+"loc_width": 3.0,
+"gs_lat": 47.19285540282726,
+"gs_lon": -119.3125668168068,
+"gs_alt_m": 361.188,
+"gs_pitch": 3.0,
+"name": "ILS 32R"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 13,
+"lat": 47.6054435223341,
+"lon": -117.68883168697357,
+"alt_m": 750.417,
+"freq": 110.3,
+"range_m": 50017.0,
+"magvar": 341.0,
+"ident": "ISKA",
+"region": "",
+"airport": "KSKA",
+"loc_runway": 23,
+"loc_designator": 0,
+"loc_heading": 246.6999969482422,
+"loc_width": 5.0,
+"gs_lat": 47.62016650289297,
+"gs_lon": -117.63299435377121,
+"gs_alt_m": 750.417,
+"gs_pitch": 2.5,
+"name": "ILS 23"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 13,
+"lat": 47.611816450953484,
+"lon": -117.54747480154037,
+"alt_m": 722.985,
+"freq": 111.1,
+"range_m": 50017.0,
+"magvar": 341.6000061035156,
+"ident": "IGEG",
+"region": "",
+"airport": "KGEG",
+"loc_runway": 21,
+"loc_designator": 0,
+"loc_heading": 225.4600067138672,
+"loc_width": 3.9700000286102295,
+"gs_lat": 47.630194276571274,
+"gs_lon": -117.52212792634964,
+"gs_alt_m": 722.985,
+"gs_pitch": 3.0,
+"name": "CAT II ILS 21"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 29,
+"lat": 47.63310145586729,
+"lon": -117.51543805003166,
+"alt_m": 722.985,
+"freq": 111.9,
+"range_m": 50017.0,
+"magvar": 341.6000061035156,
+"ident": "IOLJ",
+"region": "",
+"airport": "KGEG",
+"loc_runway": 3,
+"loc_designator": 0,
+"loc_heading": 45.459999084472656,
+"loc_width": 5.0,
+"gs_lat": 47.61526107788086,
+"gs_lon": -117.53997758030891,
+"gs_alt_m": 722.985,
+"gs_pitch": 3.0,
+"dme_lat": 47.63310011476278,
+"dme_lon": -117.51543626189232,
+"dme_alt_m": 722.985,
+"name": "CAT III ILS/DME 03"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 13,
+"lat": 47.62373384088278,
+"lon": -117.62593656778336,
+"alt_m": 750.417,
+"freq": 110.3,
+"range_m": 50017.0,
+"magvar": 341.0,
+"ident": "IFRC",
+"region": "",
+"airport": "KSKA",
+"loc_runway": 5,
+"loc_designator": 0,
+"loc_heading": 67.0,
+"loc_width": 5.0,
+"gs_lat": 47.607386112213135,
+"gs_lon": -117.67693877220154,
+"gs_alt_m": 750.417,
+"gs_pitch": 3.0,
+"name": "ILS 05"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 61,
+"lat": 47.68177215009928,
+"lon": -117.32804998755455,
+"alt_m": 595.274,
+"freq": 111.7,
+"range_m": 50017.0,
+"magvar": 341.8999938964844,
+"ident": "IFLZ",
+"region": "",
+"airport": "KSFF",
+"loc_runway": 21,
+"loc_designator": 2,
+"loc_heading": 237.0,
+"loc_width": 6.0,
+"gs_lat": 47.68598321825266,
+"gs_lon": -117.31978878378868,
+"gs_alt_m": 595.274,
+"gs_pitch": 3.5999999046325684,
+"dme_lat": 47.68177215009928,
+"dme_lon": -117.32804998755455,
+"dme_alt_m": 595.274,
+"name": "ILS/DME 21R"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 13,
+"lat": 47.779802195727825,
+"lon": -116.80478006601334,
+"alt_m": 706.526,
+"freq": 110.7,
+"range_m": 50017.0,
+"magvar": 341.8999938964844,
+"ident": "ICOE",
+"region": "",
+"airport": "KCOE",
+"loc_runway": 5,
+"loc_designator": 0,
+"loc_heading": 70.02999877929688,
+"loc_width": 5.170000076293945,
+"gs_lat": 47.77182228863239,
+"gs_lon": -116.83340817689896,
+"gs_alt_m": 706.526,
+"gs_pitch": 3.0,
+"name": "ILS 05"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 5,
+"lat": 46.29900321364403,
+"lon": -119.30911257863045,
+"alt_m": 120.091,
+"freq": 110.5,
+"range_m": 50017.0,
+"magvar": 340.0,
+"ident": "IRLD",
+"region": "",
+"airport": "KRLD",
+"loc_runway": 19,
+"loc_designator": 0,
+"loc_heading": 205.55999755859375,
+"loc_width": 6.0,
+"name": "LOC 19"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 13,
+"lat": 46.25481080263853,
+"lon": -119.13519099354744,
+"alt_m": 124.053,
+"freq": 108.7,
+"range_m": 50017.0,
+"magvar": 341.6000061035156,
+"ident": "IPSC",
+"region": "",
+"airport": "KPSC",
+"loc_runway": 21,
+"loc_designator": 2,
+"loc_heading": 225.69000244140625,
+"loc_width": 5.190000057220459,
+"gs_lat": 46.26842234283686,
+"gs_lon": -119.11732792854309,
+"gs_alt_m": 124.053,
+"gs_pitch": 3.0,
+"name": "ILS 21R"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 13,
+"lat": 46.082862094044685,
+"lon": -118.29426348209381,
+"alt_m": 363.016,
+"freq": 111.7,
+"range_m": 50017.0,
+"magvar": 340.0,
+"ident": "IALW",
+"region": "",
+"airport": "KALW",
+"loc_runway": 20,
+"loc_designator": 0,
+"loc_heading": 216.13999938964844,
+"loc_width": 5.25,
+"gs_lat": 46.09691385179758,
+"gs_lon": -118.27790021896362,
+"gs_alt_m": 363.016,
+"gs_pitch": 3.0,
+"name": "ILS 20"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 13,
+"lat": 45.6953315064311,
+"lon": -118.85721132159233,
+"alt_m": 456.285,
+"freq": 110.3,
+"range_m": 50017.0,
+"magvar": 342.29998779296875,
+"ident": "IPDT",
+"region": "",
+"airport": "KPDT",
+"loc_runway": 25,
+"loc_designator": 0,
+"loc_heading": 269.8500061035156,
+"loc_width": 5.489999771118164,
+"gs_lat": 45.69633599370718,
+"gs_lon": -118.8328304886818,
+"gs_alt_m": 456.285,
+"gs_pitch": 3.0,
+"name": "ILS 25"
+},
+{
+"kind": "ILS",
+"type": 4,
+"flags": 13,
+"lat": 46.37388713657856,
+"lon": -117.02875256538391,
+"alt_m": 438.302,
+"freq": 109.7,
+"range_m": 50017.0,
+"magvar": 342.29998779296875,
+"ident": "ILWS",
+"region": "",
+"airport": "KLWS",
+"loc_runway": 26,
+"loc_designator": 0,
+"loc_heading": 278.80999755859375,
+"loc_width": 5.0,
+"gs_lat": 46.37073051184416,
+"gs_lon": -117.00576648116112,
+"gs_alt_m": 438.302,
+"gs_pitch": 3.0,
+"name": "ILS 26"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 408.0,
+"lat": 47.11554441601038,
+"lon": -119.27488043904305,
+"alt_m": 361.492,
+"range_m": 69469.0,
+"magvar": 342.0,
+"ident": "MW",
+"region": "K1",
+"airport": "KMWH",
+"name": "PELLY (MOSES LAKE)"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 388.0,
+"lat": 47.67688885331154,
+"lon": -117.45016649365425,
+"alt_m": 534.009,
+"range_m": 69469.0,
+"magvar": 342.0,
+"ident": "GE",
+"region": "K1",
+"airport": "KGEG",
+"name": "PHORT (SPOKANE)"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 347.0,
+"lat": 47.74283330887556,
+"lon": -116.96105539798737,
+"alt_m": 656.234,
+"range_m": 69469.0,
+"magvar": 341.0,
+"ident": "CO",
+"region": "K1",
+"airport": "KCOE",
+"name": "LEENY (COEUR D'ALENE)"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 260.0,
+"lat": 46.37046966701746,
+"lon": -119.25910010933876,
+"alt_m": 120.396,
+"range_m": 69469.0,
+"magvar": 340.0,
+"ident": "RL",
+"region": "K1",
+"airport": "KRLD",
+"name": "RIBOO (RICHLAND)"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 331.0,
+"lat": 46.338191628456116,
+"lon": -119.01247769594193,
+"alt_m": 198.424,
+"range_m": 69469.0,
+"magvar": 340.0,
+"ident": "PS",
+"region": "K1",
+"airport": "KPSC",
+"name": "DUNEZ (PASCO)"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 353.0,
+"lat": 46.175472401082516,
+"lon": -118.19608345627785,
+"alt_m": 445.312,
+"range_m": 69469.0,
+"magvar": 340.0,
+"ident": "AL",
+"region": "K1",
+"airport": "KALW",
+"name": "TRINA (WALLA WALLA)"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 230.0,
+"lat": 45.69552227854729,
+"lon": -118.73052790760994,
+"alt_m": 361.188,
+"range_m": 69469.0,
+"magvar": 340.0,
+"ident": "PD",
+"region": "K1",
+"airport": "KPDT",
+"name": "FORIS (PENDLETON)"
+},
+{
+"kind": "MKR",
+"type": 2,
+"heading": 341.71875,
+"lat": 47.11554441601038,
+"lon": -119.27488043904305,
+"alt_m": 361.188,
+"ident": "MW",
+"region": ""
+},
+{
+"kind": "MKR",
+"type": 0,
+"heading": 45.0,
+"lat": 47.6122110709548,
+"lon": -117.54688337445259,
+"alt_m": 722.985,
+"ident": "",
+"region": ""
+},
+{
+"kind": "MKR",
+"type": 0,
+"heading": 225.0,
+"lat": 47.63419445604086,
+"lon": -117.51377776265144,
+"alt_m": 722.985,
+"ident": "",
+"region": ""
+},
+{
+"kind": "MKR",
+"type": 1,
+"heading": 225.0,
+"lat": 47.6380554959178,
+"lon": -117.50802800059319,
+"alt_m": 722.985,
+"ident": "",
+"region": ""
+},
+{
+"kind": "MKR",
+"type": 2,
+"heading": 225.0,
+"lat": 47.67688885331154,
+"lon": -117.45016649365425,
+"alt_m": 722.985,
+"ident": "GE",
+"region": ""
+},
+{
+"kind": "MKR",
+"type": 1,
+"heading": 45.0,
+"lat": 47.60816663503647,
+"lon": -117.55297243595123,
+"alt_m": 722.985,
+"ident": "",
+"region": ""
+},
+{
+"kind": "MKR",
+"type": 2,
+"heading": 68.90625,
+"lat": 47.74283330887556,
+"lon": -116.96105539798737,
+"alt_m": 706.526,
+"ident": "CO",
+"region": ""
+},
+{
+"kind": "MKR",
+"type": 2,
+"heading": 205.3125,
+"lat": 46.37046966701746,
+"lon": -119.25910010933876,
+"alt_m": 120.091,
+"ident": "RL",
+"region": ""
+},
+{
+"kind": "MKR",
+"type": 2,
+"heading": 225.0,
+"lat": 46.338191628456116,
+"lon": -119.01247769594193,
+"alt_m": 124.053,
+"ident": "PS",
+"region": ""
+},
+{
+"kind": "MKR",
+"type": 2,
+"heading": 215.15625,
+"lat": 46.175472401082516,
+"lon": -118.19608345627785,
+"alt_m": 363.016,
+"ident": "AL",
+"region": ""
+},
+{
+"kind": "MKR",
+"type": 1,
+"heading": 215.15625,
+"lat": 46.10686115920544,
+"lon": -118.26900020241737,
+"alt_m": 363.016,
+"ident": "",
+"region": ""
+},
+{
+"kind": "MKR",
+"type": 2,
+"heading": 268.59375,
+"lat": 45.695508532226086,
+"lon": -118.730808198452,
+"alt_m": 456.285,
+"ident": "PD",
+"region": ""
+},
+{
+"kind": "MKR",
+"type": 1,
+"heading": 268.59375,
+"lat": 45.69539990276098,
+"lon": -118.8178776204586,
+"alt_m": 456.285,
+"ident": "",
+"region": ""
+},
+{
+"kind": "MKR",
+"type": 2,
+"heading": 278.4375,
+"lat": 46.356500051915646,
+"lon": -116.86177790164948,
+"alt_m": 438.302,
+"ident": "",
+"region": ""
+},
+{
+"kind": "MKR",
+"type": 1,
+"heading": 278.4375,
+"lat": 46.36961102485657,
+"lon": -116.98836117982864,
+"alt_m": 438.302,
+"ident": "",
+"region": ""
+},
+{
+"kind": "VOR",
+"type": 3,
+"flags": 16,
+"lat": 49.017500169575214,
+"lon": -118.42361122369766,
+"alt_m": 533.4,
+"freq": 109.7,
+"range_m": 361237.0,
+"magvar": 0.0,
+"ident": "2J",
+"region": "CY",
+"airport": "",
+"dme_lat": 49.017500169575214,
+"dme_lon": -118.42361122369766,
+"dme_alt_m": 533.4,
+"name": "GRAND FORKS"
+},
+{
+"kind": "VOR",
+"type": 3,
+"flags": 49,
+"lat": 47.37791944295168,
+"lon": -119.42400276660919,
+"alt_m": 381.0,
+"freq": 112.6,
+"range_m": 361237.0,
+"magvar": 339.0,
+"ident": "EPH",
+"region": "K1",
+"airport": "",
+"dme_lat": 47.37791944295168,
+"dme_lon": -119.42400276660919,
+"dme_alt_m": 381.0,
+"name": "EPHRATA"
+},
+{
+"kind": "VOR",
+"type": 3,
+"flags": 49,
+"lat": 47.21086945384741,
+"lon": -119.31680828332901,
+"alt_m": 358.749,
+"freq": 115.0,
+"range_m": 361237.0,
+"magvar": 342.0,
+"ident": "MWH",
+"region": "K1",
+"airport": "",
+"dme_lat": 47.21086945384741,
+"dme_lon": -119.31680828332901,
+"dme_alt_m": 358.749,
+"name": "MOSES LAKE"
+},
+{
+"kind": "VOR",
+"type": 2,
+"flags": 16,
+"lat": 47.610666789114475,
+"lon": -117.66232520341873,
+"alt_m": 749.808,
+"freq": 111.4,
+"range_m": 111150.0,
+"magvar": 341.0,
+"ident": "SKA",
+"region": "K1",
+"airport": "",
+"dme_lat": 47.610666789114475,
+"dme_lon": -117.66232520341873,
+"dme_alt_m": 749.808,
+"name": "FAIRCHILD (SPOKANE)"
+},
+{
+"kind": "VOR",
+"type": 3,
+"flags": 49,
+"lat": 47.56494451314211,
+"lon": -117.62688875198364,
+"alt_m": 841.248,
+"freq": 115.5,
+"range_m": 361237.0,
+"magvar": 339.0,
+"ident": "GEG",
+"region": "K1",
+"airport": "",
+"dme_lat": 47.56494451314211,
+"dme_lon": -117.62688875198364,
+"dme_alt_m": 841.248,
+"name": "SPOKANE"
+},
+{
+"kind": "VOR",
+"type": 1,
+"flags": 49,
+"lat": 47.77369447052479,
+"lon": -116.8206113576889,
+"alt_m": 697.992,
+"freq": 108.8,
+"range_m": 69469.0,
+"magvar": 341.0,
+"ident": "COE",
+"region": "K1",
+"airport": "",
+"dme_lat": 47.77369447052479,
+"dme_lon": -116.8206113576889,
+"dme_alt_m": 697.992,
+"name": "COEUR D'ALENE"
+},
+{
+"kind": "VOR",
+"type": 2,
+"flags": 49,
+"lat": 46.674305610358715,
+"lon": -117.22350016236305,
+"alt_m": 829.056,
+"freq": 109.0,
+"range_m": 111150.0,
+"magvar": 340.0,
+"ident": "PUW",
+"region": "K1",
+"airport": "",
+"dme_lat": 46.674305610358715,
+"dme_lon": -117.22350016236305,
+"dme_alt_m": 829.056,
+"name": "PULLMAN"
+},
+{
+"kind": "VOR",
+"type": 2,
+"flags": 49,
+"lat": 46.26299723982811,
+"lon": -119.11570563912392,
+"alt_m": 121.92,
+"freq": 108.4,
+"range_m": 111150.0,
+"magvar": 340.0,
+"ident": "PSC",
+"region": "K1",
+"airport": "",
+"dme_lat": 46.26299723982811,
+"dme_lon": -119.11570563912392,
+"dme_alt_m": 121.92,
+"name": "PASCO"
+},
+{
+"kind": "VOR",
+"type": 2,
+"flags": 49,
+"lat": 46.08696956187487,
+"lon": -118.2925446331501,
+"alt_m": 350.52,
+"freq": 116.4,
+"range_m": 111150.0,
+"magvar": 340.0,
+"ident": "ALW",
+"region": "K1",
+"airport": "",
+"dme_lat": 46.08696956187487,
+"dme_lon": -118.2925446331501,
+"dme_alt_m": 350.52,
+"name": "WALLA WALLA"
+},
+{
+"kind": "VOR",
+"type": 3,
+"flags": 49,
+"lat": 45.6984193995595,
+"lon": -118.93870264291763,
+"alt_m": 475.183,
+"freq": 114.7,
+"range_m": 361237.0,
+"magvar": 340.0,
+"ident": "PDT",
+"region": "K1",
+"airport": "",
+"dme_lat": 45.6984193995595,
+"dme_lon": -118.93870264291763,
+"dme_alt_m": 475.183,
+"name": "PENDLETON"
+},
+{
+"kind": "VOR",
+"type": 2,
+"flags": 49,
+"lat": 46.38155557215214,
+"lon": -116.86951115727425,
+"alt_m": 524.256,
+"freq": 108.2,
+"range_m": 111150.0,
+"magvar": 340.0,
+"ident": "MQG",
+"region": "K1",
+"airport": "",
+"dme_lat": 46.38155557215214,
+"dme_lon": -116.86951115727425,
+"dme_alt_m": 524.256,
+"name": "NEZ PERCE (LEWISTON)"
+},
+{
+"kind": "VOR",
+"type": 3,
+"flags": 49,
+"lat": 47.45690278708935,
+"lon": -115.64604431390762,
+"alt_m": 1859.28,
+"freq": 117.8,
+"range_m": 361237.0,
+"magvar": 340.0,
+"ident": "MLP",
+"region": "K1",
+"airport": "",
+"dme_lat": 47.45690278708935,
+"dme_lon": -115.64604431390762,
+"dme_alt_m": 1859.28,
+"name": "MULLAN PASS"
+},
+{
+"kind": "NDB",
+"type": 2,
+"freq": 302.0,
+"lat": 50.35000015050173,
+"lon": -119.25999999046326,
+"alt_m": 426.11,
+"range_m": 138937.0,
+"magvar": 340.0,
+"ident": "6K",
+"region": "CY",
+"airport": "",
+"name": "VERNON"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 257.0,
+"lat": 50.06083354353905,
+"lon": -119.41638886928558,
+"alt_m": 511.454,
+"range_m": 69469.0,
+"magvar": 342.0,
+"ident": "LW",
+"region": "CY",
+"airport": "",
+"name": "KELOWNA"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 374.0,
+"lat": 49.939722418785095,
+"lon": -119.3755553662777,
+"alt_m": 434.34,
+"range_m": 69469.0,
+"magvar": 342.0,
+"ident": "EX",
+"region": "CY",
+"airport": "",
+"name": "RUTLAND (KELOWNA)"
+},
+{
+"kind": "NDB",
+"type": 2,
+"freq": 290.0,
+"lat": 49.487777911126614,
+"lon": -119.60138887166977,
+"alt_m": 352.348,
+"range_m": 138937.0,
+"magvar": 340.0,
+"ident": "YYF",
+"region": "CY",
+"airport": "",
+"name": "PENTICTON"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 356.0,
+"lat": 49.34250008314848,
+"lon": -119.56888899207115,
+"alt_m": 363.931,
+"range_m": 69469.0,
+"magvar": 340.0,
+"ident": "ON",
+"region": "CY",
+"airport": "",
+"name": "OKANAGAN (PENTICTON)"
+},
+{
+"kind": "NDB",
+"type": 2,
+"freq": 312.0,
+"lat": 49.59722243249416,
+"lon": -119.60249975323677,
+"alt_m": 347.472,
+"range_m": 138937.0,
+"magvar": 340.0,
+"ident": "UNT",
+"region": "CY",
+"airport": "",
+"name": "NARAMATA (PENTICTON)"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 389.0,
+"lat": 49.81055561453104,
+"lon": -119.63055565953255,
+"alt_m": 356.311,
+"range_m": 69469.0,
+"magvar": 342.0,
+"ident": "YWB",
+"region": "CY",
+"airport": "",
+"name": "WESTBANK (KELOWNA)"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 269.0,
+"lat": 49.32527795433998,
+"lon": -117.63333320617676,
+"alt_m": 625.449,
+"range_m": 69469.0,
+"magvar": 341.0,
+"ident": "YK",
+"region": "CY",
+"airport": "",
+"name": "BRILLIANT (CASTLEGAR)"
+},
+{
+"kind": "NDB",
+"type": 2,
+"freq": 227.0,
+"lat": 49.447222240269184,
+"lon": -117.57500007748604,
+"alt_m": 625.449,
+"range_m": 138937.0,
+"magvar": 341.0,
+"ident": "CG",
+"region": "CY",
+"airport": "",
+"name": "CASTLEGAR"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 206.0,
+"lat": 49.25611115992069,
+"lon": -117.63500019907951,
+"alt_m": 547.42,
+"range_m": 69469.0,
+"magvar": 341.0,
+"ident": "EF",
+"region": "CY",
+"airport": "",
+"name": "CHAMPION (CASTLEGAR)"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 250.0,
+"lat": 49.017500169575214,
+"lon": -118.42361122369766,
+"alt_m": 509.32,
+"range_m": 69469.0,
+"magvar": 341.0,
+"ident": "2J",
+"region": "CY",
+"airport": "",
+"name": "GRAND FORKS"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 219.0,
+"lat": 48.45338601619005,
+"lon": -119.51700299978256,
+"alt_m": 397.154,
+"range_m": 69469.0,
+"magvar": 341.0,
+"ident": "OMK",
+"region": "K1",
+"airport": "",
+"name": "OMAK"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 379.0,
+"lat": 48.710191771388054,
+"lon": -117.41357490420341,
+"alt_m": 642.213,
+"range_m": 69469.0,
+"magvar": 339.0,
+"ident": "ION",
+"region": "K1",
+"airport": "",
+"name": "IONE"
+},
+{
+"kind": "NDB",
+"type": 2,
+"freq": 360.0,
+"lat": 49.04305558651686,
+"lon": -116.48027792572975,
+"alt_m": 695.553,
+"range_m": 138937.0,
+"magvar": 341.0,
+"ident": "U6",
+"region": "CY",
+"airport": "",
+"name": "CRESTON"
+},
+{
+"kind": "NDB",
+"type": 2,
+"freq": 233.0,
+"lat": 49.17638886719942,
+"lon": -116.60527780652046,
+"alt_m": 531.876,
+"range_m": 138937.0,
+"magvar": 341.0,
+"ident": "W6",
+"region": "CY",
+"airport": "",
+"name": "CRESTON NORTH"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 216.0,
+"lat": 47.967699989676476,
+"lon": -117.42647230625153,
+"alt_m": 685.8,
+"range_m": 69469.0,
+"magvar": 341.0,
+"ident": "DPY",
+"region": "K1",
+"airport": "",
+"name": "DEER PARK"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 264.0,
+"lat": 48.29075563699007,
+"lon": -116.5635247528553,
+"alt_m": 649.528,
+"range_m": 69469.0,
+"magvar": 342.0,
+"ident": "SZT",
+"region": "K1",
+"airport": "",
+"name": "SANDPOE (SANDPOINT)"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 365.0,
+"lat": 47.68617231398821,
+"lon": -117.31173902750015,
+"alt_m": 594.36,
+"range_m": 69469.0,
+"magvar": 341.0,
+"ident": "SFF",
+"region": "K1",
+"airport": "",
+"name": "FELTS (SPOKANE)"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 331.0,
+"lat": 46.338191628456116,
+"lon": -119.01247769594193,
+"alt_m": 198.424,
+"range_m": 69469.0,
+"magvar": 340.0,
+"ident": "PS",
+"region": "K1",
+"airport": "",
+"name": "DUNEZ (PASCO)"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 296.0,
+"lat": 45.34251406788826,
+"lon": -117.96273350715637,
+"alt_m": 833.628,
+"range_m": 69469.0,
+"magvar": 343.0,
+"ident": "LGD",
+"region": "K1",
+"airport": "",
+"name": "LA GRANDE"
+},
+{
+"kind": "NDB",
+"type": 1,
+"freq": 280.0,
+"lat": 45.9396056458354,
+"lon": -116.22153326869011,
+"alt_m": 996.086,
+"range_m": 69469.0,
+"magvar": 341.0,
+"ident": "GVV",
+"region": "K1",
+"airport": "",
+"name": "GRAIN (GRANGEVILLE)"
+},
+{
+"kind": "VOR",
+"type": 3,
+"flags": 49,
+"lat": 44.64839156717062,
+"lon": -119.71163034439087,
+"alt_m": 1591.056,
+"freq": 115.6,
+"range_m": 361237.0,
+"magvar": 340.0,
+"ident": "IMB",
+"region": "K1",
+"airport": "",
+"dme_lat": 44.64839156717062,
+"dme_lon": -119.71163034439087,
+"dme_alt_m": 1591.056,
+"name": "KIMBERLY"
+},
+{
+"kind": "VOR",
+"type": 3,
+"flags": 49,
+"lat": 44.8405946418643,
+"lon": -117.8078556060791,
+"alt_m": 1024.432,
+"freq": 115.3,
+"range_m": 361237.0,
+"magvar": 340.0,
+"ident": "BKE",
+"region": "K1",
+"airport": "",
+"dme_lat": 44.8405946418643,
+"dme_lon": -117.8078556060791,
+"dme_alt_m": 1024.432,
+"name": "BAKER CITY"
+},
+{
+"kind": "VOR",
+"type": 2,
+"flags": 49,
+"lat": 43.593122363090515,
+"lon": -118.9550444483757,
+"alt_m": 1261.872,
+"freq": 113.8,
+"range_m": 111150.0,
+"magvar": 342.0,
+"ident": "ILR",
+"region": "K1",
+"airport": "",
+"dme_lat": 43.593122363090515,
+"dme_lon": -118.9550444483757,
+"dme_alt_m": 1261.872,
+"name": "WILDHORSE (BURNS)"
+},
+{
+"kind": "APT",
+"ident": "CAH3",
+"lat": 49.679444544017315,
+"lon": -124.98166680335999,
+"alt_m": 2.743,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "CYQQ",
+"lat": 49.71083343029022,
+"lon": -124.88666653633118,
+"alt_m": 25.603,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "CBS8",
+"lat": 49.32194463908672,
+"lon": -124.93111118674278,
+"alt_m": 75.285,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "CYPB",
+"lat": 49.25833337008953,
+"lon": -124.82999995350838,
+"alt_m": 2.438,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "CYPW",
+"lat": 49.83416676521301,
+"lon": -124.50000017881393,
+"alt_m": 129.54,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "CYGB",
+"lat": 49.693888910114765,
+"lon": -124.51777786016464,
+"alt_m": 91.44,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "CAT4",
+"lat": 49.337222166359425,
+"lon": -124.39388886094093,
+"alt_m": 58.216,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "CYCD",
+"lat": 49.05222237110138,
+"lon": -123.87027785181999,
+"alt_m": 28.346,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "11S",
+"lat": 48.26611686497927,
+"lon": -124.31396394968033,
+"alt_m": 108.204,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "KUIL",
+"lat": 47.93658334761858,
+"lon": -124.56263333559036,
+"alt_m": 59.131,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "S18",
+"lat": 47.94146664440632,
+"lon": -124.39298629760742,
+"alt_m": 90.22,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "S16",
+"lat": 47.12480843067169,
+"lon": -124.18462201952934,
+"alt_m": 0.304,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "W04",
+"lat": 47.00369730591774,
+"lon": -124.14378628134727,
+"alt_m": 3.962,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "2S9",
+"lat": 46.69565565884113,
+"lon": -123.82210806012154,
+"alt_m": 4.876,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "14S",
+"lat": 46.89731117337942,
+"lon": -124.10072788596153,
+"alt_m": 2.438,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "5WA8",
+"lat": 47.04286426305771,
+"lon": -124.14572954177856,
+"alt_m": 15.24,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "KHQM",
+"lat": 46.9711946323514,
+"lon": -123.93655568361282,
+"alt_m": 5.486,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "94WA",
+"lat": 47.08481401205063,
+"lon": -123.77377778291702,
+"alt_m": 10.972,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "WN88",
+"lat": 46.519265212118626,
+"lon": -124.03238520026207,
+"alt_m": 3.048,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "KAST",
+"lat": 46.15797232836485,
+"lon": -123.87869462370872,
+"alt_m": 4.572,
+"magvar": 341.1000061035156
+},
+{
+"kind": "APT",
+"ident": "56S",
+"lat": 46.01649720221758,
+"lon": -123.90541657805443,
+"alt_m": 1.828,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "WA01",
+"lat": 46.35621506720781,
+"lon": -123.81459340453148,
+"alt_m": 10.668,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "7W1",
+"lat": 46.31648886948824,
+"lon": -124.0012639760971,
+"alt_m": 2.438,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "3S7",
+"lat": 45.698161236941814,
+"lon": -123.92985820770264,
+"alt_m": 6.705,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "S47",
+"lat": 45.4182418808341,
+"lon": -123.81438329815865,
+"alt_m": 10.972,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "KPFC",
+"lat": 45.199824906885624,
+"lon": -123.96233886480331,
+"alt_m": 1.524,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "CAR3",
+"lat": 50.67503996193409,
+"lon": -121.88899040222168,
+"alt_m": 402.336,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "CYKA",
+"lat": 50.702222138643265,
+"lon": -120.44194445014,
+"alt_m": 345.338,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "CYPS",
+"lat": 50.302499905228615,
+"lon": -122.73777768015862,
+"alt_m": 204.216,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "CAP3",
+"lat": 49.460555501282215,
+"lon": -123.71861100196838,
+"alt_m": 76.2,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "CYSE",
+"lat": 49.78166688233614,
+"lon": -123.1619444489479,
+"alt_m": 52.12,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "CBB7",
+"lat": 49.74305547773838,
+"lon": -122.16305539011955,
+"alt_m": 16.764,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "CYLY",
+"lat": 50.25000002235174,
+"lon": -121.56666666269302,
+"alt_m": 281.025,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "CBT6",
+"lat": 50.16666680574417,
+"lon": -120.49999997019768,
+"alt_m": 640.08,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "CAD5",
+"lat": 50.12361131608486,
+"lon": -120.7438887655735,
+"alt_m": 633.984,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "CAL3",
+"lat": 50.16666680574417,
+"lon": -120.18333345651627,
+"alt_m": 822.96,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "CYHE",
+"lat": 49.36694908887148,
+"lon": -121.47400707006454,
+"alt_m": 39.014,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "CYDC",
+"lat": 49.46805562824011,
+"lon": -120.51138907670975,
+"alt_m": 700.43,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "WA35",
+"lat": 48.622324615716934,
+"lon": -122.94712677598,
+"alt_m": 67.056,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "CML2",
+"lat": 48.811944387853146,
+"lon": -123.65055531263351,
+"alt_m": 49.987,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "CSK8",
+"lat": 49.09497745335102,
+"lon": -122.81947910785675,
+"alt_m": 1.524,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "2WA3",
+"lat": 48.684544153511524,
+"lon": -123.20963591337204,
+"alt_m": 60.96,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "CAM3",
+"lat": 48.75833339989185,
+"lon": -123.71666640043259,
+"alt_m": 91.44,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "WA81",
+"lat": 48.51648934185505,
+"lon": -122.9179559648037,
+"alt_m": 0.0,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "WA09",
+"lat": 48.61232165247202,
+"lon": -123.13851982355118,
+"alt_m": 30.48,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "WA83",
+"lat": 48.61788019537926,
+"lon": -122.95268207788467,
+"alt_m": 0.0,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "4WA4",
+"lat": 48.54149021208286,
+"lon": -122.88740068674088,
+"alt_m": 9.144,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "CAK3",
+"lat": 49.084808863699436,
+"lon": -122.93511807918549,
+"alt_m": 3.048,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "1WA9",
+"lat": 48.53509917855263,
+"lon": -123.04490268230438,
+"alt_m": 45.72,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "W49",
+"lat": 48.645659163594246,
+"lon": -122.86796048283577,
+"alt_m": 0.0,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "W39",
+"lat": 48.608154840767384,
+"lon": -123.1596314907074,
+"alt_m": 0.0,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "W33",
+"lat": 48.53732205927372,
+"lon": -123.0096235871315,
+"alt_m": 0.0,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "1RL",
+"lat": 48.97972226142883,
+"lon": -123.07888895273209,
+"alt_m": 3.048,
+"magvar": 340.8999938964844
+},
+{
+"kind": "APT",
+"ident": "6WA5",
+"lat": 48.566490076482296,
+"lon": -122.9485134780407,
+"alt_m": 18.288,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "KORS",
+"lat": 48.70816100388765,
+"lon": -122.91046410799026,
+"alt_m": 9.448,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "KFHR",
+"lat": 48.521972112357616,
+"lon": -123.02436098456383,
+"alt_m": 34.442,
+"magvar": 340.20001220703125
+},
+{
+"kind": "APT",
+"ident": "90WA",
+"lat": 48.71176991611719,
+"lon": -123.01824197173119,
+"alt_m": 42.672,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "CZBB",
+"lat": 49.07416686415672,
+"lon": -123.0122222006321,
+"alt_m": 1.524,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "38WA",
+"lat": 48.57899185270071,
+"lon": -122.8262910246849,
+"alt_m": 20.116,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "CYVR",
+"lat": 49.194722436368465,
+"lon": -123.18388894200325,
+"alt_m": 4.267,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "7WA5",
+"lat": 48.67287788540125,
+"lon": -123.1757453083992,
+"alt_m": 3.048,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "CYYJ",
+"lat": 48.64694461226463,
+"lon": -123.42583313584328,
+"alt_m": 19.202,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "CYXX",
+"lat": 49.02527790516615,
+"lon": -122.36333325505257,
+"alt_m": 57.912,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "KBLI",
+"lat": 48.79275016486645,
+"lon": -122.53752797842026,
+"alt_m": 51.816,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "WN35",
+"lat": 48.90872351825237,
+"lon": -122.56461292505264,
+"alt_m": 16.764,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "4WA8",
+"lat": 48.83483771234751,
+"lon": -122.26432487368584,
+"alt_m": 53.34,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "4WA5",
+"lat": 48.72343987226486,
+"lon": -122.69795849919319,
+"alt_m": 51.816,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "4W6",
+"lat": 48.989555574953556,
+"lon": -122.73184150457382,
+"alt_m": 21.336,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "38W",
+"lat": 48.95589720457792,
+"lon": -122.45811939239502,
+"alt_m": 32.004,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "WA12",
+"lat": 48.70955742895603,
+"lon": -122.17765733599663,
+"alt_m": 91.744,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "WN51",
+"lat": 48.52093979716301,
+"lon": -122.46516600251198,
+"alt_m": 1.828,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "CBQ2",
+"lat": 49.166666865348816,
+"lon": -122.55000025033951,
+"alt_m": 9.144,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "WA88",
+"lat": 48.89288976788521,
+"lon": -122.55683586001396,
+"alt_m": 21.336,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "WA90",
+"lat": 48.733166232705116,
+"lon": -122.35127493739128,
+"alt_m": 99.06,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "WA93",
+"lat": 48.652606420218945,
+"lon": -122.58461728692055,
+"alt_m": 2.438,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "CYCW",
+"lat": 49.15277771651745,
+"lon": -121.93888887763023,
+"alt_m": 9.753,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "WN08",
+"lat": 48.91484331339598,
+"lon": -122.11292803287506,
+"alt_m": 167.03,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "0W7",
+"lat": 48.72816659510136,
+"lon": -122.33599618077278,
+"alt_m": 93.573,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "7WA3",
+"lat": 48.88611115515232,
+"lon": -122.32861116528511,
+"alt_m": 48.768,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "CYNJ",
+"lat": 49.100833386182785,
+"lon": -122.63083308935165,
+"alt_m": 10.363,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "CYPK",
+"lat": 49.21611104160547,
+"lon": -122.70999982953072,
+"alt_m": 3.352,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "62WA",
+"lat": 48.10537040233612,
+"lon": -123.10767710208893,
+"alt_m": 39.624,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "WN21",
+"lat": 48.081479631364346,
+"lon": -123.39796274900436,
+"alt_m": 198.12,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "WN07",
+"lat": 48.49983349442482,
+"lon": -122.81377762556076,
+"alt_m": 11.582,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "7WA0",
+"lat": 48.09842213988304,
+"lon": -123.6429713666439,
+"alt_m": 252.984,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "WN00",
+"lat": 47.84009154886007,
+"lon": -122.8596080839634,
+"alt_m": 24.384,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "78WA",
+"lat": 48.49010109901428,
+"lon": -122.83212125301361,
+"alt_m": 35.052,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "WN60",
+"lat": 48.140648156404495,
+"lon": -123.187957406044,
+"alt_m": 33.528,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "WA59",
+"lat": 48.12481474131346,
+"lon": -123.17629024386406,
+"alt_m": 15.24,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "WA45",
+"lat": 47.99527779221535,
+"lon": -122.89972230792046,
+"alt_m": 152.4,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "KCLM",
+"lat": 48.120194636285305,
+"lon": -123.49969446659088,
+"alt_m": 88.696,
+"magvar": 340.29998779296875
+},
+{
+"kind": "APT",
+"ident": "2WA1",
+"lat": 48.0925926938653,
+"lon": -122.9285055398941,
+"alt_m": 79.857,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "KNOW",
+"lat": 48.14128618687391,
+"lon": -123.41396391391754,
+"alt_m": 3.962,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "WN49",
+"lat": 48.12175936996937,
+"lon": -123.08795481920242,
+"alt_m": 6.096,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "61WA",
+"lat": 48.47204279154539,
+"lon": -123.0179563164711,
+"alt_m": 15.24,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "WN23",
+"lat": 48.10175880789757,
+"lon": -123.17962288856506,
+"alt_m": 45.72,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "W28",
+"lat": 48.098147213459015,
+"lon": -123.18712502717972,
+"alt_m": 43.891,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "WN29",
+"lat": 48.130370266735554,
+"lon": -123.20684686303139,
+"alt_m": 30.48,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "S31",
+"lat": 48.48391391336918,
+"lon": -122.93768048286438,
+"alt_m": 63.703,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "S43",
+"lat": 47.9081529378891,
+"lon": -122.10540845990181,
+"alt_m": 4.876,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "WN40",
+"lat": 48.19037530571222,
+"lon": -122.64294371008873,
+"alt_m": 60.96,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "S13",
+"lat": 47.861666567623615,
+"lon": -122.23833337426186,
+"alt_m": 152.4,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "TC81",
+"lat": 47.81505547463894,
+"lon": -122.04359158873558,
+"alt_m": 124.053,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "W10",
+"lat": 48.01814999431372,
+"lon": -122.43848070502281,
+"alt_m": 79.248,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "WN26",
+"lat": 48.039542622864246,
+"lon": -122.07013294100761,
+"alt_m": 97.536,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "W16",
+"lat": 47.87148881703615,
+"lon": -121.99540257453918,
+"alt_m": 15.24,
+"magvar": 338.0
+},
+{
+"kind": "APT",
+"ident": "KPAE",
+"lat": 47.90634177625179,
+"lon": -122.28156387805939,
+"alt_m": 184.708,
+"magvar": 340.29998779296875
+},
+{
+"kind": "APT",
+"ident": "74S",
+"lat": 48.49899161607027,
+"lon": -122.6623946428299,
+"alt_m": 73.456,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "KNUW",
+"lat": 48.351802714169025,
+"lon": -122.6559054851532,
+"alt_m": 14.325,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "5WA2",
+"lat": 47.866488844156265,
+"lon": -121.90123379230499,
+"alt_m": 112.776,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "WA07",
+"lat": 48.374825455248356,
+"lon": -122.33876824378967,
+"alt_m": 1.524,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "KNRA",
+"lat": 48.19981936365366,
+"lon": -122.63461098074913,
+"alt_m": 60.655,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "76S",
+"lat": 48.251489102840424,
+"lon": -122.67350256443024,
+"alt_m": 57.607,
+"magvar": 338.0
+},
+{
+"kind": "APT",
+"ident": "WA18",
+"lat": 48.51010166108608,
+"lon": -122.8029553592205,
+"alt_m": 38.1,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "WA22",
+"lat": 47.93861109763384,
+"lon": -122.60805577039719,
+"alt_m": 57.912,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "WA25",
+"lat": 48.09593338519335,
+"lon": -122.01568767428398,
+"alt_m": 91.44,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "27WA",
+"lat": 48.32510232925415,
+"lon": -122.31570973992348,
+"alt_m": 71.932,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "WA42",
+"lat": 47.972034104168415,
+"lon": -122.7721095085144,
+"alt_m": 30.48,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "KBVS",
+"lat": 48.47088910639286,
+"lon": -122.42086127400398,
+"alt_m": 43.891,
+"magvar": 340.3999938964844
+},
+{
+"kind": "APT",
+"ident": "WA56",
+"lat": 48.507611230015755,
+"lon": -122.0915275812149,
+"alt_m": 19.812,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "76WA",
+"lat": 48.005096688866615,
+"lon": -122.13374465703964,
+"alt_m": 3.048,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "WN53",
+"lat": 48.11037741601467,
+"lon": -122.06235721707344,
+"alt_m": 146.304,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "21H",
+"lat": 48.48315853625536,
+"lon": -122.68461808562279,
+"alt_m": 0.0,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "KAWO",
+"lat": 48.16074728965759,
+"lon": -122.15902224183083,
+"alt_m": 41.757,
+"magvar": 340.20001220703125
+},
+{
+"kind": "APT",
+"ident": "15WA",
+"lat": 48.27232249081135,
+"lon": -122.35709890723228,
+"alt_m": 38.1,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "14WA",
+"lat": 48.23648817837238,
+"lon": -122.45237991213799,
+"alt_m": 3.048,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "0S9",
+"lat": 48.05380828678608,
+"lon": -122.81064435839653,
+"alt_m": 32.613,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "80WA",
+"lat": 48.03583346307278,
+"lon": -122.77361109852791,
+"alt_m": 36.576,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "13W",
+"lat": 48.25704462826252,
+"lon": -122.43682488799095,
+"alt_m": 44.196,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "WN18",
+"lat": 48.45677096396685,
+"lon": -122.53933444619179,
+"alt_m": 47.244,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "WN20",
+"lat": 47.8723219782114,
+"lon": -121.92290157079697,
+"alt_m": 18.288,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "89WA",
+"lat": 48.27065885066986,
+"lon": -122.01930686831474,
+"alt_m": 39.624,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "96WA",
+"lat": 47.898055762052536,
+"lon": -122.15555548667908,
+"alt_m": 4.572,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "WN78",
+"lat": 47.96120133250952,
+"lon": -122.75905340909958,
+"alt_m": 115.824,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "3W5",
+"lat": 48.526960015296936,
+"lon": -121.75929397344589,
+"alt_m": 80.467,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "W12",
+"lat": 48.649583235383034,
+"lon": -120.50204426050186,
+"alt_m": 736.092,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "S86",
+"lat": 47.870658338069916,
+"lon": -121.79234191775322,
+"alt_m": 85.953,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "1S2",
+"lat": 48.258163779973984,
+"lon": -121.6095694899559,
+"alt_m": 165.506,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "27W",
+"lat": 47.81928900629282,
+"lon": -120.71981683373451,
+"alt_m": 590.092,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "2S0",
+"lat": 48.350422382354736,
+"lon": -120.09396940469742,
+"alt_m": 486.765,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "6S9",
+"lat": 48.34569465368986,
+"lon": -120.7206666469574,
+"alt_m": 374.904,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "S52",
+"lat": 48.4249472245574,
+"lon": -120.14588624238968,
+"alt_m": 516.331,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "6WA2",
+"lat": 47.11148489266634,
+"lon": -122.8212471306324,
+"alt_m": 39.624,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "KSHN",
+"lat": 47.233558259904385,
+"lon": -123.14755529165268,
+"alt_m": 83.21,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "02WA",
+"lat": 47.15232387185097,
+"lon": -122.09400281310081,
+"alt_m": 210.312,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "WN42",
+"lat": 47.183851562440395,
+"lon": -122.11997598409653,
+"alt_m": 178.917,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "WN19",
+"lat": 47.339819334447384,
+"lon": -122.59013012051582,
+"alt_m": 0.0,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "WN13",
+"lat": 47.46370788663626,
+"lon": -122.56902158260345,
+"alt_m": 73.152,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "WA96",
+"lat": 47.60750010609627,
+"lon": -122.77444437146187,
+"alt_m": 131.064,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "WA84",
+"lat": 47.280656173825264,
+"lon": -122.14956119656563,
+"alt_m": 126.796,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "0W0",
+"lat": 47.627598233520985,
+"lon": -122.33179360628128,
+"alt_m": 4.267,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "WA77",
+"lat": 47.19565697014332,
+"lon": -122.02205613255501,
+"alt_m": 224.942,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "WA69",
+"lat": 47.4017646163702,
+"lon": -122.49846115708351,
+"alt_m": 118.567,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "WA61",
+"lat": 47.79833324253559,
+"lon": -122.52972230315208,
+"alt_m": 15.24,
+"magvar": 0.0
+},
+{
+"kind": "APT",
+"ident": "WN76",
+"lat": 47.24357396364212,
+"lon": -121.92455381155014,
+"alt_m": 335.28,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "WA05",
+"lat": 47.65676021575928,
+"lon": -122.73320630192757,
+"alt_m": 160.02,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "W55",
+"lat": 47.628986947238445,
+"lon": -122.33873784542084,
+"alt_m": 4.267,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "W37",
+"lat": 47.14148674160242,
+"lon": -122.56095886230469,
+"alt_m": 71.628,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "W36",
+"lat": 47.499821819365025,
+"lon": -122.21928879618645,
+"alt_m": 4.267,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "SXX",
+"lat": 47.177738808095455,
+"lon": -122.49294564127922,
+"alt_m": 82.296,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "S60",
+"lat": 47.754820100963116,
+"lon": -122.2592930495739,
+"alt_m": 4.267,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "S50",
+"lat": 47.327683344483376,
+"lon": -122.22665548324585,
+"alt_m": 19.202,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "S36",
+"lat": 47.337097227573395,
+"lon": -122.10353627800941,
+"alt_m": 142.036,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "KTIW",
+"lat": 47.26793076843023,
+"lon": -122.5780999660492,
+"alt_m": 89.001,
+"magvar": 340.29998779296875
+},
+{
+"kind": "APT",
+"ident": "KTCM",
+"lat": 47.13768068701029,
+"lon": -122.47647508978844,
+"alt_m": 98.45,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "WA17",
+"lat": 47.755316644907,
+"lon": -121.98235005140305,
+"alt_m": 22.86,
+"magvar": 0.0
+},
+{
+"kind": "APT",
+"ident": "KSEA",
+"lat": 47.448999993503094,
+"lon": -122.30930551886559,
+"alt_m": 131.978,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "KRNT",
+"lat": 47.49313909560442,
+"lon": -122.21575006842613,
+"alt_m": 9.753,
+"magvar": 340.79998779296875
+},
+{
+"kind": "APT",
+"ident": "KPWT",
+"lat": 47.492752857506275,
+"lon": -122.76242762804031,
+"alt_m": 133.807,
+"magvar": 340.6000061035156
+},
+{
+"kind": "APT",
+"ident": "WN87",
+"lat": 47.20857348293066,
+"lon": -122.09261432290077,
+"alt_m": 192.024,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "KBFI",
+"lat": 47.52998895943165,
+"lon": -122.30195537209511,
+"alt_m": 5.486,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "9WA7",
+"lat": 47.21555560827255,
+"lon": -122.13305532932281,
+"alt_m": 161.544,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "95WA",
+"lat": 47.3156563192606,
+"lon": -122.00983598828316,
+"alt_m": 181.356,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "83Q",
+"lat": 47.73398336023092,
+"lon": -122.64737024903297,
+"alt_m": 0.0,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "00WA",
+"lat": 47.17843048274517,
+"lon": -122.77180016040802,
+"alt_m": 45.72,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "51WA",
+"lat": 47.268156073987484,
+"lon": -122.06789240241051,
+"alt_m": 176.784,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "4WA9",
+"lat": 47.43231765925884,
+"lon": -122.66791328787804,
+"alt_m": 112.776,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "2WA2",
+"lat": 47.37954184412956,
+"lon": -122.44540259242058,
+"alt_m": 0.0,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "2S1",
+"lat": 47.45815269649029,
+"lon": -122.47734993696213,
+"alt_m": 98.755,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "KCLS",
+"lat": 46.677030734717846,
+"lon": -122.9827469587326,
+"alt_m": 53.035,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "WN36",
+"lat": 46.968985833227634,
+"lon": -122.82096773386002,
+"alt_m": 68.275,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "8W9",
+"lat": 46.83269441127777,
+"lon": -123.09141665697098,
+"alt_m": 45.415,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "WN47",
+"lat": 47.08120610564947,
+"lon": -123.27154263854027,
+"alt_m": 30.48,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "65WA",
+"lat": 46.84037793427706,
+"lon": -122.9162447154522,
+"alt_m": 77.724,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "20WA",
+"lat": 46.82482212781906,
+"lon": -123.03458198904991,
+"alt_m": 53.035,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "WA16",
+"lat": 46.79972235113382,
+"lon": -123.54111135005951,
+"alt_m": 54.864,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "WN48",
+"lat": 46.79037719964981,
+"lon": -123.310427069664,
+"alt_m": 42.367,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "0WA2",
+"lat": 46.59038096666336,
+"lon": -123.10457736253738,
+"alt_m": 77.419,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "59WA",
+"lat": 46.850377544760704,
+"lon": -122.93596789240837,
+"alt_m": 76.2,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "1WA2",
+"lat": 46.51925012469292,
+"lon": -122.8900833427906,
+"alt_m": 137.16,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "WN65",
+"lat": 46.97259608656168,
+"lon": -123.47682729363441,
+"alt_m": 24.384,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "50WA",
+"lat": 46.61982625722885,
+"lon": -122.9651266336441,
+"alt_m": 121.92,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "KOLM",
+"lat": 46.97049994021654,
+"lon": -122.90220826864243,
+"alt_m": 62.788,
+"magvar": 340.6000061035156
+},
+{
+"kind": "APT",
+"ident": "4WA2",
+"lat": 46.927181258797646,
+"lon": -122.96847224235535,
+"alt_m": 56.083,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "4W8",
+"lat": 46.990375109016895,
+"lon": -123.43071386218071,
+"alt_m": 8.534,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "84WA",
+"lat": 46.972874365746975,
+"lon": -123.3843232691288,
+"alt_m": 16.764,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "WA95",
+"lat": 46.718611009418964,
+"lon": -122.91111096739769,
+"alt_m": 161.544,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "0WA1",
+"lat": 46.61704916507006,
+"lon": -122.82623201608658,
+"alt_m": 106.68,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "44T",
+"lat": 46.992666721343994,
+"lon": -122.82766655087471,
+"alt_m": 64.922,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "S44",
+"lat": 47.08687797188759,
+"lon": -122.43140012025833,
+"alt_m": 113.69,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "WN34",
+"lat": 46.5309401974082,
+"lon": -122.68400341272354,
+"alt_m": 176.784,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "3WA9",
+"lat": 46.962875090539455,
+"lon": -122.80041128396988,
+"alt_m": 77.724,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "49WA",
+"lat": 46.847045570611954,
+"lon": -122.5220637023449,
+"alt_m": 143.256,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "0WA0",
+"lat": 46.84344168752432,
+"lon": -122.47572764754295,
+"alt_m": 160.02,
+"magvar": 122.0
+},
+{
+"kind": "APT",
+"ident": "WN55",
+"lat": 46.511499881744385,
+"lon": -122.00620517134666,
+"alt_m": 284.683,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "86WA",
+"lat": 47.00399100780487,
+"lon": -122.23566994071007,
+"alt_m": 219.456,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "KZ10",
+"lat": 47.02166710048914,
+"lon": -122.44611114263535,
+"alt_m": 121.005,
+"magvar": 342.6000061035156
+},
+{
+"kind": "APT",
+"ident": "3WA0",
+"lat": 46.897599175572395,
+"lon": -122.66956955194473,
+"alt_m": 143.256,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "WA41",
+"lat": 46.5988889336586,
+"lon": -122.48361110687256,
+"alt_m": 298.704,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "WN59",
+"lat": 46.53760716319084,
+"lon": -122.71789312362671,
+"alt_m": 158.496,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "1S0",
+"lat": 47.103916704654694,
+"lon": -122.28719428181648,
+"alt_m": 163.982,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "3B8",
+"lat": 47.070389091968536,
+"lon": -122.3710834980011,
+"alt_m": 135.636,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "39P",
+"lat": 46.55038621276617,
+"lon": -122.26649165153503,
+"alt_m": 289.56,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "0WA5",
+"lat": 46.89176872372627,
+"lon": -122.38067150115967,
+"alt_m": 228.6,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "KGRF",
+"lat": 47.07922227680683,
+"lon": -122.58077770471573,
+"alt_m": 92.049,
+"magvar": 339.8999938964844
+},
+{
+"kind": "APT",
+"ident": "8WA0",
+"lat": 46.8775999546051,
+"lon": -122.60123401880264,
+"alt_m": 135.636,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "92W",
+"lat": 46.92498620599508,
+"lon": -122.55303874611855,
+"alt_m": 118.872,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "KTDO",
+"lat": 46.47709183394909,
+"lon": -122.80686110258102,
+"alt_m": 114.3,
+"magvar": 340.8999938964844
+},
+{
+"kind": "APT",
+"ident": "WN74",
+"lat": 46.585384011268616,
+"lon": -122.62622594833374,
+"alt_m": 326.136,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "2W3",
+"lat": 46.87176950275898,
+"lon": -122.25733637809753,
+"alt_m": 259.08,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "2WA4",
+"lat": 47.072322964668274,
+"lon": -122.29845061898232,
+"alt_m": 167.64,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "WN05",
+"lat": 46.51482917368412,
+"lon": -122.79206022620201,
+"alt_m": 117.348,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "S88",
+"lat": 47.71111115813255,
+"lon": -121.33861094713211,
+"alt_m": 304.19,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "1WA6",
+"lat": 47.55954623222351,
+"lon": -121.86372578144073,
+"alt_m": 42.672,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "15S",
+"lat": 47.215111032128334,
+"lon": -121.46231576800346,
+"alt_m": 516.026,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "4W0",
+"lat": 47.39536955952644,
+"lon": -121.5364721417427,
+"alt_m": 498.652,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "KESW",
+"lat": 47.25400574505329,
+"lon": -121.1887027323246,
+"alt_m": 676.96,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "S93",
+"lat": 47.19425853341818,
+"lon": -120.88341951370239,
+"alt_m": 592.836,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "2S5",
+"lat": 47.65600550919771,
+"lon": -120.05646362900734,
+"alt_m": 804.672,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "8S2",
+"lat": 47.514710426330566,
+"lon": -120.48465102910995,
+"alt_m": 259.994,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "2W1",
+"lat": 47.17758055776358,
+"lon": -120.85266128182411,
+"alt_m": 548.64,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "KEAT",
+"lat": 47.39886112511158,
+"lon": -120.20686134696007,
+"alt_m": 380.695,
+"magvar": 341.29998779296875
+},
+{
+"kind": "APT",
+"ident": "3WA1",
+"lat": 47.6036112383008,
+"lon": -120.67008823156357,
+"alt_m": 384.048,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "5WA5",
+"lat": 47.763188257813454,
+"lon": -120.1520200073719,
+"alt_m": 280.416,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "WA47",
+"lat": 47.153705544769764,
+"lon": -120.6369611620903,
+"alt_m": 822.96,
+"magvar": 0.0
+},
+{
+"kind": "APT",
+"ident": "WN17",
+"lat": 47.33984883874655,
+"lon": -120.31645819544792,
+"alt_m": 746.76,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "55S",
+"lat": 46.604000218212605,
+"lon": -121.67786657810211,
+"alt_m": 320.954,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "4S6",
+"lat": 46.6377554833889,
+"lon": -121.12368866801262,
+"alt_m": 902.512,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "21W",
+"lat": 47.01288890093565,
+"lon": -121.53370544314384,
+"alt_m": 807.72,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "KELN",
+"lat": 47.033027932047844,
+"lon": -120.53069427609444,
+"alt_m": 537.362,
+"magvar": 341.3999938964844
+},
+{
+"kind": "APT",
+"ident": "KZ0C",
+"lat": 46.71305615454912,
+"lon": -120.32638907432556,
+"alt_m": 664.464,
+"magvar": 342.6000061035156
+},
+{
+"kind": "APT",
+"ident": "KYKM",
+"lat": 46.568169593811035,
+"lon": -120.54405838251114,
+"alt_m": 333.756,
+"magvar": 341.3999938964844
+},
+{
+"kind": "APT",
+"ident": "KFCT",
+"lat": 46.666516810655594,
+"lon": -120.45673057436943,
+"alt_m": 417.576,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "WA37",
+"lat": 46.91027797758579,
+"lon": -120.4369443655014,
+"alt_m": 573.024,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "48WA",
+"lat": 46.562500074505806,
+"lon": -120.77666670084,
+"alt_m": 579.12,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "WN64",
+"lat": 46.974292919039726,
+"lon": -120.46201094985008,
+"alt_m": 480.06,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "WA97",
+"lat": 46.443183682858944,
+"lon": -120.34089043736458,
+"alt_m": 252.984,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "WA26",
+"lat": 46.408181861042976,
+"lon": -120.63451007008553,
+"alt_m": 257.556,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "55WA",
+"lat": 46.52805548161268,
+"lon": -120.76138883829117,
+"alt_m": 509.016,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "18JY",
+"lat": 46.28472212702036,
+"lon": -123.44277799129486,
+"alt_m": 5.791,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "WN24",
+"lat": 46.29261016845703,
+"lon": -122.9503932595253,
+"alt_m": 54.864,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "KSPB",
+"lat": 45.77250000089407,
+"lon": -122.86236092448235,
+"alt_m": 17.678,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "8OR6",
+"lat": 45.782336331903934,
+"lon": -122.89399355649948,
+"alt_m": 77.724,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "KKLS",
+"lat": 46.11800003796816,
+"lon": -122.89838880300522,
+"alt_m": 6.096,
+"magvar": 341.29998779296875
+},
+{
+"kind": "APT",
+"ident": "30OR",
+"lat": 45.802611485123634,
+"lon": -123.28011631965637,
+"alt_m": 213.36,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "05S",
+"lat": 45.85150010883808,
+"lon": -123.24150547385216,
+"alt_m": 197.205,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "52OR",
+"lat": 45.74539225548506,
+"lon": -122.84621402621269,
+"alt_m": 12.192,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "OR23",
+"lat": 46.16138879209757,
+"lon": -123.64027798175812,
+"alt_m": 38.1,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "6OR8",
+"lat": 45.971500128507614,
+"lon": -123.35039913654327,
+"alt_m": 152.4,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "WA99",
+"lat": 46.32927663624287,
+"lon": -122.88622587919235,
+"alt_m": 48.768,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "WN80",
+"lat": 46.097890846431255,
+"lon": -122.86538690328598,
+"alt_m": 144.78,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "10OR",
+"lat": 45.7892782241106,
+"lon": -123.2320587337017,
+"alt_m": 304.8,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "WA87",
+"lat": 45.815948098897934,
+"lon": -122.55287647247314,
+"alt_m": 83.82,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "WA79",
+"lat": 45.93316733837128,
+"lon": -122.4178759753704,
+"alt_m": 137.464,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "WN10",
+"lat": 45.993443951010704,
+"lon": -122.37954184412956,
+"alt_m": 137.16,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "W58",
+"lat": 45.764555633068085,
+"lon": -122.51508325338364,
+"alt_m": 83.82,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "WA46",
+"lat": 45.83027780056,
+"lon": -122.63749971985817,
+"alt_m": 7.62,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "5WA9",
+"lat": 45.723888985812664,
+"lon": -122.5444445014,
+"alt_m": 88.392,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "WA80",
+"lat": 45.894279666244984,
+"lon": -122.54815489053726,
+"alt_m": 256.032,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "19WA",
+"lat": 45.71956090629101,
+"lon": -121.8861910700798,
+"alt_m": 296.265,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "WA29",
+"lat": 45.8956690505147,
+"lon": -122.5942674279213,
+"alt_m": 247.192,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "W27",
+"lat": 45.89844714850187,
+"lon": -122.73732483386993,
+"alt_m": 7.315,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "W52",
+"lat": 45.82761403173208,
+"lon": -122.57621124386787,
+"alt_m": 86.868,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "28WA",
+"lat": 45.73039300739765,
+"lon": -122.73454338312149,
+"alt_m": 9.144,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "KMMV",
+"lat": 45.19444439560175,
+"lon": -123.13594445586205,
+"alt_m": 49.682,
+"magvar": 341.6000061035156
+},
+{
+"kind": "APT",
+"ident": "2S6",
+"lat": 45.2956723049283,
+"lon": -122.95537769794464,
+"alt_m": 54.254,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "KHIO",
+"lat": 45.54039437323809,
+"lon": -122.94982507824898,
+"alt_m": 62.179,
+"magvar": 339.0
+},
+{
+"kind": "APT",
+"ident": "17S",
+"lat": 45.32372787594795,
+"lon": -123.05426940321922,
+"alt_m": 57.912,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "69OR",
+"lat": 45.412614941596985,
+"lon": -123.13677370548248,
+"alt_m": 91.44,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "7S3",
+"lat": 45.42845003306866,
+"lon": -122.94215843081474,
+"alt_m": 51.816,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "67OR",
+"lat": 45.233730375766754,
+"lon": -122.85648554563522,
+"alt_m": 53.34,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "64OR",
+"lat": 45.0337291136384,
+"lon": -123.1723228096962,
+"alt_m": 70.104,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "7OR7",
+"lat": 45.05400862544775,
+"lon": -122.90703848004341,
+"alt_m": 51.816,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "91OR",
+"lat": 45.10261461138725,
+"lon": -123.4192742407322,
+"alt_m": 65.532,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "1OR3",
+"lat": 45.591503866016865,
+"lon": -123.00954982638359,
+"alt_m": 63.093,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "1OR4",
+"lat": 45.60400363057852,
+"lon": -123.02482858300209,
+"alt_m": 64.008,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "63OR",
+"lat": 45.616503059864044,
+"lon": -123.04566219449043,
+"alt_m": 54.864,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "OR95",
+"lat": 45.049839466810226,
+"lon": -123.23454692959785,
+"alt_m": 57.912,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "74OR",
+"lat": 45.323728546500206,
+"lon": -123.01899164915085,
+"alt_m": 54.864,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "73OR",
+"lat": 45.370393954217434,
+"lon": -123.06510418653488,
+"alt_m": 149.352,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "70OR",
+"lat": 45.40955889970064,
+"lon": -123.14899563789368,
+"alt_m": 74.676,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OG02",
+"lat": 45.610277988016605,
+"lon": -123.07999983429909,
+"alt_m": 60.96,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OR90",
+"lat": 45.24428319185972,
+"lon": -123.12899306416512,
+"alt_m": 48.768,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OG23",
+"lat": 45.15705842524767,
+"lon": -123.39149460196495,
+"alt_m": 100.584,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OG26",
+"lat": 45.06194461137056,
+"lon": -123.48611131310463,
+"alt_m": 76.2,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OR81",
+"lat": 45.55983770638704,
+"lon": -123.01954999566078,
+"alt_m": 56.388,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OR80",
+"lat": 45.50956070423126,
+"lon": -122.97121480107307,
+"alt_m": 60.96,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OG34",
+"lat": 45.399840250611305,
+"lon": -122.82898709177971,
+"alt_m": 76.809,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OG44",
+"lat": 45.15338882803917,
+"lon": -123.23725014925003,
+"alt_m": 47.244,
+"magvar": 0.0
+},
+{
+"kind": "APT",
+"ident": "OR61",
+"lat": 45.67844565957785,
+"lon": -123.18622291088104,
+"alt_m": 75.285,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "4S4",
+"lat": 45.58261401951313,
+"lon": -123.05288627743721,
+"alt_m": 53.035,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OR59",
+"lat": 45.331503264606,
+"lon": -123.20705115795135,
+"alt_m": 50.292,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OR00",
+"lat": 45.4345279186964,
+"lon": -122.88000002503395,
+"alt_m": 106.68,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OR05",
+"lat": 45.36205630749464,
+"lon": -123.35566520690918,
+"alt_m": 136.55,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "98OR",
+"lat": 45.19900247454643,
+"lon": -123.37010756134987,
+"alt_m": 132.588,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OR27",
+"lat": 45.6331679597497,
+"lon": -123.16788867115974,
+"alt_m": 204.216,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "OR28",
+"lat": 45.44150602072477,
+"lon": -122.8928790986538,
+"alt_m": 76.2,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "5OR2",
+"lat": 45.103169828653336,
+"lon": -123.42482954263687,
+"alt_m": 67.056,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OR38",
+"lat": 45.077619440853596,
+"lon": -122.92898431420326,
+"alt_m": 55.778,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "06OR",
+"lat": 45.465115159749985,
+"lon": -123.07955011725426,
+"alt_m": 259.08,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "29OR",
+"lat": 45.03178618848324,
+"lon": -122.95703932642937,
+"alt_m": 54.864,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OR41",
+"lat": 45.207621082663536,
+"lon": -122.66925796866417,
+"alt_m": 64.008,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OR40",
+"lat": 45.25567688047886,
+"lon": -122.6509241759777,
+"alt_m": 54.864,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OR50",
+"lat": 45.48567596822977,
+"lon": -122.23397836089134,
+"alt_m": 305.714,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OR35",
+"lat": 45.44262047857046,
+"lon": -122.32064366340637,
+"alt_m": 193.548,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OL05",
+"lat": 45.14623302966356,
+"lon": -122.61758834123611,
+"alt_m": 109.728,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "WA78",
+"lat": 45.62789507210255,
+"lon": -122.18453273177147,
+"alt_m": 377.647,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OL03",
+"lat": 45.448176339268684,
+"lon": -122.49953404068947,
+"alt_m": 242.925,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OR65",
+"lat": 45.35484317690134,
+"lon": -122.34591990709305,
+"alt_m": 129.54,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OR66",
+"lat": 45.304009951651096,
+"lon": -122.36091881990433,
+"alt_m": 121.92,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OR67",
+"lat": 45.3373434394598,
+"lon": -122.39758729934692,
+"alt_m": 112.776,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OR72",
+"lat": 45.44206492602825,
+"lon": -122.32314392924309,
+"alt_m": 188.976,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OG30",
+"lat": 45.316510051488876,
+"lon": -122.60536909103394,
+"alt_m": 128.016,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OG29",
+"lat": 45.43067593127489,
+"lon": -122.2420321404934,
+"alt_m": 200.558,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "4OR6",
+"lat": 45.44984299689531,
+"lon": -122.25425586104393,
+"alt_m": 155.448,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OG20",
+"lat": 45.32067719846964,
+"lon": -122.55120053887367,
+"alt_m": 160.02,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "KVUO",
+"lat": 45.6204529479146,
+"lon": -122.65648886561394,
+"alt_m": 8.534,
+"magvar": 341.3999938964844
+},
+{
+"kind": "APT",
+"ident": "KUAO",
+"lat": 45.24713907390833,
+"lon": -122.77005538344383,
+"alt_m": 60.96,
+"magvar": 341.70001220703125
+},
+{
+"kind": "APT",
+"ident": "KTTD",
+"lat": 45.549361333251,
+"lon": -122.40124985575676,
+"alt_m": 11.887,
+"magvar": 341.6000061035156
+},
+{
+"kind": "APT",
+"ident": "44OR",
+"lat": 45.2223427221179,
+"lon": -122.72675961256027,
+"alt_m": 48.768,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "S48",
+"lat": 45.3544445335865,
+"lon": -122.26805582642555,
+"alt_m": 358.14,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "07OR",
+"lat": 45.42178642004728,
+"lon": -122.62037068605423,
+"alt_m": 76.2,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "4S9",
+"lat": 45.21632518619299,
+"lon": -122.59008318185806,
+"alt_m": 78.333,
+"magvar": 341.70001220703125
+},
+{
+"kind": "APT",
+"ident": "42OR",
+"lat": 45.3726215288043,
+"lon": -122.46342167258263,
+"alt_m": 115.824,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "1OR6",
+"lat": 45.37138905376196,
+"lon": -122.55416661500931,
+"alt_m": 166.116,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "WA67",
+"lat": 45.66305547952652,
+"lon": -122.47250005602837,
+"alt_m": 82.296,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "1OR7",
+"lat": 45.2878999337554,
+"lon": -122.45611131191254,
+"alt_m": 224.028,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "4WA1",
+"lat": 45.60833338648081,
+"lon": -122.19694420695305,
+"alt_m": 280.416,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "1W1",
+"lat": 45.62783069908619,
+"lon": -122.40431115031242,
+"alt_m": 130.759,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "KPDX",
+"lat": 45.58872241526842,
+"lon": -122.59749993681908,
+"alt_m": 9.144,
+"magvar": 341.70001220703125
+},
+{
+"kind": "APT",
+"ident": "28OR",
+"lat": 45.479009337723255,
+"lon": -122.23425552248955,
+"alt_m": 240.792,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "W56",
+"lat": 45.687280520796776,
+"lon": -122.52185270190239,
+"alt_m": 83.82,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "KCZK",
+"lat": 45.67694462835789,
+"lon": -121.87888875603676,
+"alt_m": 46.024,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "59S",
+"lat": 45.62206394970417,
+"lon": -122.52912238240242,
+"alt_m": 94.488,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "20OR",
+"lat": 45.324999913573265,
+"lon": -122.42416664958,
+"alt_m": 99.06,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "5S9",
+"lat": 45.30817776918411,
+"lon": -122.31869727373123,
+"alt_m": 224.028,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "03S",
+"lat": 45.40178619325161,
+"lon": -122.22869709134102,
+"alt_m": 214.579,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "7S9",
+"lat": 45.18039733171463,
+"lon": -122.74342507123947,
+"alt_m": 50.292,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "7OR9",
+"lat": 45.32428879290819,
+"lon": -122.4720324575901,
+"alt_m": 195.072,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "6OR4",
+"lat": 45.38317400962114,
+"lon": -122.80120834708214,
+"alt_m": 45.72,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "2OG3",
+"lat": 45.43095253407955,
+"lon": -122.64953792095184,
+"alt_m": 3.657,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "26OR",
+"lat": 45.43789844959974,
+"lon": -122.52786844968796,
+"alt_m": 195.072,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "6OR7",
+"lat": 45.4528983682394,
+"lon": -122.32111126184464,
+"alt_m": 198.12,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "2OR0",
+"lat": 45.34428834915161,
+"lon": -122.51786693930626,
+"alt_m": 155.448,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "WA66",
+"lat": 45.805397629737854,
+"lon": -121.50118589401245,
+"alt_m": 144.78,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "75WA",
+"lat": 45.80206464976072,
+"lon": -121.47951856255531,
+"alt_m": 185.928,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "66WA",
+"lat": 46.002342849969864,
+"lon": -121.52341425418854,
+"alt_m": 583.387,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "36WA",
+"lat": 45.9584441408515,
+"lon": -121.48639529943466,
+"alt_m": 502.92,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "5WA7",
+"lat": 45.7165115699172,
+"lon": -120.9845119714737,
+"alt_m": 493.776,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "9WA4",
+"lat": 45.80277778208256,
+"lon": -120.95555573701859,
+"alt_m": 490.728,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "2WN9",
+"lat": 45.84512483328581,
+"lon": -120.70089429616928,
+"alt_m": 733.044,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "WA04",
+"lat": 46.377625465393066,
+"lon": -120.75534760951996,
+"alt_m": 309.372,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "68WA",
+"lat": 46.39374017715454,
+"lon": -120.2217198908329,
+"alt_m": 259.08,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "S20",
+"lat": 45.83068046718836,
+"lon": -120.83756402134895,
+"alt_m": 505.968,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "1S8",
+"lat": 45.71651961654425,
+"lon": -120.16781955957413,
+"alt_m": 271.272,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "68OR",
+"lat": 45.39108954370022,
+"lon": -121.27645924687386,
+"alt_m": 746.76,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "KDLS",
+"lat": 45.61855562031269,
+"lon": -121.16733357310295,
+"alt_m": 75.285,
+"magvar": 341.79998779296875
+},
+{
+"kind": "APT",
+"ident": "19OR",
+"lat": 45.10956186801195,
+"lon": -121.22367292642593,
+"alt_m": 609.6,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "02OR",
+"lat": 45.68150907754898,
+"lon": -121.31646126508713,
+"alt_m": 214.884,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "32OR",
+"lat": 45.25483936071396,
+"lon": -121.2936781346798,
+"alt_m": 554.736,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "7OR3",
+"lat": 45.590397119522095,
+"lon": -121.21423870325089,
+"alt_m": 74.676,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "0OR9",
+"lat": 45.59261731803417,
+"lon": -121.54868513345718,
+"alt_m": 495.604,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "6OR2",
+"lat": 45.61095256358385,
+"lon": -121.27062723040581,
+"alt_m": 185.623,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "6OR1",
+"lat": 45.5720628798008,
+"lon": -121.27201661467552,
+"alt_m": 347.472,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "4S2",
+"lat": 45.67261956632137,
+"lon": -121.53646364808083,
+"alt_m": 192.328,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "7OR6",
+"lat": 45.63678424805403,
+"lon": -121.59118518233299,
+"alt_m": 243.84,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OR53",
+"lat": 45.145673118531704,
+"lon": -121.22895196080208,
+"alt_m": 582.168,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OR60",
+"lat": 45.43650772422552,
+"lon": -121.16618022322655,
+"alt_m": 438.912,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "3S9",
+"lat": 45.24651948362589,
+"lon": -120.16642212867737,
+"alt_m": 884.529,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OR87",
+"lat": 45.12901559472084,
+"lon": -120.61532154679298,
+"alt_m": 815.949,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "35S",
+"lat": 45.58949992060661,
+"lon": -120.67416653037071,
+"alt_m": 458.114,
+"magvar": 344.0
+},
+{
+"kind": "APT",
+"ident": "OR46",
+"lat": 45.383183397352695,
+"lon": -120.46782463788986,
+"alt_m": 659.892,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "9OR1",
+"lat": 45.002903155982494,
+"lon": -120.73976576328278,
+"alt_m": 1005.84,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "OL04",
+"lat": 45.16651522368193,
+"lon": -120.66782489418983,
+"alt_m": 798.88,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "1OR5",
+"lat": 45.487351678311825,
+"lon": -120.22615045309067,
+"alt_m": 472.44,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OR48",
+"lat": 45.1942965388298,
+"lon": -120.21697774529457,
+"alt_m": 809.244,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "R33",
+"lat": 44.38456378877163,
+"lon": -124.08511966466904,
+"alt_m": 12.496,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "KONP",
+"lat": 44.580361023545265,
+"lon": -124.05791670084,
+"alt_m": 48.768,
+"magvar": 341.70001220703125
+},
+{
+"kind": "APT",
+"ident": "5S4",
+"lat": 44.60095267742872,
+"lon": -123.939558416605,
+"alt_m": 2.133,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "5OR3",
+"lat": 44.730394408106804,
+"lon": -123.91511276364326,
+"alt_m": 30.48,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "S45",
+"lat": 44.87761113792658,
+"lon": -124.02844727039337,
+"alt_m": 18.897,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "6S2",
+"lat": 43.97901110351086,
+"lon": -124.10956397652626,
+"alt_m": 14.02,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OR19",
+"lat": 44.63873326778412,
+"lon": -123.02342534065247,
+"alt_m": 72.847,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "S30",
+"lat": 44.529844634234905,
+"lon": -122.92953327298164,
+"alt_m": 104.851,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "S12",
+"lat": 44.63780555874109,
+"lon": -123.05944427847862,
+"alt_m": 68.884,
+"magvar": 341.8999938964844
+},
+{
+"kind": "APT",
+"ident": "OR94",
+"lat": 44.39166661351919,
+"lon": -123.02953407168388,
+"alt_m": 90.83,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "OR86",
+"lat": 44.75539896637201,
+"lon": -123.04703816771507,
+"alt_m": 74.371,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "0OR7",
+"lat": 44.854007698595524,
+"lon": -123.26371192932129,
+"alt_m": 83.82,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OR85",
+"lat": 44.81234226375818,
+"lon": -123.150375187397,
+"alt_m": 50.292,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "5OR8",
+"lat": 44.773177318274975,
+"lon": -122.85008981823921,
+"alt_m": 115.824,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "KSLE",
+"lat": 44.909527748823166,
+"lon": -123.00250008702278,
+"alt_m": 65.227,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "6OR0",
+"lat": 44.5297222584486,
+"lon": -123.09138894081116,
+"alt_m": 77.114,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OR77",
+"lat": 44.80039771646261,
+"lon": -123.15620809793472,
+"alt_m": 53.34,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OR76",
+"lat": 44.36317853629589,
+"lon": -123.13981488347054,
+"alt_m": 86.868,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "7S5",
+"lat": 44.866763949394226,
+"lon": -123.1982472538948,
+"alt_m": 53.644,
+"magvar": 341.6000061035156
+},
+{
+"kind": "APT",
+"ident": "OR56",
+"lat": 44.56984408199787,
+"lon": -123.17065134644508,
+"alt_m": 68.58,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OG01",
+"lat": 44.5975000038743,
+"lon": -123.23305562138557,
+"alt_m": 73.152,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "OR54",
+"lat": 44.598454870283604,
+"lon": -123.2067646086216,
+"alt_m": 62.484,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OR52",
+"lat": 44.47345521301031,
+"lon": -123.30259948968887,
+"alt_m": 74.98,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "2OR3",
+"lat": 44.7945649176836,
+"lon": -123.09759601950645,
+"alt_m": 57.302,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OG10",
+"lat": 44.55722227692604,
+"lon": -122.82611131668091,
+"alt_m": 121.92,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "55OR",
+"lat": 44.4359552487731,
+"lon": -123.30843195319176,
+"alt_m": 77.114,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "88OR",
+"lat": 44.56833332777023,
+"lon": -122.9713886976242,
+"alt_m": 92.354,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "8OR7",
+"lat": 44.627065658569336,
+"lon": -123.2245422899723,
+"alt_m": 67.056,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OG16",
+"lat": 44.382622204720974,
+"lon": -123.21315005421638,
+"alt_m": 83.82,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "9OR0",
+"lat": 44.315124079585075,
+"lon": -123.02481025457382,
+"alt_m": 109.728,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "9OR8",
+"lat": 44.73262131214142,
+"lon": -123.05564895272255,
+"alt_m": 62.484,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OR39",
+"lat": 44.657621048390865,
+"lon": -123.2120418548584,
+"alt_m": 91.44,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "3OR1",
+"lat": 44.36456859111786,
+"lon": -122.95842111110687,
+"alt_m": 108.204,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "OR25",
+"lat": 44.84484326094389,
+"lon": -122.90120288729668,
+"alt_m": 99.06,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OR22",
+"lat": 44.61928892880678,
+"lon": -123.03175985813141,
+"alt_m": 75.285,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OR21",
+"lat": 44.59317795932293,
+"lon": -122.98953518271446,
+"alt_m": 85.039,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OR20",
+"lat": 44.658176600933075,
+"lon": -123.14287394285202,
+"alt_m": 76.2,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "4OR8",
+"lat": 44.848453514277935,
+"lon": -123.0414842069149,
+"alt_m": 213.36,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "4OR7",
+"lat": 44.9853977188468,
+"lon": -122.94620543718338,
+"alt_m": 62.484,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "4OR5",
+"lat": 44.96789798140526,
+"lon": -122.94148296117783,
+"alt_m": 62.788,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "4OR3",
+"lat": 44.73039910197258,
+"lon": -123.07592779397964,
+"alt_m": 59.436,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "4OR4",
+"lat": 44.44361127912998,
+"lon": -123.23833331465721,
+"alt_m": 74.676,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "KCVO",
+"lat": 44.497194439172745,
+"lon": -123.28983038663864,
+"alt_m": 74.98,
+"magvar": 341.79998779296875
+},
+{
+"kind": "APT",
+"ident": "5OR9",
+"lat": 44.7767885774374,
+"lon": -122.76008784770966,
+"alt_m": 192.024,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "8OR2",
+"lat": 44.77845523506403,
+"lon": -122.73008733987808,
+"alt_m": 265.48,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "8S3",
+"lat": 44.43455547094345,
+"lon": -121.94227784872055,
+"alt_m": 1152.144,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "2OR7",
+"lat": 44.39929146319628,
+"lon": -122.68536239862442,
+"alt_m": 196.596,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OR51",
+"lat": 44.71956666558981,
+"lon": -122.69953072071075,
+"alt_m": 224.028,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "22OR",
+"lat": 44.941788017749786,
+"lon": -122.76258900761604,
+"alt_m": 240.792,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "7OR2",
+"lat": 44.82289977371693,
+"lon": -122.67980843782425,
+"alt_m": 353.568,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "6S4",
+"lat": 44.74567797034979,
+"lon": -122.42146924138069,
+"alt_m": 312.724,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OG28",
+"lat": 44.683177806437016,
+"lon": -122.7828660607338,
+"alt_m": 347.167,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "KEUG",
+"lat": 44.12324991077185,
+"lon": -123.21866691112518,
+"alt_m": 112.471,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "OG36",
+"lat": 44.25040002912283,
+"lon": -123.22814717888832,
+"alt_m": 92.049,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "OR79",
+"lat": 44.28929004818201,
+"lon": -123.13092425465584,
+"alt_m": 95.402,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "36OR",
+"lat": 44.0033333748579,
+"lon": -122.88000002503395,
+"alt_m": 342.9,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OR44",
+"lat": 44.153333231806755,
+"lon": -123.06472197175026,
+"alt_m": 117.957,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "33OR",
+"lat": 44.06373370438814,
+"lon": -123.39148610830307,
+"alt_m": 137.16,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OR45",
+"lat": 44.19706866145134,
+"lon": -123.05592030286789,
+"alt_m": 115.214,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OR78",
+"lat": 44.27206825464964,
+"lon": -123.06092217564583,
+"alt_m": 97.536,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "61S",
+"lat": 43.799844570457935,
+"lon": -123.02896678447723,
+"alt_m": 195.376,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OR47",
+"lat": 44.18833337724209,
+"lon": -123.18944424390793,
+"alt_m": 102.108,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "82OR",
+"lat": 43.899292163550854,
+"lon": -122.81701594591141,
+"alt_m": 213.36,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OR57",
+"lat": 43.86873509734869,
+"lon": -123.03396955132484,
+"alt_m": 176.784,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "77S",
+"lat": 43.932069428265095,
+"lon": -123.00674736499786,
+"alt_m": 163.068,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "5S0",
+"lat": 43.75262226909399,
+"lon": -122.50254973769188,
+"alt_m": 424.586,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "13OR",
+"lat": 43.74067906290293,
+"lon": -122.42643624544144,
+"alt_m": 512.064,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "00S",
+"lat": 44.18317783623934,
+"lon": -122.08866655826569,
+"alt_m": 493.776,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "72OR",
+"lat": 44.7842900454998,
+"lon": -120.95532059669495,
+"alt_m": 545.592,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "S33",
+"lat": 44.666230604052544,
+"lon": -121.16310015320778,
+"alt_m": 741.883,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "7OR4",
+"lat": 44.30956084281206,
+"lon": -121.44282102584839,
+"alt_m": 935.736,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "6K5",
+"lat": 44.3045612052083,
+"lon": -121.53921112418175,
+"alt_m": 965.606,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OG00",
+"lat": 44.55789517611265,
+"lon": -121.40143811702728,
+"alt_m": 821.436,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "OG19",
+"lat": 44.65011656284332,
+"lon": -121.23837769031525,
+"alt_m": 726.948,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "OR02",
+"lat": 44.335678182542324,
+"lon": -121.02002888917923,
+"alt_m": 792.48,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "5S5",
+"lat": 44.51928611844778,
+"lon": -121.3205999135971,
+"alt_m": 821.436,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OR34",
+"lat": 44.32233855128288,
+"lon": -121.43337562680244,
+"alt_m": 926.592,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "61OR",
+"lat": 44.33483965694904,
+"lon": -121.35531887412071,
+"alt_m": 937.869,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "2OR1",
+"lat": 44.82850022614002,
+"lon": -120.4950276017189,
+"alt_m": 500.176,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "OR89",
+"lat": 44.99985549598932,
+"lon": -120.05252033472061,
+"alt_m": 1208.836,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "04OR",
+"lat": 44.74985517561436,
+"lon": -120.2011290192604,
+"alt_m": 457.2,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OR30",
+"lat": 44.003172777593136,
+"lon": -121.27197325229645,
+"alt_m": 1158.24,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "8OR5",
+"lat": 44.04733970761299,
+"lon": -121.27558574080467,
+"alt_m": 1120.14,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "OG15",
+"lat": 44.233166836202145,
+"lon": -121.39113888144493,
+"alt_m": 966.216,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "OR29",
+"lat": 44.1112282499671,
+"lon": -121.33392244577408,
+"alt_m": 1060.704,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "3OR8",
+"lat": 44.283174611628056,
+"lon": -121.2692029774189,
+"alt_m": 890.016,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "43OR",
+"lat": 44.07765906304121,
+"lon": -121.17217361927032,
+"alt_m": 1036.32,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "OR04",
+"lat": 44.0295610204339,
+"lon": -121.16474702954292,
+"alt_m": 1095.756,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "S07",
+"lat": 44.09483324736357,
+"lon": -121.20063900947571,
+"alt_m": 1053.388,
+"magvar": 342.3999938964844
+},
+{
+"kind": "APT",
+"ident": "5OR5",
+"lat": 44.03456401079893,
+"lon": -121.11835733056068,
+"alt_m": 1063.752,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "S21",
+"lat": 43.876333460211754,
+"lon": -121.45305544137955,
+"alt_m": 1269.187,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "50OR",
+"lat": 44.09734480082989,
+"lon": -120.94724088907242,
+"alt_m": 1051.56,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "35OR",
+"lat": 44.19261988252401,
+"lon": -121.17947459220886,
+"alt_m": 973.836,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "KRDM",
+"lat": 44.25406660884619,
+"lon": -121.14996403455734,
+"alt_m": 937.869,
+"magvar": 342.20001220703125
+},
+{
+"kind": "APT",
+"ident": "OG05",
+"lat": 43.99000011384487,
+"lon": -121.20611116290092,
+"alt_m": 1173.48,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "18OR",
+"lat": 44.27318271249533,
+"lon": -120.79474210739136,
+"alt_m": 954.024,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "S39",
+"lat": 44.28699441254139,
+"lon": -120.9038333594799,
+"alt_m": 990.6,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "OG21",
+"lat": 44.195138812065125,
+"lon": -120.82308322191238,
+"alt_m": 1104.9,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "OG12",
+"lat": 44.2122221365571,
+"lon": -120.52388906478882,
+"alt_m": 1286.256,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "5S2",
+"lat": 43.53262513875961,
+"lon": -121.9500307738781,
+"alt_m": 1466.088,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "62S",
+"lat": 43.23653072118759,
+"lon": -120.66609710454941,
+"alt_m": 1315.821,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "CYVK",
+"lat": 50.24805575609207,
+"lon": -119.3305554986,
+"alt_m": 347.472,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "CYLW",
+"lat": 49.956111051142216,
+"lon": -119.37777757644653,
+"alt_m": 429.463,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "CYYF",
+"lat": 49.46305565536022,
+"lon": -119.60222214460373,
+"alt_m": 344.119,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "CYCG",
+"lat": 49.296388886868954,
+"lon": -117.6324999332428,
+"alt_m": 494.995,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "CZNL",
+"lat": 49.49416659772396,
+"lon": -117.30055555701256,
+"alt_m": 534.924,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "25WA",
+"lat": 48.57654735445976,
+"lon": -119.06475976109505,
+"alt_m": 794.918,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "5WA0",
+"lat": 48.59563898295164,
+"lon": -119.10058334469795,
+"alt_m": 804.672,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "0S7",
+"lat": 48.958963975310326,
+"lon": -119.41196098923683,
+"alt_m": 324.307,
+"magvar": 340.5
+},
+{
+"kind": "APT",
+"ident": "CBB9",
+"lat": 49.03722211718559,
+"lon": -119.48888897895813,
+"alt_m": 335.28,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "CAU3",
+"lat": 49.17333349585533,
+"lon": -119.55111131072044,
+"alt_m": 309.372,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "W01",
+"lat": 48.72431963682175,
+"lon": -119.46533873677254,
+"alt_m": 408.432,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "WA63",
+"lat": 48.933506458997726,
+"lon": -118.5744720697403,
+"alt_m": 640.08,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "CBM6",
+"lat": 49.01000004261732,
+"lon": -118.78972202539444,
+"alt_m": 577.9,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "WA70",
+"lat": 48.57765845954418,
+"lon": -118.9847557246685,
+"alt_m": 1099.718,
+"magvar": 0.0
+},
+{
+"kind": "APT",
+"ident": "CZGF",
+"lat": 49.01555556803942,
+"lon": -118.43055546283722,
+"alt_m": 524.256,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "R49",
+"lat": 48.71822230517864,
+"lon": -118.65613594651222,
+"alt_m": 767.791,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "69S",
+"lat": 48.99990554898977,
+"lon": -118.2252886891365,
+"alt_m": 504.444,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "3W7",
+"lat": 47.923483438789845,
+"lon": -119.08058077096939,
+"alt_m": 484.632,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "KOMK",
+"lat": 48.4644166007638,
+"lon": -119.51805576682091,
+"alt_m": 397.764,
+"magvar": 338.0
+},
+{
+"kind": "APT",
+"ident": "S10",
+"lat": 47.86601107567549,
+"lon": -119.94270265102386,
+"alt_m": 384.962,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "S35",
+"lat": 48.36237229406834,
+"lon": -119.56783041357994,
+"alt_m": 317.906,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "2WA6",
+"lat": 47.99820709973574,
+"lon": -119.08863678574562,
+"alt_m": 741.883,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "S97",
+"lat": 48.10486949980259,
+"lon": -119.72061395645142,
+"alt_m": 278.587,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "73WA",
+"lat": 47.850991040468216,
+"lon": -118.3302654325962,
+"alt_m": 481.584,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "42WA",
+"lat": 47.81717911362648,
+"lon": -118.80139857530594,
+"alt_m": 677.265,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "22WA",
+"lat": 47.820152677595615,
+"lon": -118.68694871664047,
+"alt_m": 719.328,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "WA73",
+"lat": 48.5249999910593,
+"lon": -117.85333335399628,
+"alt_m": 682.752,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "09S",
+"lat": 48.84089447557926,
+"lon": -117.28398621082306,
+"alt_m": 798.88,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "S23",
+"lat": 48.707275204360485,
+"lon": -117.41260305047035,
+"alt_m": 642.213,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "BG6",
+"lat": 49.166666865348816,
+"lon": -117.26666674017906,
+"alt_m": 647.7,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "63S",
+"lat": 48.5415693372488,
+"lon": -117.88442507386208,
+"alt_m": 572.414,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "WA72",
+"lat": 48.64467781037092,
+"lon": -117.93820559978485,
+"alt_m": 565.099,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "CAD4",
+"lat": 49.05555568635464,
+"lon": -117.60916650295258,
+"alt_m": 432.816,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "CAJ3",
+"lat": 49.03694450855255,
+"lon": -116.4983332157135,
+"alt_m": 630.936,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "65S",
+"lat": 48.72582234442234,
+"lon": -116.29521399736404,
+"alt_m": 711.098,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "66S",
+"lat": 48.52016229182482,
+"lon": -116.830835044384,
+"alt_m": 757.123,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "1S1",
+"lat": 48.995786011219025,
+"lon": -116.50104448199272,
+"alt_m": 535.228,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "D28",
+"lat": 48.538888804614544,
+"lon": -116.83222219347954,
+"alt_m": 743.102,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "67S",
+"lat": 48.57403043657541,
+"lon": -116.95869013667107,
+"alt_m": 795.832,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "7WA4",
+"lat": 47.85750009119511,
+"lon": -117.77972236275673,
+"alt_m": 576.072,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "WN04",
+"lat": 48.39239627122879,
+"lon": -118.09859856963158,
+"alt_m": 891.235,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "16WA",
+"lat": 47.844722382724285,
+"lon": -117.69361138343811,
+"alt_m": 565.404,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "WN14",
+"lat": 47.84155838191509,
+"lon": -117.44688749313354,
+"alt_m": 658.368,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "9WA3",
+"lat": 48.46963182091713,
+"lon": -117.28994742035866,
+"alt_m": 621.792,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "WA52",
+"lat": 47.95694466680288,
+"lon": -117.6036112010479,
+"alt_m": 670.56,
+"magvar": 0.0
+},
+{
+"kind": "APT",
+"ident": "WA23",
+"lat": 48.021002523601055,
+"lon": -117.73856967687607,
+"alt_m": 616.0,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "WA21",
+"lat": 48.00200007855892,
+"lon": -117.26333320140839,
+"alt_m": 615.696,
+"magvar": 0.0
+},
+{
+"kind": "APT",
+"ident": "1S9",
+"lat": 48.3140804618597,
+"lon": -117.74339184165001,
+"alt_m": 632.46,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "39WA",
+"lat": 47.85194456577301,
+"lon": -117.78194457292557,
+"alt_m": 582.168,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "63WA",
+"lat": 47.833333387970924,
+"lon": -117.27361097931862,
+"alt_m": 716.28,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "C72",
+"lat": 47.9832249507308,
+"lon": -117.54272773861885,
+"alt_m": 655.32,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "KDEW",
+"lat": 47.96663884073496,
+"lon": -117.4266667664051,
+"alt_m": 673.608,
+"magvar": 341.79998779296875
+},
+{
+"kind": "APT",
+"ident": "WA57",
+"lat": 48.3139443397522,
+"lon": -117.84030541777611,
+"alt_m": 530.352,
+"magvar": 0.0
+},
+{
+"kind": "APT",
+"ident": "WN89",
+"lat": 47.887671925127506,
+"lon": -117.3439671099186,
+"alt_m": 576.072,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "ID61",
+"lat": 48.29657569527626,
+"lon": -117.01520383358002,
+"alt_m": 739.14,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "ID54",
+"lat": 48.28825816512108,
+"lon": -116.44099250435829,
+"alt_m": 628.802,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "ID48",
+"lat": 47.92879354208708,
+"lon": -116.71102970838547,
+"alt_m": 716.28,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "2ID4",
+"lat": 47.90823809802532,
+"lon": -116.70936182141304,
+"alt_m": 716.28,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "S77",
+"lat": 47.83741671591997,
+"lon": -116.2635138630867,
+"alt_m": 915.009,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "S96",
+"lat": 48.21659255772829,
+"lon": -116.36073857545853,
+"alt_m": 628.497,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "2C9",
+"lat": 48.23492780327797,
+"lon": -116.28851115703583,
+"alt_m": 628.497,
+"magvar": 116.0
+},
+{
+"kind": "APT",
+"ident": "ID36",
+"lat": 48.354166746139526,
+"lon": -116.50750011205673,
+"alt_m": 676.656,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "ID34",
+"lat": 47.98462573438883,
+"lon": -116.6829751431942,
+"alt_m": 688.848,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "ID25",
+"lat": 48.35075832903385,
+"lon": -116.55408293008804,
+"alt_m": 652.272,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "ID24",
+"lat": 48.22353545576334,
+"lon": -116.43852084875107,
+"alt_m": 676.656,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "ID22",
+"lat": 47.97796010971069,
+"lon": -116.79269850254059,
+"alt_m": 762.0,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "1S6",
+"lat": 48.19018620997667,
+"lon": -116.90936386585236,
+"alt_m": 666.597,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "ID19",
+"lat": 48.23103725910187,
+"lon": -116.3893510401249,
+"alt_m": 668.121,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "1ID3",
+"lat": 48.1679667904973,
+"lon": -116.726583391428,
+"alt_m": 633.679,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "ID06",
+"lat": 47.82879374921322,
+"lon": -116.783527135849,
+"alt_m": 705.612,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "ID05",
+"lat": 47.95684810727835,
+"lon": -116.67741939425468,
+"alt_m": 745.236,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "96ID",
+"lat": 48.23530465364456,
+"lon": -116.87548890709877,
+"alt_m": 679.704,
+"magvar": 0.0
+},
+{
+"kind": "APT",
+"ident": "KSZT",
+"lat": 48.29954456537962,
+"lon": -116.56013622879982,
+"alt_m": 649.528,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "5W1",
+"lat": 47.4248668178916,
+"lon": -119.11501675844193,
+"alt_m": 438.912,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "KEPH",
+"lat": 47.307583540678024,
+"lon": -119.51588898897171,
+"alt_m": 388.924,
+"magvar": 341.5
+},
+{
+"kind": "APT",
+"ident": "KMWH",
+"lat": 47.20770847052336,
+"lon": -119.32018876075745,
+"alt_m": 361.188,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "WA74",
+"lat": 47.226666659116745,
+"lon": -119.9094446003437,
+"alt_m": 388.924,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "W20",
+"lat": 47.1420057490468,
+"lon": -119.23788338899612,
+"alt_m": 367.284,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "80T",
+"lat": 47.211611084640026,
+"lon": -119.8398332297802,
+"alt_m": 387.4,
+"magvar": 341.3999938964844
+},
+{
+"kind": "APT",
+"ident": "WA15",
+"lat": 47.61653412133455,
+"lon": -119.24280345439911,
+"alt_m": 548.64,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "8W3",
+"lat": 47.80958879739046,
+"lon": -119.63726922869682,
+"alt_m": 693.724,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "79WA",
+"lat": 47.17346806079149,
+"lon": -119.74671274423599,
+"alt_m": 371.856,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "33S",
+"lat": 47.12321117520332,
+"lon": -118.38951677083969,
+"alt_m": 548.944,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "3WA2",
+"lat": 47.49154284596443,
+"lon": -118.25108528137207,
+"alt_m": 673.303,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "68S",
+"lat": 47.65358615666628,
+"lon": -118.16841959953308,
+"alt_m": 737.92,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "1W0",
+"lat": 47.72209446877241,
+"lon": -118.94279167056084,
+"alt_m": 594.36,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "43D",
+"lat": 47.35820285975933,
+"lon": -118.67332756519318,
+"alt_m": 525.78,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "WAA",
+"lat": 47.47949469834566,
+"lon": -118.7571693956852,
+"alt_m": 525.78,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "2S8",
+"lat": 47.75421962141991,
+"lon": -118.74307215213776,
+"alt_m": 663.854,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "2WA8",
+"lat": 47.38166682422161,
+"lon": -118.29666674137115,
+"alt_m": 664.768,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "8WA5",
+"lat": 47.14153300970793,
+"lon": -118.80110934376717,
+"alt_m": 432.816,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "2S4",
+"lat": 46.96538060903549,
+"lon": -119.06641378998756,
+"alt_m": 385.572,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "WN31",
+"lat": 46.60319421440363,
+"lon": -119.06278654932976,
+"alt_m": 271.272,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "8WA6",
+"lat": 46.92069299519062,
+"lon": -119.59003373980522,
+"alt_m": 350.52,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "74WA",
+"lat": 46.7326346039772,
+"lon": -119.70225781202316,
+"alt_m": 228.6,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "6WA4",
+"lat": 46.86291888356209,
+"lon": -119.13862332701683,
+"alt_m": 350.215,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "WA68",
+"lat": 46.93540960550308,
+"lon": -119.98727425932884,
+"alt_m": 176.784,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "6WA3",
+"lat": 46.61683324724436,
+"lon": -119.27450001239777,
+"alt_m": 304.8,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "91WA",
+"lat": 46.70818895101547,
+"lon": -119.80115085840225,
+"alt_m": 256.032,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "S70",
+"lat": 46.79486386477947,
+"lon": -119.08028617501259,
+"alt_m": 348.996,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "97WA",
+"lat": 46.585693806409836,
+"lon": -119.15390118956566,
+"alt_m": 220.065,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "5WA1",
+"lat": 46.52152631431818,
+"lon": -119.17945772409439,
+"alt_m": 213.36,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "M94",
+"lat": 46.68724995106459,
+"lon": -119.91972506046295,
+"alt_m": 173.736,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "WN95",
+"lat": 46.88485499471426,
+"lon": -119.89143624901772,
+"alt_m": 342.9,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "4WA0",
+"lat": 46.94027781486511,
+"lon": -119.73750025033951,
+"alt_m": 341.376,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "57WA",
+"lat": 46.87347438186407,
+"lon": -119.1302901506424,
+"alt_m": 352.044,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "W09",
+"lat": 46.55041940510273,
+"lon": -118.53637486696243,
+"alt_m": 247.802,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "0S0",
+"lat": 46.977644339203835,
+"lon": -118.58581960201263,
+"alt_m": 454.456,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "4WA6",
+"lat": 46.61847408860922,
+"lon": -118.59471067786217,
+"alt_m": 457.2,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "WN72",
+"lat": 46.86487019062042,
+"lon": -118.32524970173836,
+"alt_m": 502.92,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "33WA",
+"lat": 47.04986549913883,
+"lon": -118.8511110842228,
+"alt_m": 450.494,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "3WA4",
+"lat": 46.71653062105179,
+"lon": -118.61776784062386,
+"alt_m": 411.175,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "WA20",
+"lat": 46.84805575758219,
+"lon": -118.17694455385208,
+"alt_m": 495.3,
+"magvar": 0.0
+},
+{
+"kind": "APT",
+"ident": "3WA3",
+"lat": 46.64847459644079,
+"lon": -118.58304306864738,
+"alt_m": 269.443,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "8WA4",
+"lat": 47.07681365311146,
+"lon": -118.50442573428154,
+"alt_m": 573.024,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "37WA",
+"lat": 46.831811629235744,
+"lon": -118.46164807677269,
+"alt_m": 487.68,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "35WA",
+"lat": 46.74986679106951,
+"lon": -118.4177577495575,
+"alt_m": 463.6,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "WA14",
+"lat": 46.66236240416765,
+"lon": -118.83333250880241,
+"alt_m": 281.94,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "70S",
+"lat": 47.7915583178401,
+"lon": -117.35104992985725,
+"alt_m": 579.12,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "72S",
+"lat": 47.236838936805725,
+"lon": -117.42102518677711,
+"alt_m": 661.416,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "WA62",
+"lat": 47.47072622179985,
+"lon": -117.4190904200077,
+"alt_m": 716.889,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "WA49",
+"lat": 47.50277794897556,
+"lon": -117.64777779579163,
+"alt_m": 746.76,
+"magvar": 0.0
+},
+{
+"kind": "APT",
+"ident": "75DC",
+"lat": 47.141561172902584,
+"lon": -117.23573863506317,
+"alt_m": 816.864,
+"magvar": 343.0
+},
+{
+"kind": "APT",
+"ident": "WA08",
+"lat": 47.72071648389101,
+"lon": -117.90940448641777,
+"alt_m": 851.916,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "KSKA",
+"lat": 47.61505823582411,
+"lon": -117.65577211976051,
+"alt_m": 750.417,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "KSFF",
+"lat": 47.68281955271959,
+"lon": -117.3225586116314,
+"alt_m": 595.274,
+"magvar": 341.8999938964844
+},
+{
+"kind": "APT",
+"ident": "KGEG",
+"lat": 47.6198610663414,
+"lon": -117.53383353352547,
+"alt_m": 722.985,
+"magvar": 341.6000061035156
+},
+{
+"kind": "APT",
+"ident": "WN61",
+"lat": 47.72517129778862,
+"lon": -117.2802123427391,
+"alt_m": 746.76,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "93WA",
+"lat": 47.447939179837704,
+"lon": -117.80632987618446,
+"alt_m": 723.9,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "10WA",
+"lat": 47.554614655673504,
+"lon": -117.41270631551743,
+"alt_m": 704.088,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "8WA7",
+"lat": 47.11516723036766,
+"lon": -117.57408678531647,
+"alt_m": 601.37,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "8AN6",
+"lat": 47.65916682779789,
+"lon": -117.68166661262512,
+"alt_m": 734.568,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "11WA",
+"lat": 47.52378065139055,
+"lon": -117.47048243880272,
+"alt_m": 707.136,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "12WA",
+"lat": 47.520724944770336,
+"lon": -117.46270447969437,
+"alt_m": 705.002,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "04WA",
+"lat": 47.58183605968952,
+"lon": -117.43715241551399,
+"alt_m": 714.756,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "03WA",
+"lat": 47.40822706371546,
+"lon": -117.37186342477798,
+"alt_m": 743.712,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "S72",
+"lat": 47.32768602669239,
+"lon": -116.5773917734623,
+"alt_m": 648.309,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "ID23",
+"lat": 47.3924033716321,
+"lon": -116.8729555606842,
+"alt_m": 762.0,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "S76",
+"lat": 47.67212759703398,
+"lon": -116.78602203726768,
+"alt_m": 647.7,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "ID27",
+"lat": 47.755459137260914,
+"lon": -116.85936123132706,
+"alt_m": 711.098,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "WN54",
+"lat": 47.73489933460951,
+"lon": -117.07131385803223,
+"alt_m": 654.1,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "ID43",
+"lat": 47.55129508674145,
+"lon": -116.76351562142372,
+"alt_m": 823.569,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "73S",
+"lat": 47.23573353141546,
+"lon": -117.04323068261147,
+"alt_m": 765.962,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "KCOE",
+"lat": 47.77429159730673,
+"lon": -116.81962206959724,
+"alt_m": 706.526,
+"magvar": 341.8999938964844
+},
+{
+"kind": "APT",
+"ident": "ID65",
+"lat": 47.5810169801116,
+"lon": -116.7718505859375,
+"alt_m": 845.82,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "ID21",
+"lat": 47.75628961622715,
+"lon": -117.02381238341331,
+"alt_m": 722.376,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "ID07",
+"lat": 47.67809517681599,
+"lon": -117.02492013573647,
+"alt_m": 740.664,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "ID09",
+"lat": 47.7401789277792,
+"lon": -116.99825450778008,
+"alt_m": 655.32,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "WN92",
+"lat": 47.608507946133614,
+"lon": -117.1807573735714,
+"alt_m": 716.28,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "IDA",
+"lat": 47.33413003385067,
+"lon": -116.90786629915237,
+"alt_m": 861.669,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "ID13",
+"lat": 47.32212983071804,
+"lon": -116.63989171385765,
+"alt_m": 877.824,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "IDB",
+"lat": 47.48573552817106,
+"lon": -117.02401757240295,
+"alt_m": 801.624,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "85WA",
+"lat": 46.526538357138634,
+"lon": -117.76464611291885,
+"alt_m": 568.756,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "S94",
+"lat": 46.85870848596096,
+"lon": -117.41408050060272,
+"alt_m": 661.72,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "WN30",
+"lat": 46.91987559199333,
+"lon": -118.09217691421509,
+"alt_m": 487.68,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "58WA",
+"lat": 46.507377326488495,
+"lon": -117.4496242403984,
+"alt_m": 762.0,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "WA30",
+"lat": 46.79098807275295,
+"lon": -117.92133092880249,
+"alt_m": 454.456,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "16W",
+"lat": 46.583202704787254,
+"lon": -118.00105825066566,
+"alt_m": 207.568,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "00W",
+"lat": 46.673491559922695,
+"lon": -117.4426831305027,
+"alt_m": 219.151,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "52WA",
+"lat": 46.93210009485483,
+"lon": -117.97605738043785,
+"alt_m": 493.776,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "ID97",
+"lat": 47.1071195974946,
+"lon": -116.8112750351429,
+"alt_m": 803.148,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "ID94",
+"lat": 46.77666675299406,
+"lon": -116.69138878583908,
+"alt_m": 871.728,
+"magvar": 343.0
+},
+{
+"kind": "APT",
+"ident": "ID10",
+"lat": 46.92433711141348,
+"lon": -116.95849880576134,
+"alt_m": 786.384,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "S68",
+"lat": 46.49129178375006,
+"lon": -116.27680554986,
+"alt_m": 306.324,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "ID60",
+"lat": 46.71322077512741,
+"lon": -116.99710875749588,
+"alt_m": 777.24,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "KPUW",
+"lat": 46.74386132508516,
+"lon": -117.10958316922188,
+"alt_m": 778.764,
+"magvar": 342.3999938964844
+},
+{
+"kind": "APT",
+"ident": "S40",
+"lat": 46.21336128562689,
+"lon": -119.79137510061264,
+"alt_m": 212.14,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "KHRI",
+"lat": 45.82822222262621,
+"lon": -119.2591667175293,
+"alt_m": 196.291,
+"magvar": 342.1000061035156
+},
+{
+"kind": "APT",
+"ident": "WA76",
+"lat": 45.95624405890703,
+"lon": -119.62002664804459,
+"alt_m": 195.072,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "S98",
+"lat": 46.21857516467571,
+"lon": -119.21001389622688,
+"alt_m": 162.763,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "7WA7",
+"lat": 46.32068920880556,
+"lon": -119.61780712008476,
+"alt_m": 413.308,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "WA00",
+"lat": 45.900000147521496,
+"lon": -119.90555539727211,
+"alt_m": 237.744,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "KPSC",
+"lat": 46.26469172537327,
+"lon": -119.11903873085976,
+"alt_m": 124.053,
+"magvar": 341.6000061035156
+},
+{
+"kind": "APT",
+"ident": "1S5",
+"lat": 46.3276307657361,
+"lon": -119.97059717774391,
+"alt_m": 232.867,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "KRLD",
+"lat": 46.30563899874687,
+"lon": -119.3041943013668,
+"alt_m": 120.091,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "M50",
+"lat": 45.81482492387295,
+"lon": -119.82049986720085,
+"alt_m": 120.7,
+"magvar": 341.79998779296875
+},
+{
+"kind": "APT",
+"ident": "OR32",
+"lat": 45.75207598507404,
+"lon": -119.94586810469627,
+"alt_m": 167.64,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "WA39",
+"lat": 46.12777769565582,
+"lon": -119.01777774095535,
+"alt_m": 135.636,
+"magvar": 343.0
+},
+{
+"kind": "APT",
+"ident": "WN33",
+"lat": 46.3804142922163,
+"lon": -118.98833870887756,
+"alt_m": 217.932,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OG04",
+"lat": 45.748611241579056,
+"lon": -118.62083360552788,
+"alt_m": 441.96,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "6WA6",
+"lat": 46.278468891978264,
+"lon": -118.95611464977264,
+"alt_m": 190.5,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OG08",
+"lat": 45.80861125141382,
+"lon": -118.6563889682293,
+"alt_m": 550.164,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "OG33",
+"lat": 45.87902259081602,
+"lon": -118.40524345636368,
+"alt_m": 413.613,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "53WA",
+"lat": 46.292357705533504,
+"lon": -118.98306012153625,
+"alt_m": 163.068,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "S95",
+"lat": 46.04569170624018,
+"lon": -118.41774746775627,
+"alt_m": 228.6,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "30WA",
+"lat": 46.314862444996834,
+"lon": -118.17828923463821,
+"alt_m": 396.24,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "67WA",
+"lat": 46.016524359583855,
+"lon": -118.37052091956139,
+"alt_m": 243.84,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "WA24",
+"lat": 46.39694441109896,
+"lon": -119.02083322405815,
+"alt_m": 190.5,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "9OR4",
+"lat": 45.933745354413986,
+"lon": -118.44774708151817,
+"alt_m": 289.56,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "83WA",
+"lat": 46.02763742208481,
+"lon": -118.16800743341446,
+"alt_m": 740.664,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OR24",
+"lat": 45.82124378532171,
+"lon": -118.49802508950233,
+"alt_m": 529.742,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "KALW",
+"lat": 46.09489180147648,
+"lon": -118.28787490725517,
+"alt_m": 363.016,
+"magvar": 340.0
+},
+{
+"kind": "APT",
+"ident": "32WA",
+"lat": 46.05124522000551,
+"lon": -118.84416282176971,
+"alt_m": 164.592,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OL02",
+"lat": 45.66527768969536,
+"lon": -119.3861111998558,
+"alt_m": 279.501,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "9S9",
+"lat": 45.45414458960295,
+"lon": -119.69026654958725,
+"alt_m": 498.043,
+"magvar": 343.0
+},
+{
+"kind": "APT",
+"ident": "OG42",
+"lat": 45.65485294908285,
+"lon": -118.58969449996948,
+"alt_m": 490.728,
+"magvar": 0.0
+},
+{
+"kind": "APT",
+"ident": "KPDT",
+"lat": 45.695055574178696,
+"lon": -118.84144440293312,
+"alt_m": 456.285,
+"magvar": 342.29998779296875
+},
+{
+"kind": "APT",
+"ident": "37OR",
+"lat": 45.093186646699905,
+"lon": -118.39883878827095,
+"alt_m": 1267.358,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "96OR",
+"lat": 45.100555680692196,
+"lon": -118.81694465875626,
+"alt_m": 1237.488,
+"magvar": 343.0
+},
+{
+"kind": "APT",
+"ident": "2WA9",
+"lat": 46.28916688263416,
+"lon": -118.1011113524437,
+"alt_m": 411.48,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "OR64",
+"lat": 45.96376061439514,
+"lon": -117.23488301038742,
+"alt_m": 1219.2,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "03OR",
+"lat": 45.85542216897011,
+"lon": -117.48434409499168,
+"alt_m": 1018.032,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "78U",
+"lat": 46.3998831063509,
+"lon": -117.05099120736122,
+"alt_m": 224.028,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "D69",
+"lat": 46.0744446516037,
+"lon": -116.9661109149456,
+"alt_m": 264.871,
+"magvar": 343.5
+},
+{
+"kind": "APT",
+"ident": "KLWS",
+"lat": 46.37449733912945,
+"lon": -117.01539471745491,
+"alt_m": 438.302,
+"magvar": 342.29998779296875
+},
+{
+"kind": "APT",
+"ident": "S84",
+"lat": 46.03876959532499,
+"lon": -116.33153334259987,
+"alt_m": 1058.875,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "ID90",
+"lat": 45.83876799792051,
+"lon": -116.65931135416031,
+"alt_m": 1305.763,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "S89",
+"lat": 46.24710850417614,
+"lon": -116.48014426231384,
+"alt_m": 1159.764,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "ID11",
+"lat": 46.38211380690336,
+"lon": -116.5126459300518,
+"alt_m": 1036.32,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "7OR0",
+"lat": 45.35819761455059,
+"lon": -117.63436809182167,
+"alt_m": 1093.927,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "4S3",
+"lat": 45.35709723830223,
+"lon": -117.25322484970093,
+"alt_m": 1256.385,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "3OR2",
+"lat": 45.31235732138157,
+"lon": -117.9585474729538,
+"alt_m": 826.008,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "83OR",
+"lat": 45.50125692039728,
+"lon": -117.47185036540031,
+"alt_m": 1050.036,
+"magvar": 343.0
+},
+{
+"kind": "APT",
+"ident": "8S4",
+"lat": 45.42487230151892,
+"lon": -117.26489156484604,
+"alt_m": 1206.093,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "OR16",
+"lat": 45.05736105144024,
+"lon": -117.9677166044712,
+"alt_m": 1039.977,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "KLGD",
+"lat": 45.29022239148617,
+"lon": -118.0071111023426,
+"alt_m": 828.141,
+"magvar": 342.70001220703125
+},
+{
+"kind": "APT",
+"ident": "OG07",
+"lat": 45.33361114561558,
+"lon": -117.81972214579582,
+"alt_m": 844.296,
+"magvar": 343.0
+},
+{
+"kind": "APT",
+"ident": "05OR",
+"lat": 45.441537871956825,
+"lon": -117.35100969672203,
+"alt_m": 1066.8,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "99OR",
+"lat": 45.650700218975544,
+"lon": -117.66991764307022,
+"alt_m": 1130.808,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "6OR9",
+"lat": 45.3415310382843,
+"lon": -117.6260358095169,
+"alt_m": 1097.28,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "25U",
+"lat": 45.42765844613314,
+"lon": -116.6937580704689,
+"alt_m": 2044.598,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "OR12",
+"lat": 45.004322715103626,
+"lon": -116.84904590249062,
+"alt_m": 550.468,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "ID17",
+"lat": 45.01098934561014,
+"lon": -116.68875977396965,
+"alt_m": 1367.637,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "1S7",
+"lat": 45.67488603293896,
+"lon": -116.30930542945862,
+"alt_m": 505.968,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "ID01",
+"lat": 48.137981705367565,
+"lon": -116.19767680764198,
+"alt_m": 631.24,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "MT97",
+"lat": 47.978555560112,
+"lon": -115.76794445514679,
+"alt_m": 731.52,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "ID78",
+"lat": 48.141591623425484,
+"lon": -116.18239715695381,
+"alt_m": 630.936,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "ID75",
+"lat": 48.12603749334812,
+"lon": -116.1654531955719,
+"alt_m": 632.764,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "ID32",
+"lat": 48.105500154197216,
+"lon": -116.13683313131332,
+"alt_m": 635.812,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "57S",
+"lat": 48.48021950572729,
+"lon": -115.90350553393364,
+"alt_m": 614.781,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "S83",
+"lat": 47.54769992083311,
+"lon": -116.18850007653236,
+"alt_m": 677.57,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "MT98",
+"lat": 47.69800018519163,
+"lon": -115.55099979043007,
+"alt_m": 792.48,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "ID33",
+"lat": 46.93601779639721,
+"lon": -115.86487591266632,
+"alt_m": 1173.48,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "ID85",
+"lat": 46.78740296512842,
+"lon": -116.1676499247551,
+"alt_m": 861.669,
+"magvar": 341.0
+},
+{
+"kind": "APT",
+"ident": "ID84",
+"lat": 46.61713130772114,
+"lon": -115.79986587166786,
+"alt_m": 1010.107,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "ID29",
+"lat": 46.697405464947224,
+"lon": -115.98375588655472,
+"alt_m": 685.495,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "S73",
+"lat": 46.21934160590172,
+"lon": -116.01347476243973,
+"alt_m": 363.931,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "S82",
+"lat": 46.132672391831875,
+"lon": -115.97875267267227,
+"alt_m": 384.962,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "0S5",
+"lat": 46.237391866743565,
+"lon": -116.24264180660248,
+"alt_m": 975.664,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "S80",
+"lat": 45.94255842268467,
+"lon": -116.12341672182083,
+"alt_m": 1008.888,
+"magvar": 342.70001220703125
+},
+{
+"kind": "APT",
+"ident": "0OR1",
+"lat": 44.502370432019234,
+"lon": -119.37191516160965,
+"alt_m": 1258.824,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "OG39",
+"lat": 44.661666825413704,
+"lon": -119.65194448828697,
+"alt_m": 633.984,
+"magvar": 343.0
+},
+{
+"kind": "APT",
+"ident": "OR07",
+"lat": 44.76237539201975,
+"lon": -119.10191640257835,
+"alt_m": 1165.25,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "49OR",
+"lat": 44.59375564008951,
+"lon": -119.56415086984634,
+"alt_m": 1182.624,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "12S",
+"lat": 44.83181409537792,
+"lon": -119.43026930093765,
+"alt_m": 708.05,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "OR17",
+"lat": 44.41182475537062,
+"lon": -118.6913350224495,
+"alt_m": 1210.665,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "5J0",
+"lat": 44.404044672846794,
+"lon": -118.96356672048569,
+"alt_m": 1127.15,
+"magvar": 343.0
+},
+{
+"kind": "APT",
+"ident": "11OG",
+"lat": 44.45127233862877,
+"lon": -118.1866018474102,
+"alt_m": 1211.58,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "97OR",
+"lat": 44.43515829741955,
+"lon": -118.66244584321976,
+"alt_m": 1170.432,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "7OR8",
+"lat": 44.090426713228226,
+"lon": -119.28967908024788,
+"alt_m": 1389.888,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "OG14",
+"lat": 44.0243199840188,
+"lon": -118.84855136275291,
+"alt_m": 1397.203,
+"magvar": 343.0
+},
+{
+"kind": "APT",
+"ident": "3OR9",
+"lat": 43.957380428910255,
+"lon": -118.13241675496101,
+"alt_m": 1056.132,
+"magvar": 343.0
+},
+{
+"kind": "APT",
+"ident": "2OR6",
+"lat": 44.18127212673426,
+"lon": -118.21492820978165,
+"alt_m": 1406.652,
+"magvar": 343.0
+},
+{
+"kind": "APT",
+"ident": "OR98",
+"lat": 44.13820892572403,
+"lon": -118.98161441087723,
+"alt_m": 1422.196,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "OG45",
+"lat": 44.61694434285164,
+"lon": -117.87194430828094,
+"alt_m": 1414.272,
+"magvar": 0.0
+},
+{
+"kind": "APT",
+"ident": "OG27",
+"lat": 44.94014214724302,
+"lon": -118.0118840932846,
+"alt_m": 1066.8,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "KBKE",
+"lat": 44.83733341097832,
+"lon": -117.80908316373825,
+"alt_m": 1028.09,
+"magvar": 344.0
+},
+{
+"kind": "APT",
+"ident": "OR11",
+"lat": 44.91236686706543,
+"lon": -117.95799493789673,
+"alt_m": 1021.08,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "ID77",
+"lat": 44.70527786761522,
+"lon": -116.80694460868835,
+"alt_m": 1395.984,
+"magvar": 343.0
+},
+{
+"kind": "APT",
+"ident": "OR70",
+"lat": 44.85960379242897,
+"lon": -117.08794891834259,
+"alt_m": 785.469,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "9OR7",
+"lat": 43.51848319172859,
+"lon": -119.09438118338585,
+"alt_m": 1356.36,
+"magvar": 342.0
+},
+{
+"kind": "APT",
+"ident": "KBNO",
+"lat": 43.59190832823515,
+"lon": -118.95543605089188,
+"alt_m": 1264.31,
+"magvar": 342.0
+}
+]

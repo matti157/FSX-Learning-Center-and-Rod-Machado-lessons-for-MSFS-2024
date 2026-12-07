@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="Windows-1252"?>
+<SimBase.Document Type="InGamePanels" version="1,0">
+  <Filename>RodMachadoLessons.spb</Filename>
+  <InGamePanels.InGamePanelDefinition id="PANEL_RODMACHADO_LESSONS" Name="Learning Center"
+    url="html_ui/InGamePanels/RodMachadoLessons/RodMachadoLessons.html"
+    resizeDirections="Both" minWidth="20" minHeight="25" defaultWidth="28" defaultHeight="45"
+    defaultTop="20" defaultRight="2" icon="ICON_TOOLBAR_RODMACHADO_LESSONS" buttonVisible="true">
+  </InGamePanels.InGamePanelDefinition>
+</SimBase.Document>

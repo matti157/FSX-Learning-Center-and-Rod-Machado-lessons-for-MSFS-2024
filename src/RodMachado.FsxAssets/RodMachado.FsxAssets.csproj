@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Reading and conversion of the user's FSX assets (.abl, .msg, .flt, .wav, FSWeb). Pure file parsing: no Windows dependencies. -->
+
+  <ItemGroup>
+    <ProjectReference Include="..\RodMachado.Lessons\RodMachado.Lessons.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- the pictures of the activities (ActivityImages): drawing, and the DejaVu fonts (Bitstream Vera licence) -->
+    <PackageReference Include="SkiaSharp" Version="4.159.0" />
+    <!-- the FSX disc images read without mounting them (UDF, ISO 9660) -->
+    <PackageReference Include="LTRData.DiscUtils.Udf" Version="1.0.92" />
+    <PackageReference Include="LTRData.DiscUtils.Iso9660" Version="1.0.92" />
+    <EmbeddedResource Include="Fonts\*.ttf" LogicalName="Fonts.%(Filename)%(Extension)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- A flight saved in MSFS 2024 (C172 classic, in flight) used as the base of every generated activity. -->
+    <EmbeddedResource Include="Templates\C172ClassicInFlight.flt" LogicalName="Templates.C172ClassicInFlight.flt" />
+    <EmbeddedResource Include="Templates\C172ClassicCruise.flt" LogicalName="Templates.C172ClassicCruise.flt" />
+    <!-- The same for the Baron G58 (Commercial) and the 737 MAX 8 (ATP): on the runway with the engines running, and level in cruise
+         with the autopilot on HDG+ALT. Saved from the MSFS 2024 EFB, 20/11/2026 (Templates.<AircraftProfile.Id>Ground/Cruise.flt). -->
+    <EmbeddedResource Include="Templates\BaronG58Ground.flt" LogicalName="Templates.BaronG58Ground.flt" />
+    <EmbeddedResource Include="Templates\BaronG58Cruise.flt" LogicalName="Templates.BaronG58Cruise.flt" />
+    <EmbeddedResource Include="Templates\B737Max8Ground.flt" LogicalName="Templates.B737Max8Ground.flt" />
+    <EmbeddedResource Include="Templates\B737Max8Cruise.flt" LogicalName="Templates.B737Max8Cruise.flt" />
+    <!-- C172 G1000 (Standard edition): for the C172 lessons when the Classic is missing (6/12); saved from the EFB like
+         the others. Until they are here the installer leaves the C172 lessons out on such a PC (HasTemplates). -->
+    <EmbeddedResource Include="Templates\C172G1000Ground.flt" LogicalName="Templates.C172G1000Ground.flt" Condition="Exists('Templates\C172G1000Ground.flt')" />
+    <EmbeddedResource Include="Templates\C172G1000Cruise.flt" LogicalName="Templates.C172G1000Cruise.flt" Condition="Exists('Templates\C172G1000Cruise.flt')" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,44 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- MSFS 2024 integration: SimConnect client (ISimulator), ExecuteAction, Community folder and exe.xml discovery. -->
+
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <!-- Native SimConnect.dll is x64 only -->
+    <PlatformTarget>x64</PlatformTarget>
+  </PropertyGroup>
+
+  <!--
+    SimConnect.dll comes from the developer's MSFS 2024 SDK and is never committed to the repository.
+    Override with: dotnet build -p:MsfsSdkRoot="D:\MSFS 2024 SDK\"
+  -->
+  <PropertyGroup>
+    <MsfsSdkRoot Condition="'$(MsfsSdkRoot)' == '' and '$(MSFS2024_SDK)' != ''">$(MSFS2024_SDK)</MsfsSdkRoot>
+    <MsfsSdkRoot Condition="'$(MsfsSdkRoot)' == ''">C:\MSFS 2024 SDK\</MsfsSdkRoot>
+    <MsfsSdkRoot>$([MSBuild]::EnsureTrailingSlash('$(MsfsSdkRoot)'))</MsfsSdkRoot>
+    <SimConnectDll>$(MsfsSdkRoot)SimConnect SDK\lib\SimConnect.dll</SimConnectDll>
+  </PropertyGroup>
+
+  <ItemGroup Condition="Exists('$(SimConnectDll)')">
+    <None Include="$(SimConnectDll)" Link="SimConnect.dll" CopyToOutputDirectory="PreserveNewest" Visible="false" />
+  </ItemGroup>
+
+  <Target Name="WarnMissingSimConnect" BeforeTargets="Build" Condition="!Exists('$(SimConnectDll)') and '$(OS)' == 'Windows_NT'">
+    <Warning Text="SimConnect.dll not found at '$(SimConnectDll)'. Install the MSFS 2024 SDK or pass -p:MsfsSdkRoot=..." />
+  </Target>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="RodMachado.Msfs.Tests" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\RodMachado.Lessons\RodMachado.Lessons.csproj" />
+    <ProjectReference Include="..\RodMachado.FsxAssets\RodMachado.FsxAssets.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Rod's voice clips known to the mission bridge (index = L:RML_SAY) -->
+    <EmbeddedResource Include="..\..\msfs\bridge\clips.txt" LogicalName="Bridge.clips.txt" Link="Bridge\clips.txt" />
+    <EmbeddedResource Include="..\..\msfs\compat\compat-spec.json" LogicalName="Compat.spec.json" Link="Compat\compat-spec.json" />
+    <EmbeddedResource Include="..\..\msfs\compat\fsx-navaids.json" LogicalName="Compat.fsx-navaids.json" Link="Compat\fsx-navaids.json" />
+  </ItemGroup>
+</Project>

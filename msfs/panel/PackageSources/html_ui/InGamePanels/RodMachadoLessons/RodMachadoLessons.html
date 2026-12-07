@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="/SCSS/common.css" />
+    <link rel="stylesheet" href="RodMachadoLessons.css" />
+
+    <script type="text/javascript" src="/JS/coherent.js"></script>
+    <script type="text/javascript" src="/JS/common.js"></script>
+    <script type="text/javascript" src="/JS/dataStorage.js"></script>
+    <script type="text/javascript" src="/JS/buttons.js"></script>
+    <script type="text/javascript" src="/JS/Services/ToolBarPanels.js"></script>
+    <script type="text/javascript" src="/Pages/VCockpit/Instruments/Shared/BaseInstrument.js"></script>
+
+    <link rel="import" href="/templates/NewPushButton/NewPushButton.html" />
+    <link rel="import" href="/templates/ToggleButton/toggleButton.html" />
+    <link rel="import" href="/templates/tabMenu/tabMenu.html" />
+    <link rel="import" href="/templates/ingameUi/ingameUi.html" />
+    <link rel="import" href="/templates/ingameUiHeader/ingameUiHeader.html" />
+    <link rel="import" href="/templates/NewListButton/NewListButton.html" />
+
+    <!-- written by the installer: port and token of the instructor's local server -->
+    <script type="text/javascript" src="config.js"></script>
+    <script type="text/javascript" src="RodMachadoLessons.js"></script>
+</head>
+
+<body class="border-box">
+    <ingamepanel-rodmachado>
+        <ingame-ui id="RodMachadoPanel" panel-id="PANEL_RODMACHADO_LESSONS" title="Learning Center"
+                   class="ingameUiFrame panelInvisible" content-fit="true" min-width="300" min-height="320">
+            <div id="RmlWrap">
+                <iframe id="RmlFrame" src=""></iframe>
+                <div id="RmlOffline">
+                    <b>Learning Center</b><br />
+                    The instructor is not running.<br />
+                    Start a lesson from Activities: the instructor starts with MSFS (exe.xml),
+                    or start "FSX Learning Center for MSFS 2024" from the Start menu.
+                </div>
+            </div>
+        </ingame-ui>
+    </ingamepanel-rodmachado>
+</body>
+</html>

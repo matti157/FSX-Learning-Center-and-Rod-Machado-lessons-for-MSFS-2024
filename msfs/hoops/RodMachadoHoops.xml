@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Developer-only project: compiles the hoop SimObject of the FSX "EFIS hoops" (Student 6a) with the MSFS 2024 SDK
+     (fspackagetool). The installer copies Packages\rodmachado-hoops\SimObjects into the lessons package; without a
+     compiled build it copies the uncompiled sources (PackageSources), which MSFS may or may not load. -->
+<Project Version="2" Name="RodMachadoHoops" FolderName="Packages" MetadataFolderName="PackagesMetadata">
+  <OutputDirectory>.</OutputDirectory>
+  <TemporaryOutputDirectory>_PackageInt</TemporaryOutputDirectory>
+  <Packages>
+    <Package>PackageDefinitions\rodmachado-hoops.xml</Package>
+  </Packages>
+</Project>

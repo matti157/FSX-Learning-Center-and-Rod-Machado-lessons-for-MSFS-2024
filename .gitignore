@@ -426,3 +426,13 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+# compiled bridge, shipped with the installer
+!msfs/bridge/bin/
+!msfs/bridge/bin/RML_Bridge.spb
+.tmpbuild/
+
+# MSFS SDK build intermediates (they hold the paths of the machine that built them)
+_PackageInt/
+# Screenshots of the original simulators used as references for the themes (not published: Microsoft software)
+msfs/ui-prototype/reference/

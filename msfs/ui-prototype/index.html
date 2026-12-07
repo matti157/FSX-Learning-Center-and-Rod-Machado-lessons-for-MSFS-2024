@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Rod Machado Lessons - prototipo grafica FSX (CSS/SVG)</title>
+<!--
+  Prototype 1: the FSX "dlgstd" window and its controls rebuilt in CSS/SVG (vector, any size),
+  next to the original bitmaps of the user's FSX (fsx-assets/, from extract_fsx_ui.py).
+  Open this file in Chrome/Edge. The replica window can be resized from its bottom-right corner;
+  the zoom buttons enlarge both versions to compare sharpness (FHD / 2K / 4K).
+-->
+<style>
+  :root { --zoom: 1; }
+  body { margin: 0; padding: 16px; background: #3a3f4a; font-family: Segoe UI, Tahoma, sans-serif; color: #e8e8e8; }
+  h1 { font-size: 18px; margin: 0 0 6px; }
+  p.note { margin: 0 0 12px; font-size: 13px; color: #c8ccd6; max-width: 1100px; }
+  .bar { display: flex; gap: 8px; align-items: center; margin-bottom: 14px; font-size: 13px; }
+  .bar button { font: inherit; padding: 4px 10px; }
+  .bar button.on { background: #ffd27a; }
+  .stage { display: flex; gap: 28px; align-items: flex-start; flex-wrap: wrap; }
+  .col h2 { font-size: 14px; margin: 0 0 6px; color: #fff; }
+  .zoomed { zoom: var(--zoom); }
+  .orig img { display: block; image-rendering: auto; }
+
+  /* ===================================================================== FSX window (replica) */
+  .win {
+    position: relative; width: 1024px; height: 738px; min-width: 640px; min-height: 440px;
+    resize: both; overflow: hidden;
+    border-radius: 22px 24px 30px 30px;
+    background:
+      linear-gradient(to bottom, #9cbdd5 0, #4152a4 3px, #20317b 6px, #20297b 9px, #20297b 29px, #182052 31px, #20297b 33px) top / 100% 40px no-repeat,
+      #20297b;
+    box-shadow: inset 0 0 0 1.5px #081041, inset 2px 0 0 #394a83, inset -2px 0 0 #394a83;
+    font-family: Tahoma, Verdana, sans-serif;
+  }
+  /* bottom frame band: darker towards the edge */
+  .win::after {
+    content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 6px;
+    background: linear-gradient(#20296a, #081041); border-radius: 0 0 30px 30px;
+  }
+  .logo { position: absolute; left: 0; top: 0; width: 212px; height: 66px; background: url(fsx-assets/logo.png) no-repeat 0 0 / 100% 100%; z-index: 3; }
+  .logo-text { position: absolute; left: 26px; top: 4px; z-index: 3; color: #fff; font: italic 700 25px/1 Arial Narrow, Arial, sans-serif; letter-spacing: -0.5px; text-shadow: 0 1px 0 #000; display: none; }
+  .win.vector-logo .logo { display: none; }
+  .win.vector-logo .logo-text { display: block; }
+
+  /* top-right pill (window control) */
+  .pill {
+    position: absolute; right: 18px; top: 11px; width: 64px; height: 23px; border-radius: 12px; z-index: 3;
+    background: linear-gradient(#c9d4f0 0%, #8e9fd1 45%, #6a7bb4 55%, #8494c8 100%);
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.8), 0 1px 1px #0b1450;
+  }
+  .pill::before { content: ""; position: absolute; left: 50%; top: 3px; bottom: 3px; width: 1px; background: rgba(32,41,123,.45); }
+
+  /* main content (light, mint white) */
+  .content {
+    position: absolute; left: 206px; top: 34px; right: 7px; bottom: 66px;
+    background: #f6fff6; border-radius: 16px 20px 0 0;
+    box-shadow: inset 0 2px 0 #7b8394, inset 0 3px 0 #c5c5cd, inset 0 5px 0 #eeeeee;
+    padding: 22px 26px; color: #10204a; overflow: auto;
+  }
+  /* left column */
+  .side-top {
+    position: absolute; left: 8px; top: 58px; width: 197px; height: 300px; border-radius: 0 0 0 4px;
+    background:
+      repeating-linear-gradient(to bottom, rgba(8,24,70,.30) 0 1px, rgba(255,255,255,.05) 1px 2px),
+      linear-gradient(to bottom, #41628b 0%, #31527b 50%, #29416a 100%);
+    overflow: hidden;
+  }
+  .side-top svg { position: absolute; left: -30px; bottom: -40px; width: 200px; height: 260px; opacity: .35; }
+  .side-low {
+    position: absolute; left: 8px; top: 358px; width: 197px; bottom: 66px;
+    background: #dee6f6; border-radius: 0 8px 0 0;
+    box-shadow: inset -1px 0 0 #7b9cb4;
+  }
+  /* bottom: status box (slanted left edge) and right bar */
+  .status {
+    position: absolute; left: 22px; width: 416px; bottom: 4px; height: 62px; z-index: 2;
+    background: #20317b; clip-path: polygon(0 0, 100% 0, 100% 100%, 22px 100%);
+  }
+  .status::before {
+    content: ""; position: absolute; inset: 1px 1px 1px 2px; background: #f6fff6;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 22px 100%);
+  }
+  .status span { position: absolute; left: 34px; top: 20px; font-size: 13px; color: #10204a; z-index: 1; }
+  .bottombar {
+    position: absolute; left: 450px; right: 8px; bottom: 6px; height: 54px;
+    border-radius: 6px 0 22px 0;
+    background: linear-gradient(to bottom, #f6f6f6 0%, #eeeef6 15%, #dedeee 45%, #cdd5e6 70%, #b4bdde 100%);
+    box-shadow: inset 0 1px 0 #fff;
+    display: flex; align-items: center; justify-content: flex-end; gap: 10px; padding-right: 22px;
+  }
+
+  /* ===================================================================== controls (replica) */
+  .btn {
+    min-width: 125px; height: 25px; padding: 0 14px; box-sizing: border-box;
+    font: 700 11px/23px Tahoma, Verdana, sans-serif; color: #1a2a5a; letter-spacing: .2px;
+    border: 1px solid #5d6f9e; border-radius: 6px; cursor: pointer;
+    background: linear-gradient(to bottom, #ffffff 0%, #eef3fa 40%, #cfdcee 52%, #e2eaf6 100%);
+    box-shadow: inset 0 1px 0 #fff, inset 0 -1px 0 rgba(32,41,123,.25), 0 1px 0 rgba(8,16,65,.35);
+  }
+  .btn:hover, .btn.hover { background: linear-gradient(to bottom, #f2fffc 0%, #d7f2ee 40%, #9fd6cd 52%, #c8ece6 100%); border-color: #4b8e8a; }
+  .btn:active, .btn.pressed { background: linear-gradient(to bottom, #dcefff 0%, #b6dbfb 40%, #7fb9ec 52%, #a9d3fb 100%); border-color: #2d5fae; box-shadow: inset 0 1px 2px rgba(8,16,65,.35); }
+  .btn:disabled, .btn.disabled { color: #9aa4c0; background: linear-gradient(#ffffff, #f2f5fb); border-color: #b9c3dc; cursor: default; }
+  .btn.selected { background: linear-gradient(to bottom, #fffaf0 0%, #fbe9c3 40%, #efcc84 52%, #f7e0ae 100%); border-color: #a8873e; }
+
+  .close {
+    width: 30px; height: 22px; border: 1px solid #5d6f9e; border-radius: 4px 11px 11px 4px; cursor: pointer;
+    background: linear-gradient(to bottom, #f4f7fd 0%, #d6deef 50%, #b9c6e3 100%);
+    color: #20297b; font: 700 13px/20px Arial, sans-serif; padding: 0;
+  }
+  .close:hover { background: linear-gradient(#e9f9fd, #9fd6e8); }
+  .close:active { background: linear-gradient(#cfe4ff, #5d93e0); color: #fff; }
+
+  .tab {
+    width: 140px; height: 20px; border-radius: 6px 6px 0 0; border: 1px solid #8592bd; border-bottom: 0;
+    background: linear-gradient(#ffffff, #dfe7f5); font: 700 11px/20px Tahoma, sans-serif; color: #20297b; text-align: center;
+  }
+  .tab.on { background: linear-gradient(#ffffff 0%, #d6ecfb 45%, #a7cdf0 55%, #cfe6fb 100%); }
+
+  .listitem {
+    width: 589px; max-width: 100%; height: 117px; box-sizing: border-box; border-radius: 10px;
+    border: 1px solid #b9c6e3; background: linear-gradient(#ffffff, #eef3fa 60%, #dfe8f6);
+    padding: 10px 14px; color: #10204a;
+  }
+  .listitem b { font-size: 14px; }
+
+  .demo-row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin: 8px 0 16px; }
+  .content h3 { margin: 0 0 4px; font: 700 15px Tahoma, sans-serif; color: #20297b; }
+  .content p { font-size: 13px; line-height: 1.45; max-width: 560px; }
+  .side-low ul { list-style: none; margin: 14px 0 0; padding: 0 12px; font: 700 12px/2 Tahoma, sans-serif; color: #20297b; }
+</style>
+</head>
+<body>
+  <h1>Prototipo 1 — grafica di FSX rifatta in CSS/SVG</h1>
+  <p class="note">A sinistra le bitmap originali del tuo FSX (con il fucsia reso trasparente), a destra la replica vettoriale.
+    La finestra replica si ridimensiona dall'angolo in basso a destra. I bottoni della replica reagiscono a mouse sopra / clic.
+    Il logo "Flight Simulator X" resta la bitmap originale (marchio Microsoft: non lo ridisegno); con "Logo testo" vedi l'alternativa senza bitmap.</p>
+  <div class="bar">
+    Zoom (per simulare FHD → 4K):
+    <button data-z="1" class="on">1×</button><button data-z="1.5">1.5×</button><button data-z="2">2×</button><button data-z="3">3×</button>
+    &nbsp;|&nbsp; <button id="logo">Logo testo</button>
+    &nbsp;|&nbsp; <button id="side">Affianca / sovrapponi</button>
+  </div>
+
+  <div class="stage" id="stage">
+    <div class="col">
+      <h2>Originale (dlgstd.bmp, 1024×738)</h2>
+      <div class="zoomed orig"><img src="fsx-assets/dlgstd.png" width="1024" height="738" alt="dlgstd"></div>
+    </div>
+
+    <div class="col">
+      <h2>Replica CSS/SVG (ridimensionabile)</h2>
+      <div class="zoomed">
+        <div class="win" id="win">
+          <div class="logo"></div>
+          <div class="logo-text">Rod Machado Lessons</div>
+          <div class="pill"></div>
+
+          <div class="side-top">
+            <svg viewBox="0 0 200 260" fill="none" stroke="#9fc2ff" stroke-width="1">
+              <circle cx="40" cy="200" r="150"/><ellipse cx="40" cy="200" rx="60" ry="150"/><ellipse cx="40" cy="200" rx="110" ry="150"/>
+              <path d="M-110 200 H190 M-100 130 Q40 110 180 130 M-80 70 Q40 40 160 70 M-100 270 Q40 290 180 270"/>
+            </svg>
+          </div>
+          <div class="side-low"><ul><li>Lessons</li><li>Ground School</li><li>Rod Machado</li><li>Key Topics</li></ul></div>
+
+          <div class="content">
+            <h3>Private Pilot Lesson 1: Stalls</h3>
+            <p>Testo di prova nella finestra: è HTML vero, quindi resta nitido a qualsiasi dimensione e si adatta quando ridimensioni la finestra.</p>
+            <div class="demo-row">
+              <button class="btn">Normale</button><button class="btn hover">Mouse sopra</button><button class="btn pressed">Premuto</button>
+              <button class="btn" disabled>Disabilitato</button><button class="btn selected">Selezionato</button>
+            </div>
+            <div class="demo-row">
+              <button class="close" title="Chiudi">✕</button>
+              <div class="tab">Lessons</div><div class="tab on">Ground School</div>
+            </div>
+            <div class="listitem"><b>Lesson 1: Stalls</b><br>In this lesson you'll learn how to fly the airplane when the wings no longer generate lift.</div>
+          </div>
+
+          <div class="status"><span>Riga di stato / messaggio di Rod</span></div>
+          <div class="bottombar"><button class="btn">Cancel</button><button class="btn selected">Fly Now!</button></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <h2>Controlli originali (strisce di stati)</h2>
+      <div class="zoomed orig" style="display:flex; gap:12px; align-items:flex-start; background:#2b2f38; padding:8px">
+        <img src="fsx-assets/btnstd.png" width="125" height="150" alt="btnstd">
+        <img src="fsx-assets/btnFLYNOW.png" width="125" height="234" alt="btnFLYNOW">
+        <img src="fsx-assets/btnclose.png" width="30" height="132" alt="btnclose">
+        <img src="fsx-assets/tab.png" width="140" height="80" alt="tab">
+      </div>
+    </div>
+  </div>
+
+<script>
+  document.querySelectorAll('[data-z]').forEach(b => b.onclick = () => {
+    document.documentElement.style.setProperty('--zoom', b.dataset.z);
+    document.querySelectorAll('[data-z]').forEach(x => x.classList.toggle('on', x === b));
+  });
+  document.getElementById('logo').onclick = e => { document.getElementById('win').classList.toggle('vector-logo'); e.target.classList.toggle('on'); };
+  document.getElementById('side').onclick = e => {
+    const s = document.getElementById('stage');
+    s.style.flexDirection = s.style.flexDirection === 'column' ? '' : 'column';
+  };
+</script>
+</body>
+</html>

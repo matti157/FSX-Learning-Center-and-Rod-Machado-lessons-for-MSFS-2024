@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Learning Center: a mortarboard over a small airplane (white, like the MSFS toolbar icons) -->
+  <g fill="#ffffff">
+    <path d="M32 6 L58 17 L32 28 L6 17 Z"/>
+    <path d="M16 21.5 V30 C16 34 24 37 32 37 C40 37 48 34 48 30 V21.5 L32 28.5 Z"/>
+    <rect x="55" y="17" width="2.4" height="13" rx="1"/>
+    <circle cx="56.2" cy="31.5" r="2.6"/>
+    <path d="M31 40 h2 l1.2 8 L52 52 v3 L34.5 53.5 L34 58 l4 2.5 V62 L32 61 L26 62 v-1.5 l4-2.5 L29.5 53.5 L12 55 v-3 L29.8 48 Z"/>
+  </g>
+</svg>
