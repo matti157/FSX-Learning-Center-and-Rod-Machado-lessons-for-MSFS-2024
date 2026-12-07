@@ -1,16 +1,18 @@
 namespace RodMachado.Lessons;
 
 /// <summary>
-/// The name of the mod (7/12): "FSX Learning Center for MSFS 2024" outside the simulator (setup, Start menu, exe.xml,
+/// The name of the mod (8/12): "FSX Learning Center and Rod Machado lessons for MSFS 2024" outside the simulator (setup, Start menu, exe.xml,
 /// presentation page), "Learning Center" inside it (toolbar, panel; the Activities group is "FSX Rod Machado"); <see cref="Id"/> names the folders and the
 /// executables. Until 7/12 everything was called "Rod Machado Lessons" (<see cref="LegacyId"/>): the setup moves what it finds.
 /// </summary>
 public static class ModInfo
 {
-    public const string LongName = "FSX Learning Center for MSFS 2024";
+    public const string LongName = "FSX Learning Center and Rod Machado lessons for MSFS 2024";
     public const string ShortName = "Learning Center";
     public const string Id = "FsxLearningCenter";
     public const string LegacyId = "RodMachadoLessons";
+    /// <summary>The long names used before (Start menu shortcuts of an earlier setup, removed when it runs again).</summary>
+    public static readonly string[] PreviousLongNames = ["Rod Machado Lessons", "FSX Learning Center for MSFS 2024"];
 
     private static string LocalAppData => Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData);
 

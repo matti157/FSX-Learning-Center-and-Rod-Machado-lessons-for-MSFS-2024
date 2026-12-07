@@ -90,8 +90,8 @@ public static class InstructorInstall
     }
 
     /// <summary>
-    /// "FSX Learning Center for MSFS 2024" in the Start menu: starts the instructor with its window, for whoever turned the
-    /// automatic start off (it waits for MSFS 2024, then closes with it). The shortcut of the old name goes.
+    /// "FSX Learning Center and Rod Machado lessons for MSFS 2024" in the Start menu: starts the instructor with its window, for whoever turned the
+    /// automatic start off (it waits for MSFS 2024, then closes with it). The shortcuts of the old names go.
     /// </summary>
     public static void StartMenuShortcut(Action<string> log)
     {
@@ -99,8 +99,11 @@ public static class InstructorInstall
         try
         {
             var folder = Environment.GetFolderPath(Environment.SpecialFolder.Programs);
-            var legacy = Path.Combine(folder, "Rod Machado Lessons.lnk");
-            if (File.Exists(legacy)) { File.Delete(legacy); log($"  Start menu: {legacy} removed"); }
+            foreach (var previous in RodMachado.Lessons.ModInfo.PreviousLongNames)
+            {
+                var legacy = Path.Combine(folder, previous + ".lnk");
+                if (File.Exists(legacy)) { File.Delete(legacy); log($"  Start menu: {legacy} removed"); }
+            }
             var link = Path.Combine(folder, RodMachado.Lessons.ModInfo.LongName + ".lnk");
             ShellShortcut.Create(link, AppExe, "--auto", AppFolder,
                 RodMachado.Lessons.ModInfo.LongName + ": the instructor (start it before flying a lesson if MSFS does not start it)");

@@ -91,7 +91,7 @@ internal sealed class SplashWindow : Form
     {
         _picture = Image.FromFile(file);
         _caption = caption;
-        Text = "FSX Learning Center for MSFS 2024 by matti157 - Setup";
+        Text = "FSX Learning Center and Rod Machado lessons for MSFS 2024 by matti157 - Setup";
         Icon = AppIcon.Get();
         FormBorderStyle = FormBorderStyle.None;
         StartPosition = FormStartPosition.CenterScreen;
@@ -115,7 +115,7 @@ internal sealed class SplashWindow : Form
         var box = _caption.Right ? new RectangleF(0, h * _caption.Top, w * 0.95f, 40 * unit) : new RectangleF(w * 0.04f, h * _caption.Top, w * 0.92f, 40 * unit);
         Write(g, "Learning Center", name, _caption.Ink, box, format, unit);
         box.Offset(0, 34 * unit);
-        Write(g, "for MSFS 2024 by matti157 \u00b7 Setup", by, _caption.Soft, box, format, unit);
+        Write(g, "and Rod Machado lessons for MSFS 2024 by matti157 \u00b7 Setup", by, _caption.Soft, box, format, unit);
     }
 
     private void Write(Graphics g, string text, Font font, Color color, RectangleF box, StringFormat format, float unit)
@@ -146,7 +146,7 @@ internal sealed class SetupWindow : Form
 
     public SetupWindow()
     {
-        Text = "FSX Learning Center for MSFS 2024 by matti157 - Setup";
+        Text = "FSX Learning Center and Rod Machado lessons for MSFS 2024 by matti157 - Setup";
         Icon = AppIcon.Get();
         StartPosition = FormStartPosition.CenterScreen;
         // 70 % of the screen (sharp at any size: the page is in rem), never smaller than 1100 x 700
