@@ -1,4 +1,4 @@
-# FSX Learning Center for MSFS 2024: developer guide
+# FSX Learning Center and Rod Machado lessons for MSFS 2024: developer guide
 
 This page is for whoever wants to change the mod. The page for users is the [README](../README.md).
 
@@ -99,5 +99,5 @@ The user's folder is written as `%USERPROFILE%` and the pilot's name as `<pilot>
 
 - Lesson fixes go in `KnownPatches` (with the reason and the source) and are tested against the real scripts when `FSX_ROOT` is set.
 - Texts the user sees are in English; the lessons speak the language of the user's FSX.
-- Names: "FSX Learning Center for MSFS 2024" outside MSFS, "Learning Center" in the toolbar and the panel, "FSX Learning Center" in the tablet, "FSX Rod Machado" in the Activities (`ModInfo`, `LessonCatalog.MenuGroup`).
+- Names: "FSX Learning Center and Rod Machado lessons for MSFS 2024" outside MSFS, "Learning Center" in the toolbar and the panel, "FSX Learning Center" in the tablet, "FSX Rod Machado" in the Activities (`ModInfo`, `LessonCatalog.MenuGroup`).
 - The version is in `Directory.Build.props`.

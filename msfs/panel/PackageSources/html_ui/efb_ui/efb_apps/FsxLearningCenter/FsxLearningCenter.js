@@ -55,7 +55,7 @@
         this.offline.className = 'fsxlc-offline';
         this.offline.innerHTML = '<b>' + NAME + '</b><br>The instructor is not running.<br>'
           + 'Start a lesson from Activities: the instructor starts with MSFS (exe.xml), '
-          + 'or start "FSX Learning Center for MSFS 2024" from the Start menu.';
+          + 'or start "FSX Learning Center and Rod Machado lessons for MSFS 2024" from the Start menu.';
         root.appendChild(this.frame);
         root.appendChild(this.offline);
         // the page covers the text once it loads

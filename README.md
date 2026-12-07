@@ -1,4 +1,4 @@
-# FSX Learning Center for MSFS 2024
+# FSX Learning Center and Rod Machado lessons for MSFS 2024
 
 **Rod Machado's flying lessons are back.** The interactive, voice-guided lessons that taught a whole generation to fly in Microsoft Flight Simulator 2002, 2004 and X, rebuilt for **Microsoft Flight Simulator 2024**, with Rod's voice, his checkrides, his certificates and the FSX Learning Center.
 
@@ -88,7 +88,7 @@ Bought the C172 Classic or the Baron G58 on the Marketplace, or got them with MS
 3. Choose where your FSX is (the setup finds it by itself when it can), type your pilot's name for the certificates, and install.
 4. Start MSFS 2024 and open **Activities → FSX Rod Machado**.
 
-The setup also installs the **instructor**, the small program that runs Rod's lessons. MSFS 2024 starts it in the background, without windows, and closes it when you quit. You can turn this off in the setup or in the panel (*Commands → Start with MSFS 2024*): then start *FSX Learning Center for MSFS 2024* from the Start menu before flying a lesson.
+The setup also installs the **instructor**, the small program that runs Rod's lessons. MSFS 2024 starts it in the background, without windows, and closes it when you quit. You can turn this off in the setup or in the panel (*Commands → Start with MSFS 2024*): then start *FSX Learning Center and Rod Machado lessons for MSFS 2024* from the Start menu before flying a lesson.
 
 ### Before your first lesson: the MSFS assistances
 
@@ -115,7 +115,7 @@ For now by hand, with MSFS 2024 closed:
 1. turn off *Commands → Start with MSFS 2024* (or untick it in the setup);
 2. delete `FsxLearningCenter_by_matti157` from your `Community2024` folder;
 3. delete `%LOCALAPPDATA%\FsxLearningCenter` (your flights and logbook are there: keep a copy if you want them);
-4. delete *FSX Learning Center for MSFS 2024* from the Start menu.
+4. delete *FSX Learning Center and Rod Machado lessons for MSFS 2024* from the Start menu.
 
 ---
 

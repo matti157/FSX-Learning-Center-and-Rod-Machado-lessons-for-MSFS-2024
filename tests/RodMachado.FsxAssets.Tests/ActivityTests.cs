@@ -263,7 +263,7 @@ public class BriefingConverterTests
 
         Assert.Equal("Lesson 9: Test", briefing.Title);
         Assert.Equal("First paragraph.", briefing.Summary);
-        Assert.Equal("<p>First paragraph.</p><h2>THE WEATHER</h2><p>Clear.</p><ul><li>One</li></ul>", briefing.Html);
+        Assert.Equal("<p>First paragraph.</p><br />\r\n\r\n<h2>THE WEATHER</h2><br />\r\n\r\n<p>Clear.</p>\r\n\r\n<p>\u2022 One</p>", briefing.Html);
     }
 
     [Fact]
@@ -277,7 +277,23 @@ public class BriefingConverterTests
               <p>Two</p>
             </div><div class="TopLink">top</div></body></html>
             """;
-        Assert.Equal("<h2>How It Works</h2><p>One </p><p>Two</p>", BriefingConverter.Convert(article).Html);
+        Assert.Equal("<h2>How It Works</h2><br />\r\n\r\n<p>One</p>\r\n\r\n<p>Two</p>", BriefingConverter.Convert(article).Html);
+    }
+
+    [Fact]
+    public void LooseTextAndNumberedListsBecomeParagraphs()
+    {
+        // MSFS does not break the line after a heading: text outside a paragraph would run into it
+        const string page = """
+            <html><body><div class="article-bodycopy">
+              <p class="SubHead">REQUIRED KNOWLEDGE/SKILLS</p>
+              Reading the Ground School.
+              <p class="SubHead">STEPS</p>
+              <ol><li>Taxi</li><li>Take off</li></ol>
+            </div></body></html>
+            """;
+        Assert.Equal("<h2>REQUIRED KNOWLEDGE/SKILLS</h2><br />\r\n\r\n<p>Reading the Ground School.</p><br />\r\n\r\n"
+                     + "<h2>STEPS</h2><br />\r\n\r\n<p>1. Taxi</p>\r\n\r\n<p>2. Take off</p>", BriefingConverter.Convert(page).Html);
     }
 }
 

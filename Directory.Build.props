@@ -8,7 +8,7 @@
     <IsPackable>false</IsPackable>
     <Deterministic>true</Deterministic>
     <Authors>matti157</Authors>
-    <Product>FSX Learning Center for MSFS 2024</Product>
+    <Product>FSX Learning Center and Rod Machado lessons for MSFS 2024</Product>
     <Version>0.9.0</Version>
   </PropertyGroup>
 </Project>

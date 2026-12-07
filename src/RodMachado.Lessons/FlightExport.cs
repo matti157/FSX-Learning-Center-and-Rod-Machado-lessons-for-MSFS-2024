@@ -43,7 +43,7 @@ public static class FlightExport
         };
         if (f.Aircraft is { Length: > 0 } aircraft) parts.Add(aircraft);
         if (departure is not null || arrival is not null) parts.Add($"{departure ?? "?"} - {arrival ?? "?"}");
-        parts.Add("FSX Learning Center for MSFS 2024");
+        parts.Add(ModInfo.LongName);
         return string.Join(", ", parts);
     }
 

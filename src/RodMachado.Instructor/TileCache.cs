@@ -17,7 +17,7 @@ public sealed class TileCache(string folder)
     private static HttpClient CreateClient()
     {
         var http = new HttpClient { Timeout = TimeSpan.FromSeconds(10) };
-        http.DefaultRequestHeaders.UserAgent.ParseAdd("FsxLearningCenter/0.1 (+https://github.com/matti157/RodMachadoLessonsFromFSXToMSFS2024)");
+        http.DefaultRequestHeaders.UserAgent.ParseAdd("FsxLearningCenter/0.9 (+https://github.com/matti157/FSX-Learning-Center-and-Rod-Machado-lessons-for-MSFS-2024)");
         return http;
     }
 
