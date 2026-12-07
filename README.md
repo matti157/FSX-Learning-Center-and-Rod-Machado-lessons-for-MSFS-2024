@@ -39,7 +39,8 @@
 |---|---|
 | ![Lesson Briefing](docs/images/briefing.png) | ![Flight analysis](docs/images/flight-analysis.png) |
 | ![Logbook and certificates](docs/images/logbook.png) | ![A certificate](docs/images/certificate.png) |
-| ![Charts](docs/images/charts.png) | ![FS2004 theme](docs/images/theme-fs2004.png) |
+| ![FS2004 theme](docs/images/theme-fs2004.png) | ![FS2002 theme](docs/images/theme-fs2002.png) |
+| ![FSX Learning](docs/images/fsx-learning.png) | ![Charts](docs/images/charts.png) |
 | ![The cockpit tablet](docs/images/efb.png) | ![Setup](docs/images/setup.png) |
 
 ---
