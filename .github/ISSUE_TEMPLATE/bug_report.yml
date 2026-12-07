@@ -1,0 +1,107 @@
+name: Something does not work
+description: A problem with the setup, a lesson, the panel, the tablet, the logbook...
+title: "[Bug] "
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for the report! Before you start: in the panel choose **Commands → Report a problem → Make the zip**. You will attach that zip below: with it most problems can be found without your PC.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where
+      options:
+        - Setup
+        - A lesson or a checkride
+        - A solo flight
+        - Free flight, Flight analysis or export
+        - Learning Center panel (toolbar)
+        - Tablet app
+        - Logbook or certificates
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: lesson
+    attributes:
+      label: Lesson
+      description: Which lesson or flight, and roughly at what point (what Rod was saying, the phase in Progression).
+      placeholder: "Private Lesson 3, while intercepting the VOR radial"
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what happened, and what you expected instead. The time it happened helps to find it in the logs.
+      placeholder: |
+        At about 22:15 Rod asked me to turn to heading 090. I did, but...
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Drag here the zip made with *Commands → Report a problem → Make the zip*. If the panel does not open, zip the folder `%LOCALAPPDATA%\FsxLearningCenter\logs`.
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or video
+      description: Optional, but very useful for the panel and the cockpit.
+  - type: input
+    id: version
+    attributes:
+      label: Version of the mod
+      description: Written in the first line of every log (for example 0.9.0).
+      placeholder: "0.9.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: msfs
+    attributes:
+      label: MSFS 2024 edition
+      options:
+        - Standard
+        - Deluxe
+        - Premium Deluxe
+        - Aviator
+        - I don't know
+    validations:
+      required: true
+  - type: dropdown
+    id: store
+    attributes:
+      label: MSFS 2024 from
+      options:
+        - Steam
+        - Microsoft Store / Xbox app
+    validations:
+      required: true
+  - type: dropdown
+    id: airplane
+    attributes:
+      label: Airplane
+      options:
+        - C172 Classic
+        - C172 G1000
+        - Baron G58
+        - 737 MAX 8
+        - Other / not relevant
+  - type: dropdown
+    id: fsx
+    attributes:
+      label: FSX the setup used
+      options:
+        - FSX Steam Edition
+        - FSX installed from the DVDs
+        - FSX DVD in the drive
+        - ISO image of the FSX DVD
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I looked at the open issues and this is not already reported.
+          required: true
+        - label: The MSFS assistances listed in the README (gyro drift, anti-stall, auto-trim, assisted takeoff and landing, piloting tips) were off.
