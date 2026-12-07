@@ -1,0 +1,3 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Lexer, parser and interpreter for the ABLScript subset used by the FSX lessons. No Windows dependencies. -->
+</Project>

@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Learning Center</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body class="theme-fsx">
+<div class="win" id="win">
+  <header class="titlebar">
+    <span class="brand"><i class="logo"></i><span id="modeName">Control Center</span></span>
+    <span class="hright">
+      <button class="tb hbtn mission" id="compactBtn" title="Compact view: only Rod's last message and Skip sentence">Compact</button>
+      <span id="conn" class="conn" title="Connection to the instructor"></span>
+    </span>
+  </header>
+
+  <section class="statusbox mission">
+    <div id="lesson" class="lesson">Waiting for a lesson...</div>
+    <div class="chips">
+      <span id="state" class="chip" title="Phase of the lesson script"></span>
+      <span id="ap" class="chip" title="Autopilot (Rod flying)"></span>
+      <span class="markers" title="Marker beacons">
+        <i id="mO" class="mk o">O</i><i id="mM" class="mk m">M</i><i id="mI" class="mk i">I</i>
+      </span>
+      <span id="diff" class="chip"></span>
+    </div>
+  </section>
+
+  <nav class="tabs">
+    <button class="tab mission on" data-tab="messages">Messages</button>
+    <button class="tab" data-tab="commands">Commands</button>
+    <button class="tab mission" data-tab="progress" title="The phases of the lesson and what Rod says in each">Progression</button>
+    <button class="tab mission" data-tab="docs" title="Rod's page of this lesson in the Learning Center, and its briefing">Lesson Briefing</button>
+    <button class="tab" data-tab="learning" title="The FSX Learning Center: Rod's articles, Ground School, the glossary, the FSX keys in MSFS">FSX Learning</button>
+    <button class="tab hidden" id="tabCharts" data-tab="charts" title="The FSX charts of the lessons">Charts</button>
+    <button class="tab" id="tabAnalysis" data-tab="analysis">Flight analysis</button>
+    <button class="tab" data-tab="logbook" title="Every flight, lessons and free flights, as the FSX logbook">Logbook</button>
+    <button class="tab mission" data-tab="fsxdiff" title="What is done differently from FSX, lesson by lesson">FSX differences</button>
+  </nav>
+
+  <main class="content" id="content">
+    <div id="tab-messages" class="pane on">
+      <div id="summary" class="summary hidden"></div>
+      <div id="lastmsg" class="lastmsg hidden"><span class="lvl" id="lastlvl"></span><span id="lasttext"></span></div>
+      <div id="compactwait" class="compactwait hidden">Rod's messages appear here.</div>
+      <div id="messages" class="messages"></div>
+      <div class="followbar"><button class="tb tog on" id="autoscroll">Follow the newest message</button><button class="tb disabled" id="skipSentence" title="Rod stops the sentence he is saying (FSX Ctrl+] while he talks)">Skip Rod's sentence</button></div>
+    </div>
+
+    <div id="tab-commands" class="pane">
+      <div class="group mission">
+        <div class="gtitle">FSX lesson keys</div>
+        <div class="row">
+          <button class="btn" data-cmd="key1" title="FSX Ctrl+[ : answer Rod, go on">Ctrl+[</button>
+          <button class="btn" id="key2" data-cmd="key2" title="FSX Ctrl+] : while Rod talks, skip his sentence; otherwise skip the briefing, take the controls">Ctrl+]</button>
+        </div>
+        <p class="hint" id="key2hint">As in FSX, Ctrl+] while Rod talks skips the sentence he is saying.</p>
+      </div>
+      <div class="group mission">
+        <div class="gtitle">Lesson</div>
+        <div class="row">
+          <button class="btn" data-cmd="pause">Pause</button>
+          <button class="btn" data-cmd="resume">Resume</button>
+          <button class="btn restart" data-cmd="restart" title="The aircraft goes back to the start of the lesson">Restart</button>
+          <button class="btn danger" data-cmd="end" title="End the lesson and show the summary">End lesson</button>
+        </div>
+      </div>
+      <div class="group mission">
+        <div class="gtitle">Difficulty</div>
+        <div class="row">
+          <button class="btn" data-diff="Normal" title="FSX tolerances">Normal</button>
+          <button class="btn" data-diff="Easy" title="Tolerances and the checkride limits +25 %, 50 % more time before Rod insists, before a check starts and before a time limit">Easy</button>
+        </div>
+        <p class="hint">A new difficulty applies when the lesson starts again (Restart). A checkride passed in Easy is logged as Easy.</p>
+      </div>
+      <div class="group">
+        <div class="gtitle">Theme</div>
+        <div class="row">
+          <button class="btn" data-theme="fsx" title="Flight Simulator X">FSX</button>
+          <button class="btn" data-theme="fs2004" title="Flight Simulator 2004: A Century of Flight">FS2004</button>
+          <button class="btn" data-theme="fs2002" title="Flight Simulator 2002">FS2002</button>
+        </div>
+        <p class="hint">Also the look of the setup, the next time it starts.</p>
+        <div class="row nightrow">
+          <button class="btn" data-night="false" title="The colours of the simulator">Day</button>
+          <button class="btn" data-night="true" title="Dark colours, for flying at night">Night</button>
+        </div>
+        <p class="hint" id="nightHint">Night: a dark version of the FSX and FS2004 looks. FS2002 has one look for day and night.</p>
+      </div>
+      <div class="group">
+        <div class="gtitle">Pilot</div>
+        <div class="row">
+          <input type="text" id="pilotInput" class="textfield" maxlength="40" spellcheck="false" placeholder="Your name">
+          <button class="btn" id="pilotSave" title="Save the name: it goes on your certificates">Save</button>
+          <span class="hint value" id="pilotSaved"></span>
+        </div>
+        <p class="hint">Your name on the FSX certificates (Logbook tab).</p>
+      </div>
+      <div class="group">
+        <div class="gtitle">Start with MSFS 2024</div>
+        <div class="row">
+          <button class="btn" data-autostart="true" title="MSFS 2024 starts the instructor and closes it (exe.xml)">On</button>
+          <button class="btn" data-autostart="false" title="Start &quot;FSX Learning Center for MSFS 2024&quot; from the Start menu yourself">Off</button>
+        </div>
+        <p class="hint">The instructor runs Rod's lessons and this window. On: MSFS 2024 starts it in the background and closes it when you quit. Off: start "FSX Learning Center for MSFS 2024" from the Start menu before a lesson, or the lessons have no voice, no checks and this window stays empty. The change counts from the next start of MSFS.</p>
+      </div>
+      <div class="group">
+        <div class="gtitle">Text size</div>
+        <div class="row">
+          <button class="btn small minus" id="textSmaller" title="Smaller">A-</button>
+          <span id="textSize" class="hint value">100 %</span>
+          <button class="btn small plus" id="textBigger" title="Bigger">A+</button>
+          <button class="btn" id="textAuto" title="Size from the screen resolution">Automatic</button>
+        </div>
+      </div>
+      <!-- 8/12: the logs for a report (kept 30 days): the folder to zip, or a zip made here -->
+      <div class="group">
+        <div class="gtitle">Report a problem</div>
+        <p class="hint">The instructor keeps a log of the last 30 days. To report a problem, send the zip of this folder with a few words on what happened (lesson, time, what you did):</p>
+        <p class="logpath" id="logFolder"></p>
+        <div class="row">
+          <button class="btn" id="logZip" title="Makes the zip of the logs in Documents\FSX Learning Center\Logs">Make the zip</button>
+          <button class="btn" id="logOpen" title="Opens the folder of the logs in Windows (outside the simulator)">Open the folder</button>
+        </div>
+        <p class="hint value" id="logMsg"></p>
+      </div>
+    </div>
+
+    <div id="tab-analysis" class="pane">
+      <div class="antools" id="antools">
+        <button class="tb plus" id="anZoomIn" title="Zoom in"><svg viewBox="0 0 16 16"><path d="M7 2h2v5h5v2H9v5H7V9H2V7h5z" fill="#1a2a5a"/></svg></button>
+        <button class="tb minus" id="anZoomOut" title="Zoom out"><svg viewBox="0 0 16 16"><path d="M2 7h12v2H2z" fill="#1a2a5a"/></svg></button>
+        <button class="tb" id="anCenter" title="Centre on the aircraft"><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="4.5" fill="none" stroke="#1a2a5a" stroke-width="1.6"/><path d="M7.2 0h1.6v4H7.2zM7.2 12h1.6v4H7.2zM0 7.2h4v1.6H0zM12 7.2h4v1.6h-4z" fill="#1a2a5a"/></svg></button>
+        <button class="tb" id="anFit" title="Whole flight"><svg viewBox="0 0 16 16"><path d="M1 1h5v2H3v3H1zM10 1h5v5h-2V3h-3zM1 10h2v3h3v2H1zM13 10h2v5h-5v-2h3z" fill="#1a2a5a"/></svg></button>
+        <button class="tb tog" id="anFollow" title="Follow the aircraft (live)">LIVE</button>
+        <span class="sep"></span>
+        <button class="tb tog" data-show="osm" title="OpenStreetMap background (internet)">MAP</button>
+        <button class="tb tog" data-show="apt" title="Airports and runways">APT</button>
+        <button class="tb tog" data-show="vor" title="VOR">VOR</button>
+        <button class="tb tog" data-show="ndb" title="NDB">NDB</button>
+        <button class="tb tog" data-show="ils" title="ILS">ILS</button>
+        <button class="tb tog" data-show="labels" title="Labels">A</button>
+      </div>
+      <div class="anhead" id="anhead">
+        <div class="dd" id="anFlightDd">
+          <button class="tb" id="anFlightBtn" title="The current flight, or a saved one: lessons of the last 12 months, free flights of the last 3">Live (current flight)</button>
+          <div class="ddlist hidden" id="anFlightList"></div>
+        </div>
+        <span id="anTitle" class="antitle"></span>
+        <div class="dd ddexport" id="anExportDd">
+          <button class="tb" id="anExportBtn" title="Save the flight for other programs, or a summary to print, in Documents\FSX Learning Center\Flights">Export</button>
+          <div class="ddlist hidden" id="anExportList">
+            <div data-export="gpx" title="GPS programs, Garmin, online maps">GPX track</div>
+            <div data-export="kml" title="Google Earth: the path at its altitude">KML for Google Earth</div>
+            <div data-export="pdf" title="Pilot, aircraft, airports, hours, the path, the altitude profile and Rod's notes">Printable summary (PDF)</div>
+          </div>
+        </div>
+      </div>
+      <div id="anExportMsg" class="anexportmsg hidden"></div>
+      <div id="anStats" class="anstats hidden"></div>
+      <div class="anbody" id="anbody">
+        <dl class="aninfo" id="aninfo">
+          <dt>Latitude</dt><dd id="anLat"></dd>
+          <dt>Longitude</dt><dd id="anLon"></dd>
+          <dt>Altitude</dt><dd id="anAlt"></dd>
+          <dt>Heading</dt><dd id="anHdg"></dd>
+          <dt>Airspeed</dt><dd id="anIas"></dd>
+          <dt>Time</dt><dd id="anTime"></dd>
+        </dl>
+        <div id="anMapWrap" class="mapwrap"><div id="anTiles" class="tiles"></div><svg id="anMap" class="anmap" width="300" height="200"></svg>
+          <div id="anRadio" class="anradio hidden">
+            <div class="anrhead"><span id="anRadioTitle"></span><button class="anrclose" id="anRadioClose" title="Close">&#215;</button></div>
+            <div class="anrinfo" id="anRadioInfo"></div>
+            <div id="anRadioBtns"></div>
+            <div class="anrmsg" id="anRadioMsg"></div>
+          </div></div>
+      </div>
+      <svg id="anProfile" class="anprofile" width="300" height="120"></svg>
+      <div class="anplay" id="anplay">
+        <button class="tb" id="anBack" title="Back"><svg viewBox="0 0 16 16"><path d="M8 3v10L1 8zM15 3v10L8 8z" fill="#1a2a5a"/></svg></button>
+        <button class="tb" id="anStop" title="Stop"><svg viewBox="0 0 16 16"><path d="M3 3h10v10H3z" fill="#1a2a5a"/></svg></button>
+        <button class="tb" id="anPlay" title="Play"><svg viewBox="0 0 16 16"><path d="M4 2v12l10-6z" fill="#1a2a5a"/></svg></button>
+        <button class="tb" id="anFwd" title="Forward"><svg viewBox="0 0 16 16"><path d="M1 3v10l7-5zM8 3v10l7-5z" fill="#1a2a5a"/></svg></button>
+        <div class="slider" id="anSlider"><div class="track"></div><div class="fill" id="anSliderFill"></div><div class="knob" id="anSliderKnob"></div></div>
+        <button class="tb" id="anSpeed" title="Time compression (click to change)">8x</button>
+      </div>
+    </div>
+
+    <div id="tab-progress" class="pane">
+      <div id="progressbody"></div>
+    </div>
+
+    <div id="tab-fsxdiff" class="pane">
+      <div id="fsxdiffbody"></div>
+    </div>
+
+    <div id="tab-charts" class="pane">
+      <div class="row" id="chartbar">
+        <button class="btn small zoomonly" id="chartBack" title="All the charts"><svg viewBox="0 0 16 16" width="16" height="16"><path d="M7 3v3h7v4H7v3L1 8z" fill="#1a2a5a"/></svg> Charts</button>
+        <button class="btn small minus zoomonly" id="chartSmaller" title="Zoom out">-</button>
+        <span id="chartZoom" class="hint zoomonly">Fit width</span>
+        <button class="btn small plus zoomonly" id="chartBigger" title="Zoom in">+</button>
+        <button class="btn small zoomonly" id="chartFit" title="The whole width of the chart">Fit width</button>
+        <span id="chartName" class="chartname"></span>
+      </div>
+      <div id="chartindex" class="chartindex"></div>
+      <div id="chartview" class="chartview hidden" title="Drag to move the chart"><img id="chartimg" alt=""></div>
+    </div>
+
+    <div id="tab-learning" class="pane">
+      <div class="row" id="lcbar">
+        <button class="btn small" id="lcBack" title="Back to the previous page"><svg viewBox="0 0 16 16" width="16" height="16"><path d="M7 3v3h7v4H7v3L1 8z" fill="#1a2a5a"/></svg> Back</button>
+        <button class="btn small" id="lcHome" title="The first page of the FSX Learning Center">Learning Center</button>
+        <button class="btn small" id="lcGlossary" title="The FSX glossary">Glossary</button>
+        <button class="btn small" id="lcKeys" title="The FSX keys and the MSFS controls that do the same">Key Commands</button>
+        <span class="lcsearch"><input type="text" id="lcQuery" placeholder="Search the Learning Center" spellcheck="false"><button class="btn small" id="lcFind" title="Search every page">Search</button></span>
+        <button class="btn small minus" id="lcSmaller" title="Smaller text">A-</button>
+        <span id="lcSize" class="hint">100 %</span>
+        <button class="btn small plus" id="lcBigger" title="Bigger text">A+</button>
+      </div>
+      <div id="lcpanel" class="lcpanel hidden"></div>
+      <iframe id="lcdoc" name="mainFrame" class="doc" title="The FSX Learning Center"></iframe>
+    </div>
+
+    <div id="tab-logbook" class="pane">
+      <div class="lbcerts" id="lbCerts"></div>
+      <div class="lbcaption">Logbook entries</div>
+      <div class="grid logbook" id="lbGrid">
+        <div class="grow gh" id="lbHead"></div>
+        <div class="lbbody" id="lbBody"></div>
+        <div class="grow gtot" id="lbTotals"></div>
+      </div>
+      <div class="row lbfoot">
+        <button class="btn" id="lbDetails" title="Open the flight in Flight analysis">Details...</button>
+        <button class="btn" id="lbDelete" title="Delete the entry and its flight">Delete entry</button>
+        <span class="hint" id="lbNote">Day and Night by the sun where the aircraft was (night after the evening twilight); Instr: in a cloud or under 3 miles of visibility.</span>
+      </div>
+      <div id="certView" class="modal hidden">
+        <div class="modalbox certbox">
+          <div class="gtitle" id="certTitle"></div>
+          <img id="certImg" class="certimg" alt="">
+          <p class="hint" id="certMsg"></p>
+          <div class="row">
+            <button class="btn" id="certPng" title="Save the certificate as an image in Documents\FSX Learning Center\Certificates">Save as PNG</button>
+            <button class="btn" id="certPdf" title="Save the certificate as a PDF (A4) in Documents\FSX Learning Center\Certificates">Save as PDF</button>
+            <button class="btn" id="certClose">Close</button>
+          </div>
+        </div>
+      </div>
+      <div id="lbConfirm" class="modal hidden">
+        <div class="modalbox">
+          <div class="gtitle">Delete entry</div>
+          <p id="lbConfirmText"></p>
+          <p class="hint">The entry leaves the logbook and its flight leaves Flight analysis. This cannot be undone.</p>
+          <div class="row"><button class="btn danger" id="lbConfirmYes">Delete entry</button><button class="btn" id="lbConfirmNo">Cancel</button></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="tab-docs" class="pane">
+      <div class="row" id="docbar">
+        <button class="btn small" id="docBack" title="Back to the previous page"><svg viewBox="0 0 16 16" width="16" height="16"><path d="M7 3v3h7v4H7v3L1 8z" fill="#1a2a5a"/></svg> Back</button>
+        <button class="btn small" id="docHome" title="The lesson page">Lesson page</button>
+        <button class="btn small minus" id="docSmaller" title="Smaller text">A-</button>
+        <span id="docSize" class="hint">100 %</span>
+        <button class="btn small plus" id="docBigger" title="Bigger text">A+</button>
+        <button class="btn fly hidden" id="docFly" title="The simulator starts and the lesson begins">Fly this lesson</button>
+      </div>
+      <div id="flynote" class="flynote hidden">The simulator is paused. Read Rod's briefing, then click <b>Fly this lesson</b> (or the <i>Fly This Lesson Now</i> link of the page).</div>
+      <iframe id="doc" class="doc" title="Lesson Briefing: Rod's page of this lesson in the Learning Center"></iframe>
+    </div>
+  </main>
+</div>
+<script src="app.js"></script>
+<script src="analysis.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Developer-only project: compiles the navaids the FSX lessons need (NDBs and marker beacons missing
+     from the MSFS 2024 navdata) into RML_Navaids.bgl. -->
+<Project Version="2" Name="RodMachadoNavaids" FolderName="Packages" MetadataFolderName="PackagesMetadata">
+  <OutputDirectory>.</OutputDirectory>
+  <TemporaryOutputDirectory>_PackageInt</TemporaryOutputDirectory>
+  <Packages>
+    <Package>PackageDefinitions\rodmachado-navaids.xml</Package>
+  </Packages>
+</Project>

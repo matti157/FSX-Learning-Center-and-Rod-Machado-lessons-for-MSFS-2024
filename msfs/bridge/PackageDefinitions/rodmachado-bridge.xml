@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetPackage Version="0.1.0">
+  <ItemSettings>
+    <ContentType>MISC</ContentType>
+    <Title>Rod Machado Lessons - mission bridge</Title>
+    <Manufacturer></Manufacturer>
+    <Creator>matti157</Creator>
+  </ItemSettings>
+  <Flags>
+    <VisibleInStore>false</VisibleInStore>
+    <CanBeReferenced>false</CanBeReferenced>
+  </Flags>
+  <AssetGroups>
+    <AssetGroup Name="Bridge">
+      <Type>SPB</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageSources\Bridge\</AssetDir>
+      <OutputDir>Missions\matti157\RodMachadoLessons\Bridge\</OutputDir>
+    </AssetGroup>
+  </AssetGroups>
+</AssetPackage>

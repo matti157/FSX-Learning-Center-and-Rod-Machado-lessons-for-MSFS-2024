@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Developer-only project: compiles the "bridge" mission (no FSX or Microsoft content) into RML_Bridge.spb. -->
+<Project Version="2" Name="RodMachadoBridge" FolderName="Packages" MetadataFolderName="PackagesMetadata">
+  <OutputDirectory>.</OutputDirectory>
+  <TemporaryOutputDirectory>_PackageInt</TemporaryOutputDirectory>
+  <Packages>
+    <Package>PackageDefinitions\rodmachado-bridge.xml</Package>
+  </Packages>
+</Project>

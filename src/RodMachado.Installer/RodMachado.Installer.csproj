@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Command-line tool: given an FSX install (Steam or retail) it builds Community\FsxLearningCenter_by_matti157 and registers the instructor in exe.xml. -->
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <PlatformTarget>x64</PlatformTarget>
+    <AssemblyName>FsxLearningCenter.Installer</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Mission bridge compiled once by the developer (msfs/bridge); copied when present -->
+    <None Include="..\..\msfs\bridge\bin\RML_Bridge.spb" Link="bridge\RML_Bridge.spb" CopyToOutputDirectory="PreserveNewest" Condition="Exists('..\..\msfs\bridge\bin\RML_Bridge.spb')" />
+    <!-- a recompiled bridge alone must trigger the copy (Visual Studio fast up-to-date check) -->
+    <UpToDateCheckInput Include="..\..\msfs\bridge\bin\RML_Bridge.spb" Condition="Exists('..\..\msfs\bridge\bin\RML_Bridge.spb')" />
+    <!-- Navaids missing from the MSFS 2024 navdata (msfs/navaids), compiled once by the developer -->
+    <None Include="..\..\msfs\navaids\bin\RML_Navaids.bgl" Link="navaids\RML_Navaids.bgl" CopyToOutputDirectory="PreserveNewest" Condition="Exists('..\..\msfs\navaids\bin\RML_Navaids.bgl')" />
+    <UpToDateCheckInput Include="..\..\msfs\navaids\bin\RML_Navaids.bgl" Condition="Exists('..\..\msfs\navaids\bin\RML_Navaids.bgl')" />
+    <!-- EFIS hoops of Student 6a (msfs/hoops): SDK build if present, else the sources -->
+    <None Include="..\..\msfs\hoops\Packages\rodmachado-hoops\SimObjects\Misc\RML_Hoop\**\*" LinkBase="hoops\compiled" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\msfs\hoops\PackageSources\SimObjects\Misc\RML_Hoop\**\*" Exclude="..\..\msfs\hoops\PackageSources\**\.keep" LinkBase="hoops\source" CopyToOutputDirectory="PreserveNewest" />
+    <!-- Toolbar panel of the command center (msfs/panel): the SPB compiled once by the developer, the html_ui as is -->
+    <None Include="..\..\msfs\panel\bin\RodMachadoLessons.spb" Link="panel\RodMachadoLessons.spb" CopyToOutputDirectory="PreserveNewest" Condition="Exists('..\..\msfs\panel\bin\RodMachadoLessons.spb')" />
+    <UpToDateCheckInput Include="..\..\msfs\panel\bin\RodMachadoLessons.spb" Condition="Exists('..\..\msfs\panel\bin\RodMachadoLessons.spb')" />
+    <!-- MSFS 2024 airports and navaids for the charts of the activity pictures (instructor command "chartdata", 5/12/2026) -->
+    <None Include="..\..\msfs\charts\chartdata.json" Link="charts\chartdata.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('..\..\msfs\charts\chartdata.json')" />
+    <None Include="..\..\msfs\panel\PackageSources\html_ui\**\*" Exclude="..\..\msfs\panel\PackageSources\html_ui\**\config.js" LinkBase="panel\html_ui" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\RodMachado.FsxAssets\RodMachado.FsxAssets.csproj" />
+    <ProjectReference Include="..\RodMachado.Msfs\RodMachado.Msfs.csproj" />
+    <!-- the instructor is not used by the installer's code, but it must be built with it: the installer (and the setup)
+         copies it from its bin folder. Without this, building only the setup left an old instructor (7/12: after the
+         new name, "the instructor was not found next to the setup") -->
+    <ProjectReference Include="..\RodMachado.Instructor\RodMachado.Instructor.csproj" ReferenceOutputAssembly="false" Private="false" />
+  </ItemGroup>
+</Project>

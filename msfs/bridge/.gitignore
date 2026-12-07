@@ -1,0 +1,4 @@
+# Package tool output (the compiled RML_Bridge.spb is copied to bin/ and committed)
+Packages/
+PackagesMetadata/
+_PackageInt/

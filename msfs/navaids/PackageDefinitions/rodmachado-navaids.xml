@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetPackage Version="0.1.0">
+  <ItemSettings>
+    <ContentType>SCENERY</ContentType>
+    <Title>Rod Machado Lessons - navaids</Title>
+    <Manufacturer></Manufacturer>
+    <Creator>matti157</Creator>
+  </ItemSettings>
+  <Flags>
+    <VisibleInStore>false</VisibleInStore>
+    <CanBeReferenced>false</CanBeReferenced>
+  </Flags>
+  <AssetGroups>
+    <AssetGroup Name="Navaids">
+      <Type>BGL</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageSources\Navaids\</AssetDir>
+      <OutputDir>scenery\matti157\</OutputDir>
+    </AssetGroup>
+  </AssetGroups>
+</AssetPackage>

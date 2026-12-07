@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <PackageReference Include="coverlet.collector" Version="6.0.4" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <!-- SkiaSharp (ActivityImages) on Linux: the Windows natives come with SkiaSharp itself -->
+    <PackageReference Include="SkiaSharp.NativeAssets.Linux.NoDependencies" Version="4.159.0" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="3.1.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\RodMachado.FsxAssets\RodMachado.FsxAssets.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- a tiny UDF disc image (made with pycdlib): IsoFiles reads images without mounting them -->
+    <None Include="Data\udf-disc.iso.gz" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FSX Learning Center for MSFS 2024 by matti157 - Setup</title>
+<link rel="stylesheet" href="setup.css">
+</head>
+<!-- The setup of Rod Machado's lessons for MSFS 2024 (fasi finali §4). Shown by FsxLearningCenter.Setup.exe in WebView2;
+     opened in a browser it runs on sample data (setup.js, "preview"). The look follows the theme: FSX, FS2004, FS2002. -->
+<body class="theme-fsx">
+  <div class="win">
+    <header class="titlebar">
+      <div class="brand"><span class="logo" role="img" aria-label="Flight Simulator"></span><span class="sim">FSX</span><span class="name">Learning Center</span></div>
+      <div class="subtitle">for MSFS 2024 by matti157 &middot; Setup</div>
+    </header>
+
+    <nav class="side">
+      <ol id="steps">
+        <li data-page="theme">Theme</li>
+        <li data-page="source">FSX files</li>
+        <li data-page="msfs">Flight Simulator 2024</li>
+        <li data-page="install">Install</li>
+      </ol>
+      <div class="side-art" aria-hidden="true">
+        <svg viewBox="0 0 200 260" fill="none" stroke="currentColor" stroke-width="1">
+          <circle cx="40" cy="200" r="150"/><ellipse cx="40" cy="200" rx="60" ry="150"/><ellipse cx="40" cy="200" rx="110" ry="150"/>
+          <path d="M-110 200 H190 M-100 130 Q40 110 180 130 M-80 70 Q40 40 160 70 M-100 270 Q40 290 180 270"/>
+        </svg>
+      </div>
+    </nav>
+
+    <!-- FS2002: the tab with the window title on the panel (SETTINGS - DISPLAY in FS2002) -->
+    <div class="wintab" id="wintab" aria-hidden="true"></div>
+    <main class="content">
+      <!-- 1. theme -->
+      <section class="page" id="page-theme">
+        <h1>Choose your simulator</h1>
+        <p class="lead">The setup, the Mission Center and the Learning Center take the look of the simulator you choose. You can change it at any time.</p>
+        <div class="boxes" role="radiogroup">
+          <label class="box"><input type="radio" name="theme" value="fs2002"><img src="img/box_fs2002.png" alt=""><span>Flight Simulator 2002</span></label>
+          <label class="box"><input type="radio" name="theme" value="fs2004"><img src="img/box_fs2004.png" alt=""><span>Flight Simulator 2004</span></label>
+          <label class="box"><input type="radio" name="theme" value="fsx" checked><img src="img/box_fsx.png" alt=""><span>Flight Simulator X</span></label>
+        </div>
+        <!-- 6/12: the logos and boxes belong to Microsoft; a tribute, no profit, no affiliation -->
+        <p class="legal">Microsoft Flight Simulator 2002, Microsoft Flight Simulator 2004, Microsoft Flight Simulator X and Microsoft Flight Simulator 2024, their names, logos and box art are trademarks and the exclusive property of Microsoft Corporation. This mod uses them only as a tribute to the beauty of the original games, with no commercial purpose. It is free, and it is not affiliated with, endorsed or sponsored by Microsoft in any way.</p>
+      </section>
+
+      <!-- 2. where the FSX files come from -->
+      <section class="page" id="page-source" hidden>
+        <h1>Where are your FSX files?</h1>
+        <p class="lead">Rod's lessons, his voice and the Learning Center come from your own copy of FSX.</p>
+        <fieldset class="group">
+          <legend>Source</legend>
+          <label class="radio" id="opt-steam"><input type="radio" name="source" value="steam"><span>FSX Steam Edition</span><small class="path" data-for="steam"></small></label>
+          <label class="radio" id="opt-boxed"><input type="radio" name="source" value="boxed"><span>FSX installed from its DVD</span><small class="path" data-for="boxed"></small></label>
+          <label class="radio" id="opt-dvd"><input type="radio" name="source" value="dvd"><span>FSX DVD in a drive</span></label>
+          <div class="sub" data-sub="dvd">
+            <div class="row">
+              <span class="label">Drive</span>
+              <div class="select"><select id="drive"></select></div>
+              <small id="driveInfo"></small> <button type="button" class="link" id="recheck" hidden>Check again</button>
+            </div>
+            <label class="check"><input type="checkbox" id="acceleration"><span>I also have the Acceleration disc</span></label>
+          </div>
+          <label class="radio" id="opt-iso"><input type="radio" name="source" value="iso"><span>FSX disc images (.iso)</span></label>
+          <div class="sub" data-sub="iso">
+            <div class="row"><span class="label">DVD 1</span><input class="text" id="iso1" readonly placeholder="FSX DVD 1 image"><button class="btn" data-browse="iso1">Browse...</button></div>
+            <div class="row"><span class="label">Acceleration</span><input class="text" id="iso2" readonly placeholder="optional"><button class="btn" data-browse="iso2">Browse...</button></div>
+          </div>
+        </fieldset>
+        <fieldset class="group">
+          <legend>Flight Simulator 2002 (optional)</legend>
+          <p class="note">FSX lacks seven of Rod's sentences in Student Lessons 3 and 5. If you have the image of FS2002 CD 1, the setup takes them from it.</p>
+          <div class="row"><span class="label">CD 1 image</span><input class="text" id="fs2002" readonly placeholder="none"><button class="btn" data-browse="fs2002">Browse...</button><button class="btn" id="fs2002None">None</button></div>
+          <p class="note" id="fs2002Have" hidden>Rod's sentences from FS2002 are already here: the image is not needed again.</p>
+        </fieldset>
+      </section>
+
+      <!-- 3. MSFS 2024 -->
+      <section class="page" id="page-msfs" hidden>
+        <h1>Microsoft Flight Simulator 2024</h1>
+        <p class="lead">The lessons go in the Community2024 folder, which only MSFS 2024 reads.</p>
+        <fieldset class="group">
+          <legend>Installations found</legend>
+          <ul class="found" id="msfsList"></ul>
+          <p class="note" id="msfsNote"></p>
+        </fieldset>
+        <!-- §7: the edition decides the aircraft, and so the lessons (filled from the aircraft found in MSFS 2024) -->
+        <fieldset class="group">
+          <legend id="editionLegend">Your edition</legend>
+          <!-- 7/12: when the aircraft found decide everything, they are shown instead of the drop-down -->
+          <p class="found-aircraft" id="foundAircraft" hidden></p>
+          <div class="row" id="editionRow">
+            <span class="label">Edition</span>
+            <div class="select"><select id="edition"></select></div>
+            <small id="editionInfo"></small>
+          </div>
+          <ul class="plan" id="plan"></ul>
+          <p class="note" id="editionNote">The Standard edition has the Cessna 172 with the G1000 and the Boeing 737 MAX 8; the Deluxe edition and up add the Cessna 172 Classic and the Beechcraft Baron G58. An airplane found in your MSFS 2024 (bought on the Marketplace, or from MSFS 2020 Deluxe) counts whatever the edition.</p>
+        </fieldset>
+        <!-- step 7 (7/12): the pilot's name, on the certificates; also in Commands -->
+        <fieldset class="group">
+          <legend>Pilot</legend>
+          <div class="row"><span class="label">Your name</span><input class="text" id="pilotName" maxlength="40" spellcheck="false" placeholder="as it goes on your certificates"></div>
+          <p class="note">Written on the FSX certificates you earn: First Solo Flight, Private Pilot, Instrument Rating, Commercial Pilot and Airline Transport Pilot. You can change it later in the Commands tab.</p>
+        </fieldset>
+        <!-- step 2 (7/12): MSFS starts the instructor (exe.xml), on by default -->
+        <fieldset class="group">
+          <legend>Rod's instructor</legend>
+          <label class="check"><input type="checkbox" id="autostart" checked><span>Start it together with MSFS 2024 (recommended)</span></label>
+          <p class="note">The instructor is the small program that runs the lessons: Rod's voice and checks, the Mission Center window, the Flight analysis and the logbook. With this box ticked, MSFS 2024 starts it in the background and closes it when you quit (its exe.xml file; the setup keeps a copy of the previous one). Untick it if you prefer to start it yourself: then run "FSX Learning Center for MSFS 2024" from the Start menu before flying a lesson, or the lessons have no voice, no checks and the panel stays empty. You can change it later in the Commands tab.</p>
+        </fieldset>
+      </section>
+
+      <!-- 4. install -->
+      <section class="page" id="page-install" hidden>
+        <h1 id="installTitle">Ready to install</h1>
+        <p class="lead" id="installLead">Press Install. MSFS 2024 must be closed.</p>
+        <div class="progress"><div class="bar" id="bar"></div></div>
+        <pre class="log" id="log"></pre>
+      </section>
+      <!-- 5. the end (5/12: a green tick and where to find the lessons) -->
+      <section class="page done" id="page-done" hidden>
+        <svg class="tick" viewBox="0 0 120 120" aria-hidden="true">
+          <circle cx="60" cy="60" r="54"/>
+          <path d="M34 62 l18 18 l36 -40"/>
+        </svg>
+        <h1>Installation complete</h1>
+        <p class="lead">Restart MSFS 2024, then look in Activities &gt; Custom content.</p>
+        <button class="btn" id="details">Show details</button>
+      </section>
+    </main>
+
+    <footer class="bottom">
+      <div class="status"><span id="status">Welcome</span></div>
+      <div class="buttons">
+        <button class="btn" id="back">Back</button>
+        <button class="btn" id="next">Next</button>
+        <button class="btn primary" id="install" hidden>Install</button>
+        <button class="btn" id="close" hidden>Close</button>
+      </div>
+    </footer>
+  </div>
+
+  <!-- change of disc (DVD + Acceleration) -->
+  <div class="modal" id="ask" hidden>
+    <div class="dialog">
+      <h2>Acceleration disc</h2>
+      <p id="askText">Insert the Acceleration disc and press OK.</p>
+      <div class="buttons"><button class="btn" id="askSkip">Skip</button><button class="btn primary" id="askOk">OK</button></div>
+    </div>
+  </div>
+
+  <script src="setup.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelInfo version="1.1" guid="{E6BC4D8B-8A08-5506-B2DA-D4588D404730}">
+    <LODS>
+        <LOD MinSize="0" ModelFile="RML_Hoop.gltf"/>
+    </LODS>
+</ModelInfo>

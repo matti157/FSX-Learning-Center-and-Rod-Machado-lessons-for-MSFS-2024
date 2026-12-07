@@ -1,0 +1,4 @@
+# Package tool output (the compiled RML_Navaids.bgl is copied to bin/ and committed)
+Packages/
+PackagesMetadata/
+_PackageInt/

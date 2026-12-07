@@ -1,0 +1,25 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+    <File Path="Directory.Build.props" />
+    <File Path="README.md" />
+  </Folder>
+  <Folder Name="/msfs/">
+    <File Path="msfs/README.md" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/RodMachado.Abl/RodMachado.Abl.csproj" />
+    <Project Path="src/RodMachado.FsxAssets/RodMachado.FsxAssets.csproj" />
+    <Project Path="src/RodMachado.Installer/RodMachado.Installer.csproj" />
+    <Project Path="src/RodMachado.Setup/RodMachado.Setup.csproj" />
+    <Project Path="src/RodMachado.Instructor/RodMachado.Instructor.csproj" />
+    <Project Path="src/RodMachado.Lessons/RodMachado.Lessons.csproj" />
+    <Project Path="src/RodMachado.Msfs/RodMachado.Msfs.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/RodMachado.Abl.Tests/RodMachado.Abl.Tests.csproj" />
+    <Project Path="tests/RodMachado.FsxAssets.Tests/RodMachado.FsxAssets.Tests.csproj" />
+    <Project Path="tests/RodMachado.Lessons.Tests/RodMachado.Lessons.Tests.csproj" />
+    <Project Path="tests/RodMachado.Msfs.Tests/RodMachado.Msfs.Tests.csproj" />
+  </Folder>
+</Solution>

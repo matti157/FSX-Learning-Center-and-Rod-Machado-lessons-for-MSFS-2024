@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Lesson runtime: re-implementation of FSX script\lib (housekeeping, SimQueue, tolerance engine) and the ISimulator abstraction. -->
+
+  <ItemGroup>
+    <ProjectReference Include="..\RodMachado.Abl\RodMachado.Abl.csproj" />
+  </ItemGroup>
+</Project>

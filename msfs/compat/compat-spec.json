@@ -1,0 +1,4535 @@
+{
+ "lessons": [
+  {
+   "id": "solo/Solo-ATP-Descent",
+   "level": "solo",
+   "ported": false,
+   "source": "FSX",
+   "script": false,
+   "aircraft": "Boeing 737-800",
+   "start": {
+    "lat": 48.294384,
+    "lon": -123.251465,
+    "alt": 15061.03,
+    "onGround": false,
+    "heading": 120.59785684916548
+   },
+   "radios": [
+    {
+     "freq": 124.85,
+     "kind": "COM",
+     "source": "FLT comm1standby"
+    },
+    {
+     "freq": 125.85,
+     "kind": "COM",
+     "source": "FLT comm2standby"
+    },
+    {
+     "freq": 127.3,
+     "kind": "COM",
+     "source": "FLT comm1active"
+    },
+    {
+     "freq": 109.3,
+     "kind": "ILS",
+     "source": "FLT nav1standby"
+    },
+    {
+     "freq": 414.0,
+     "kind": "NDB",
+     "source": "FLT adfactive"
+    },
+    {
+     "freq": 110.6,
+     "kind": "VOR",
+     "source": "FLT nav1active"
+    },
+    {
+     "freq": 113.9,
+     "kind": "VOR",
+     "source": "FLT nav2standby"
+    }
+   ],
+   "runwayPolygons": [],
+   "points": [],
+   "boundaries": [],
+   "usesMarkers": false,
+   "members": []
+  },
+  {
+   "id": "solo/Solo-ATP-Full ILS",
+   "level": "solo",
+   "ported": false,
+   "source": "FSX",
+   "script": false,
+   "aircraft": "Boeing 737-800",
+   "start": {
+    "lat": 47.905924,
+    "lon": -122.40789,
+    "alt": 2996.74,
+    "onGround": false,
+    "heading": 32.2369200526198
+   },
+   "radios": [
+    {
+     "freq": 124.85,
+     "kind": "COM",
+     "source": "FLT comm1standby"
+    },
+    {
+     "freq": 125.85,
+     "kind": "COM",
+     "source": "FLT comm2standby"
+    },
+    {
+     "freq": 127.3,
+     "kind": "COM",
+     "source": "FLT comm1active"
+    },
+    {
+     "freq": 109.3,
+     "kind": "ILS",
+     "source": "FLT nav1active"
+    },
+    {
+     "freq": 110.5,
+     "kind": "ILS",
+     "source": "FLT nav1standby"
+    },
+    {
+     "freq": 396.0,
+     "kind": "NDB",
+     "source": "FLT adfactive"
+    },
+    {
+     "freq": 113.9,
+     "kind": "VOR",
+     "source": "FLT nav2active"
+    }
+   ],
+   "runwayPolygons": [],
+   "points": [],
+   "boundaries": [],
+   "usesMarkers": false,
+   "members": []
+  },
+  {
+   "id": "solo/Solo-ATP-Landing",
+   "level": "solo",
+   "ported": false,
+   "source": "FSX",
+   "script": false,
+   "aircraft": "Boeing 737-800",
+   "start": {
+    "lat": 47.776141,
+    "lon": -122.282976,
+    "alt": 3444.4,
+    "onGround": false,
+    "heading": -4.804765778156027
+   },
+   "radios": [
+    {
+     "freq": 124.85,
+     "kind": "COM",
+     "source": "FLT comm1standby"
+    },
+    {
+     "freq": 125.85,
+     "kind": "COM",
+     "source": "FLT comm2standby"
+    },
+    {
+     "freq": 127.3,
+     "kind": "COM",
+     "source": "FLT comm1active"
+    },
+    {
+     "freq": 109.3,
+     "kind": "ILS",
+     "source": "FLT nav1active"
+    },
+    {
+     "freq": 414.0,
+     "kind": "NDB",
+     "source": "FLT adfactive"
+    },
+    {
+     "freq": 110.6,
+     "kind": "VOR",
+     "source": "FLT nav1standby"
+    },
+    {
+     "freq": 113.9,
+     "kind": "VOR",
+     "source": "FLT nav2standby"
+    }
+   ],
+   "runwayPolygons": [],
+   "points": [],
+   "boundaries": [],
+   "usesMarkers": false,
+   "members": []
+  },
+  {
+   "id": "solo/Solo-ATP-Takeoff",
+   "level": "solo",
+   "ported": false,
+   "source": "FSX",
+   "script": false,
+   "aircraft": "Boeing 737-800",
+   "start": {
+    "lat": 47.897907,
+    "lon": -122.285319,
+    "alt": 613.62,
+    "onGround": true,
+    "heading": -0.9380747228547951
+   },
+   "radios": [
+    {
+     "freq": 124.85,
+     "kind": "COM",
+     "source": "FLT comm1standby"
+    },
+    {
+     "freq": 125.85,
+     "kind": "COM",
+     "source": "FLT comm2standby"
+    },
+    {
+     "freq": 127.3,
+     "kind": "COM",
+     "source": "FLT comm1active"
+    },
+    {
+     "freq": 109.3,
+     "kind": "ILS",
+     "source": "FLT nav1active"
+    },
+    {
+     "freq": 414.0,
+     "kind": "NDB",
+     "source": "FLT adfactive"
+    },
+    {
+     "freq": 110.6,
+     "kind": "VOR",
+     "source": "FLT nav1standby"
+    },
+    {
+     "freq": 113.9,
+     "kind": "VOR",
+     "source": "FLT nav2standby"
+    }
+   ],
+   "runwayPolygons": [],
+   "points": [],
+   "boundaries": [],
+   "usesMarkers": false,
+   "members": []
+  },
+  {
+   "id": "solo/Solo-Comm-Engine Failure",
+   "level": "solo",
+   "ported": false,
+   "source": "FSX",
+   "script": false,
+   "aircraft": "Beech Baron 58",
+   "start": {
+    "lat": 47.299775,
+    "lon": -122.787223,
+    "alt": 3347.68,
+    "onGround": false,
+    "heading": -5.2807157249468855
+   },
+   "radios": [
+    {
+     "freq": 118.0,
+     "kind": "COM",
+     "source": "FLT comm1standby"
+    },
+    {
+     "freq": 119.9,
+     "kind": "COM",
+     "source": "FLT comm2active"
+    },
+    {
+     "freq": 121.7,
+     "kind": "COM",
+     "source": "FLT comm2standby"
+    },
+    {
+     "freq": 122.95,
+     "kind": "COM",
+     "source": "FLT comm1active"
+    },
+    {
+     "freq": 110.3,
+     "kind": "ILS",
+     "source": "FLT nav1active"
+    },
+    {
+     "freq": 353.0,
+     "kind": "NDB",
+     "source": "FLT adfactive"
+    },
+    {
+     "freq": 109.6,
+     "kind": "VOR",
+     "source": "FLT nav2standby"
+    },
+    {
+     "freq": 110.6,
+     "kind": "VOR",
+     "source": "FLT nav1standby"
+    },
+    {
+     "freq": 116.8,
+     "kind": "VOR",
+     "source": "FLT nav2active"
+    }
+   ],
+   "runwayPolygons": [],
+   "points": [],
+   "boundaries": [],
+   "usesMarkers": false,
+   "members": []
+  },
+  {
+   "id": "solo/Solo-Comm-Shortfield Landing",
+   "level": "solo",
+   "ported": false,
+   "source": "FSX",
+   "script": false,
+   "aircraft": "Beech Baron 58",
+   "start": {
+    "lat": 47.872511,
+    "lon": -122.061125,
+    "alt": 1402.47,
+    "onGround": false,
+    "heading": 90.31007242417239
+   },
+   "radios": [
+    {
+     "freq": 124.85,
+     "kind": "COM",
+     "source": "FLT comm1standby"
+    },
+    {
+     "freq": 127.3,
+     "kind": "COM",
+     "source": "FLT comm1active"
+    },
+    {
+     "freq": 110.5,
+     "kind": "ILS",
+     "source": "FLT nav1active"
+    },
+    {
+     "freq": 414.0,
+     "kind": "NDB",
+     "source": "FLT adfactive"
+    },
+    {
+     "freq": 113.9,
+     "kind": "VOR",
+     "source": "FLT nav1standby"
+    }
+   ],
+   "runwayPolygons": [],
+   "points": [],
+   "boundaries": [],
+   "usesMarkers": false,
+   "members": []
+  },
+  {
+   "id": "solo/Solo-Comm-Shortfield Takeoff",
+   "level": "solo",
+   "ported": false,
+   "source": "FSX",
+   "script": false,
+   "aircraft": "Beech Baron 58",
+   "start": {
+    "lat": 47.871569,
+    "lon": -121.998998,
+    "alt": 53.44,
+    "onGround": true,
+    "heading": 92.00154563506831
+   },
+   "radios": [
+    {
+     "freq": 124.85,
+     "kind": "COM",
+     "source": "FLT comm1standby"
+    },
+    {
+     "freq": 125.85,
+     "kind": "COM",
+     "source": "FLT comm2standby"
+    },
+    {
+     "freq": 127.3,
+     "kind": "COM",
+     "source": "FLT comm1active"
+    },
+    {
+     "freq": 109.3,
+     "kind": "ILS",
+     "source": "FLT nav1standby"
+    },
+    {
+     "freq": 414.0,
+     "kind": "NDB",
+     "source": "FLT adfactive"
+    },
+    {
+     "freq": 109.6,
+     "kind": "VOR",
+     "source": "FLT nav2active"
+    },
+    {
+     "freq": 110.6,
+     "kind": "VOR",
+     "source": "FLT nav2standby"
+    },
+    {
+     "freq": 116.8,
+     "kind": "VOR",
+     "source": "FLT nav1active"
+    }
+   ],
+   "runwayPolygons": [],
+   "points": [],
+   "boundaries": [],
+   "usesMarkers": false,
+   "members": []
+  },
+  {
+   "id": "solo/Solo-Inst-Holding-Direct",
+   "level": "solo",
+   "ported": false,
+   "source": "FSX",
+   "script": false,
+   "aircraft": "Cessna Skyhawk 172SP",
+   "start": {
+    "lat": 47.80801,
+    "lon": -122.091676,
+    "alt": 2999.33,
+    "onGround": false,
+    "heading": -50.82596192007439
+   },
+   "radios": [
+    {
+     "freq": 124.85,
+     "kind": "COM",
+     "source": "FLT comm1standby"
+    },
+    {
+     "freq": 125.85,
+     "kind": "COM",
+     "source": "FLT comm2standby"
+    },
+    {
+     "freq": 127.3,
+     "kind": "COM",
+     "source": "FLT comm1active"
+    },
+    {
+     "freq": 110.5,
+     "kind": "ILS",
+     "source": "FLT nav1standby"
+    },
+    {
+     "freq": 414.0,
+     "kind": "NDB",
+     "source": "FLT adfactive"
+    },
+    {
+     "freq": 110.6,
+     "kind": "VOR",
+     "source": "FLT nav1active"
+    },
+    {
+     "freq": 113.9,
+     "kind": "VOR",
+     "source": "FLT nav2standby"
+    }
+   ],
+   "runwayPolygons": [],
+   "points": [],
+   "boundaries": [],
+   "usesMarkers": false,
+   "members": []
+  },
+  {
+   "id": "solo/Solo-Inst-Holding-Parallel",
+   "level": "solo",
+   "ported": false,
+   "source": "FSX",
+   "script": false,
+   "aircraft": "Cessna Skyhawk 172SP",
+   "start": {
+    "lat": 48.086921,
+    "lon": -122.279601,
+    "alt": 2999.33,
+    "onGround": false,
+    "heading": 177.87858851093253
+   },
+   "radios": [
+    {
+     "freq": 124.85,
+     "kind": "COM",
+     "source": "FLT comm1standby"
+    },
+    {
+     "freq": 125.85,
+     "kind": "COM",
+     "source": "FLT comm2standby"
+    },
+    {
+     "freq": 127.3,
+     "kind": "COM",
+     "source": "FLT comm1active"
+    },
+    {
+     "freq": 110.5,
+     "kind": "ILS",
+     "source": "FLT nav1standby"
+    },
+    {
+     "freq": 414.0,
+     "kind": "NDB",
+     "source": "FLT adfactive"
+    },
+    {
+     "freq": 110.6,
+     "kind": "VOR",
+     "source": "FLT nav1active"
+    },
+    {
+     "freq": 113.9,
+     "kind": "VOR",
+     "source": "FLT nav2standby"
+    }
+   ],
+   "runwayPolygons": [],
+   "points": [],
+   "boundaries": [],
+   "usesMarkers": false,
+   "members": []
+  },
+  {
+   "id": "solo/Solo-Inst-Holding-Teardrop",
+   "level": "solo",
+   "ported": false,
+   "source": "FSX",
+   "script": false,
+   "aircraft": "Cessna Skyhawk 172SP",
+   "start": {
+    "lat": 48.003308,
+    "lon": -122.493267,
+    "alt": 2999.33,
+    "onGround": false,
+    "heading": 119.43507921681785
+   },
+   "radios": [
+    {
+     "freq": 124.85,
+     "kind": "COM",
+     "source": "FLT comm1standby"
+    },
+    {
+     "freq": 125.85,
+     "kind": "COM",
+     "source": "FLT comm2standby"
+    },
+    {
+     "freq": 127.3,
+     "kind": "COM",
+     "source": "FLT comm1active"
+    },
+    {
+     "freq": 110.5,
+     "kind": "ILS",
+     "source": "FLT nav1standby"
+    },
+    {
+     "freq": 414.0,
+     "kind": "NDB",
+     "source": "FLT adfactive"
+    },
+    {
+     "freq": 110.6,
+     "kind": "VOR",
+     "source": "FLT nav1active"
+    },
+    {
+     "freq": 113.9,
+     "kind": "VOR",
+     "source": "FLT nav2standby"
+    }
+   ],
+   "runwayPolygons": [],
+   "points": [],
+   "boundaries": [],
+   "usesMarkers": false,
+   "members": []
+  },
+  {
+   "id": "solo/Solo-Inst-ILS",
+   "level": "solo",
+   "ported": false,
+   "source": "FSX",
+   "script": false,
+   "aircraft": "Cessna Skyhawk 172SP",
+   "start": {
+    "lat": 48.156143,
+    "lon": -122.337768,
+    "alt": 2999.33,
+    "onGround": false,
+    "heading": 150.6435354358403
+   },
+   "radios": [
+    {
+     "freq": 124.85,
+     "kind": "COM",
+     "source": "FLT comm1standby"
+    },
+    {
+     "freq": 125.85,
+     "kind": "COM",
+     "source": "FLT comm2standby"
+    },
+    {
+     "freq": 127.3,
+     "kind": "COM",
+     "source": "FLT comm1active"
+    },
+    {
+     "freq": 109.3,
+     "kind": "ILS",
+     "source": "FLT nav1active"
+    },
+    {
+     "freq": 414.0,
+     "kind": "NDB",
+     "source": "FLT adfactive"
+    },
+    {
+     "freq": 110.6,
+     "kind": "VOR",
+     "source": "FLT nav1standby"
+    },
+    {
+     "freq": 113.9,
+     "kind": "VOR",
+     "source": "FLT nav2standby"
+    }
+   ],
+   "runwayPolygons": [],
+   "points": [],
+   "boundaries": [],
+   "usesMarkers": false,
+   "members": []
+  },
+  {
+   "id": "solo/Solo-Inst-Scan",
+   "level": "solo",
+   "ported": false,
+   "source": "FSX",
+   "script": false,
+   "aircraft": "Cessna Skyhawk 172SP",
+   "start": {
+    "lat": 47.202684,
+    "lon": -122.418975,
+    "alt": 4997.39,
+    "onGround": false,
+    "heading": 16.635742358724602
+   },
+   "radios": [
+    {
+     "freq": 124.85,
+     "kind": "COM",
+     "source": "FLT comm1standby"
+    },
+    {
+     "freq": 125.85,
+     "kind": "COM",
+     "source": "FLT comm2standby"
+    },
+    {
+     "freq": 127.3,
+     "kind": "COM",
+     "source": "FLT comm1active"
+    },
+    {
+     "freq": 109.3,
+     "kind": "ILS",
+     "source": "FLT nav1standby"
+    },
+    {
+     "freq": 414.0,
+     "kind": "NDB",
+     "source": "FLT adfactive"
+    },
+    {
+     "freq": 109.6,
+     "kind": "VOR",
+     "source": "FLT nav2active"
+    },
+    {
+     "freq": 110.6,
+     "kind": "VOR",
+     "source": "FLT nav2standby"
+    },
+    {
+     "freq": 116.8,
+     "kind": "VOR",
+     "source": "FLT nav1active"
+    }
+   ],
+   "runwayPolygons": [],
+   "points": [],
+   "boundaries": [],
+   "usesMarkers": false,
+   "members": []
+  },
+  {
+   "id": "solo/Solo-Inst-VOR",
+   "level": "solo",
+   "ported": false,
+   "source": "FSX",
+   "script": false,
+   "aircraft": "Cessna Skyhawk 172SP",
+   "start": {
+    "lat": 47.168777,
+    "lon": -122.442239,
+    "alt": 4997.39,
+    "onGround": false,
+    "heading": 46.35490823326593
+   },
+   "radios": [
+    {
+     "freq": 124.85,
+     "kind": "COM",
+     "source": "FLT comm1standby"
+    },
+    {
+     "freq": 125.85,
+     "kind": "COM",
+     "source": "FLT comm2standby"
+    },
+    {
+     "freq": 127.3,
+     "kind": "COM",
+     "source": "FLT comm1active"
+    },
+    {
+     "freq": 109.3,
+     "kind": "ILS",
+     "source": "FLT nav1standby"
+    },
+    {
+     "freq": 414.0,
+     "kind": "NDB",
+     "source": "FLT adfactive"
+    },
+    {
+     "freq": 109.6,
+     "kind": "VOR",
+     "source": "FLT nav2active"
+    },
+    {
+     "freq": 110.6,
+     "kind": "VOR",
+     "source": "FLT nav2standby"
+    },
+    {
+     "freq": 116.8,
+     "kind": "VOR",
+     "source": "FLT nav1active"
+    }
+   ],
+   "runwayPolygons": [],
+   "points": [],
+   "boundaries": [],
+   "usesMarkers": false,
+   "members": []
+  },
+  {
+   "id": "solo/Solo-Private-Steep Turns",
+   "level": "solo",
+   "ported": false,
+   "source": "FSX",
+   "script": false,
+   "aircraft": "Cessna Skyhawk 172SP",
+   "start": {
+    "lat": 47.856866,
+    "lon": -122.285998,
+    "alt": 4001.98,
+    "onGround": false,
+    "heading": 160.61564848084356
+   },
+   "radios": [
+    {
+     "freq": 124.85,
+     "kind": "COM",
+     "source": "FLT comm1standby"
+    },
+    {
+     "freq": 127.3,
+     "kind": "COM",
+     "source": "FLT comm1active"
+    },
+    {
+     "freq": 110.5,
+     "kind": "ILS",
+     "source": "FLT nav1active"
+    },
+    {
+     "freq": 414.0,
+     "kind": "NDB",
+     "source": "FLT adfactive"
+    },
+    {
+     "freq": 113.9,
+     "kind": "VOR",
+     "source": "FLT nav1standby"
+    }
+   ],
+   "runwayPolygons": [],
+   "points": [],
+   "boundaries": [],
+   "usesMarkers": false,
+   "members": []
+  },
+  {
+   "id": "solo/Solo-Private-Taxiing",
+   "level": "solo",
+   "ported": false,
+   "source": "FSX",
+   "script": false,
+   "aircraft": "Cessna Skyhawk 172SP",
+   "start": {
+    "lat": 47.896667,
+    "lon": -122.2815,
+    "alt": 609.77,
+    "onGround": true,
+    "heading": -76.77638687860478
+   },
+   "radios": [
+    {
+     "freq": 124.85,
+     "kind": "COM",
+     "source": "FLT comm1standby"
+    },
+    {
+     "freq": 127.3,
+     "kind": "COM",
+     "source": "FLT comm1active"
+    },
+    {
+     "freq": 110.5,
+     "kind": "ILS",
+     "source": "FLT nav1active"
+    },
+    {
+     "freq": 414.0,
+     "kind": "NDB",
+     "source": "FLT adfactive"
+    },
+    {
+     "freq": 113.9,
+     "kind": "VOR",
+     "source": "FLT nav1standby"
+    }
+   ],
+   "runwayPolygons": [],
+   "points": [],
+   "boundaries": [],
+   "usesMarkers": false,
+   "members": []
+  },
+  {
+   "id": "solo/Solo-Private-Traffic Pattern",
+   "level": "solo",
+   "ported": false,
+   "source": "FSX",
+   "script": false,
+   "aircraft": "Cessna Skyhawk 172SP",
+   "start": {
+    "lat": 47.499502,
+    "lon": -122.755998,
+    "alt": 442.76,
+    "onGround": true,
+    "heading": -147.2522469426879
+   },
+   "radios": [
+    {
+     "freq": 124.85,
+     "kind": "COM",
+     "source": "FLT comm1standby"
+    },
+    {
+     "freq": 127.3,
+     "kind": "COM",
+     "source": "FLT comm1active"
+    },
+    {
+     "freq": 110.5,
+     "kind": "ILS",
+     "source": "FLT nav1active"
+    },
+    {
+     "freq": 414.0,
+     "kind": "NDB",
+     "source": "FLT adfactive"
+    },
+    {
+     "freq": 113.9,
+     "kind": "VOR",
+     "source": "FLT nav1standby"
+    }
+   ],
+   "runwayPolygons": [],
+   "points": [],
+   "boundaries": [],
+   "usesMarkers": false,
+   "members": []
+  },
+  {
+   "id": "solo/Solo-Private-Xwind",
+   "level": "solo",
+   "ported": false,
+   "source": "FSX",
+   "script": false,
+   "aircraft": "Cessna Skyhawk 172SP",
+   "start": {
+    "lat": 47.535542,
+    "lon": -122.721225,
+    "alt": 2000.89,
+    "onGround": false,
+    "heading": -146.16238462942826
+   },
+   "radios": [
+    {
+     "freq": 124.85,
+     "kind": "COM",
+     "source": "FLT comm1standby"
+    },
+    {
+     "freq": 127.3,
+     "kind": "COM",
+     "source": "FLT comm1active"
+    },
+    {
+     "freq": 110.5,
+     "kind": "ILS",
+     "source": "FLT nav1active"
+    },
+    {
+     "freq": 414.0,
+     "kind": "NDB",
+     "source": "FLT adfactive"
+    },
+    {
+     "freq": 113.9,
+     "kind": "VOR",
+     "source": "FLT nav1standby"
+    }
+   ],
+   "runwayPolygons": [],
+   "points": [],
+   "boundaries": [],
+   "usesMarkers": false,
+   "members": []
+  },
+  {
+   "id": "atp/atp checkride",
+   "level": "atp",
+   "ported": false,
+   "source": "FSX",
+   "script": true,
+   "aircraft": "Boeing 737-800",
+   "start": {
+    "lat": 45.584376,
+    "lon": -122.568856,
+    "alt": 29.99,
+    "onGround": true,
+    "heading": -60.92094306922217
+   },
+   "radios": [
+    {
+     "freq": 118.05,
+     "kind": "COM",
+     "source": "FLT comm2active"
+    },
+    {
+     "freq": 120.75,
+     "kind": "COM",
+     "source": "FLT comm1active"
+    },
+    {
+     "freq": 124.85,
+     "kind": "COM",
+     "source": "FLT comm1standby"
+    },
+    {
+     "freq": 109.3,
+     "kind": "ILS",
+     "source": "script (sets)"
+    },
+    {
+     "freq": 414.0,
+     "kind": "NDB",
+     "source": "FLT adfactive"
+    },
+    {
+     "freq": 111.8,
+     "kind": "VOR",
+     "source": "FLT nav2active"
+    },
+    {
+     "freq": 113.4,
+     "kind": "VOR",
+     "source": "FLT nav1active"
+    },
+    {
+     "freq": 113.9,
+     "kind": "VOR",
+     "source": "FLT nav1standby"
+    }
+   ],
+   "runwayPolygons": [
+    [
+     [
+      47.92015,
+      -122.2862
+     ],
+     [
+      47.92015,
+      -122.2855
+     ],
+     [
+      47.89543,
+      -122.285
+     ],
+     [
+      47.89543,
+      -122.2856
+     ]
+    ]
+   ],
+   "points": [
+    {
+     "name": "KPAE",
+     "lat": 47.8978,
+     "lon": -122.28528,
+     "source": "constants"
+    }
+   ],
+   "boundaries": [],
+   "usesMarkers": true,
+   "members": [
+    "Aircraft.AbsoluteAGLAltitude",
+    "Aircraft.ADFRadio",
+    "Aircraft.Bank",
+    "Aircraft.COMRadio",
+    "Aircraft.Engine",
+    "Aircraft.GaugeDisplay",
+    "Aircraft.Heading",
+    "Aircraft.IndicatedAirspeed",
+    "Aircraft.NumEngines",
+    "Aircraft.OnGround",
+    "Aircraft.Pitch",
+    "Aircraft.Position",
+    "Aircraft.PressureAltitude",
+    "Aircraft.VerticalSpeed",
+    "Aircraft.VORRadio",
+    "AutoPilot.AutoBrake",
+    "AutoPilot.Master",
+    "Cockpit.EngineController",
+    "Cockpit.FlapsHandlePos",
+    "Cockpit.LandingGearHandlePos",
+    "Cockpit.LandingLightsOn",
+    "Cockpit.marker",
+    "Cockpit.ParkingBrakeOn",
+    "Engine.ManifoldPressure",
+    "Engine.N1",
+    "Engine.RPM",
+    "EngineController.CowlFlaps",
+    "EngineController.Mixture",
+    "EngineController.Prop",
+    "EngineController.Throttle",
+    "Flight.ElapsedTime",
+    "Flight.End",
+    "Flight.FlightAnalysis",
+    "Position.DistanceTo",
+    "Position.Latitude",
+    "Position.Longitude",
+    "Position.MagneticVariation",
+    "Shell.AdvanceSoundQueue",
+    "Shell.GetRemainingSoundTime",
+    "Shell.PlaySound",
+    "Shell.TextMessage",
+    "VORRadio.CourseDeviation",
+    "VORRadio.DMEDistance",
+    "VORRadio.Frequency",
+    "VORRadio.GSDeviation",
+    "VORRadio.OBS",
+    "VORRadio.ToFrom"
+   ]
+  },
+  {
+   "id": "atp/lesson 1",
+   "level": "atp",
+   "ported": false,
+   "source": "FSX",
+   "script": true,
+   "aircraft": "Boeing 737-800",
+   "start": {
+    "lat": 47.431653,
+    "lon": -122.308035,
+    "alt": 436.62,
+    "onGround": true,
+    "heading": 0.34000518798192575
+   },
+   "radios": [
+    {
+     "freq": 118.05,
+     "kind": "COM",
+     "source": "FLT comm2active"
+    },
+    {
+     "freq": 120.75,
+     "kind": "COM",
+     "source": "FLT comm1active"
+    },
+    {
+     "freq": 124.85,
+     "kind": "COM",
+     "source": "FLT comm1standby"
+    },
+    {
+     "freq": 110.3,
+     "kind": "ILS",
+     "source": "script (sets)"
+    },
+    {
+     "freq": 206.0,
+     "kind": "NDB",
+     "source": "FLT adfactive"
+    },
+    {
+     "freq": 110.6,
+     "kind": "VOR",
+     "source": "FLT nav1active"
+    },
+    {
+     "freq": 113.9,
+     "kind": "VOR",
+     "source": "FLT nav1standby"
+    },
+    {
+     "freq": 116.8,
+     "kind": "VOR",
+     "source": "FLT nav2active"
+    }
+   ],
+   "runwayPolygons": [
+    [
+     [
+      47.43128,
+      -122.3083
+     ],
+     [
+      47.46369,
+      -122.308
+     ],
+     [
+      47.46368,
+      -122.3075
+     ],
+     [
+      47.43128,
+      -122.3078
+     ]
+    ]
+   ],
+   "points": [],
+   "boundaries": [],
+   "usesMarkers": false,
+   "members": [
+    "Aircraft.AbsoluteAGLAltitude",
+    "Aircraft.ADFRadio",
+    "Aircraft.Bank",
+    "Aircraft.COMRadio",
+    "Aircraft.Engine",
+    "Aircraft.GaugeDisplay",
+    "Aircraft.Heading",
+    "Aircraft.IndicatedAirspeed",
+    "Aircraft.NumEngines",
+    "Aircraft.OnGround",
+    "Aircraft.Pitch",
+    "Aircraft.Position",
+    "Aircraft.PressureAltitude",
+    "Aircraft.VerticalSpeed",
+    "Aircraft.VORRadio",
+    "AutoPilot.Airspeed",
+    "AutoPilot.AirspeedHold",
+    "AutoPilot.Altitude",
+    "AutoPilot.AltitudeHold",
+    "AutoPilot.ArmAutoThrottle",
+    "AutoPilot.FlightDirectorOn",
+    "AutoPilot.Heading",
+    "AutoPilot.HeadingHold",
+    "AutoPilot.Master",
+    "AutoPilot.NavHold",
+    "Cockpit.EngineController",
+    "Cockpit.FlapsHandlePos",
+    "Cockpit.LandingGearHandlePos",
+    "Cockpit.LandingLightsOn",
+    "Cockpit.ParkingBrakeOn",
+    "Engine.ManifoldPressure",
+    "Engine.N1",
+    "Engine.RPM",
+    "EngineController.CowlFlaps",
+    "EngineController.Mixture",
+    "EngineController.Prop",
+    "EngineController.Throttle",
+    "Flight.ElapsedTime",
+    "Flight.End",
+    "Flight.FlightAnalysis",
+    "Position.Latitude",
+    "Position.Longitude",
+    "Position.MagneticVariation",
+    "Shell.AdvanceSoundQueue",
+    "Shell.GetRemainingSoundTime",
+    "Shell.PlaySound",
+    "Shell.TextMessage",
+    "VORRadio.CourseDeviation",
+    "VORRadio.DMEDistance",
+    "VORRadio.Frequency",
+    "VORRadio.GSDeviation",
+    "VORRadio.OBS",
+    "VORRadio.ToFrom"
+   ]
+  },
+  {
+   "id": "atp/lesson 2",
+   "level": "atp",
+   "ported": false,
+   "source": "FSX",
+   "script": true,
+   "aircraft": "Boeing 737-800",
+   "start": {
+    "lat": 47.696409,
+    "lon": -119.470833,
+    "alt": 27999.86,
+    "onGround": false,
+    "heading": -85.0
+   },
+   "radios": [
+    {
+     "freq": 118.05,
+     "kind": "COM",
+     "source": "FLT comm2active"
+    },
+    {
+     "freq": 124.85,
+     "kind": "COM",
+     "source": "FLT comm2standby"
+    },
+    {
+     "freq": 127.75,
+     "kind": "COM",
+     "source": "FLT comm1active"
+    },
+    {
+     "freq": 131.575,
+     "kind": "COM",
+     "source": "FLT comm1standby"
+    },
+    {
+     "freq": 110.3,
+     "kind": "ILS",
+     "source": "script (sets standby)"
+    },
+    {
+     "freq": 110.5,
+     "kind": "ILS",
+     "source": "FLT nav1standby"
+    },
+    {
+     "freq": 414.0,
+     "kind": "NDB",
+     "source": "FLT adfactive"
+    },
+    {
+     "freq": 110.6,
+     "kind": "VOR",
+     "source": "script (sets)"
+    },
+    {
+     "freq": 113.9,
+     "kind": "VOR",
+     "source": "FLT nav2standby"
+    },
+    {
+     "freq": 115.5,
+     "kind": "VOR",
+     "source": "FLT nav1active"
+    },
+    {
+     "freq": 116.8,
+     "kind": "VOR",
+     "source": "FLT nav2active"
+    }
+   ],
+   "runwayPolygons": [
+    [
+     [
+      47.43128,
+      -122.3083
+     ],
+     [
+      47.46369,
+      -122.308
+     ],
+     [
+      47.46368,
+      -122.3075
+     ],
+     [
+      47.43128,
+      -122.3078
+     ]
+    ]
+   ],
+   "points": [],
+   "boundaries": [],
+   "usesMarkers": false,
+   "members": [
+    "Aircraft.AbsoluteAGLAltitude",
+    "Aircraft.ADFRadio",
+    "Aircraft.Bank",
+    "Aircraft.COMRadio",
+    "Aircraft.Engine",
+    "Aircraft.GaugeDisplay",
+    "Aircraft.Heading",
+    "Aircraft.IndicatedAirspeed",
+    "Aircraft.NumEngines",
+    "Aircraft.OnGround",
+    "Aircraft.Pitch",
+    "Aircraft.Position",
+    "Aircraft.PressureAltitude",
+    "Aircraft.VerticalSpeed",
+    "Aircraft.VORRadio",
+    "AutoPilot.ArmAutoThrottle",
+    "AutoPilot.Heading",
+    "AutoPilot.Master",
+    "Cockpit.EngineController",
+    "Cockpit.FlapsHandlePos",
+    "Cockpit.LandingGearHandlePos",
+    "Cockpit.LandingLightsOn",
+    "Cockpit.ParkingBrakeOn",
+    "Engine.ManifoldPressure",
+    "Engine.N1",
+    "Engine.RPM",
+    "EngineController.CowlFlaps",
+    "EngineController.Mixture",
+    "EngineController.Prop",
+    "EngineController.Throttle",
+    "Flight.ElapsedTime",
+    "Flight.End",
+    "Flight.FlightAnalysis",
+    "Position.Latitude",
+    "Position.Longitude",
+    "Position.MagneticVariation",
+    "Shell.AdvanceSoundQueue",
+    "Shell.GetRemainingSoundTime",
+    "Shell.PlaySound",
+    "Shell.TextMessage",
+    "VORRadio.CourseDeviation",
+    "VORRadio.DMEDistance",
+    "VORRadio.Frequency",
+    "VORRadio.GSDeviation",
+    "VORRadio.OBS",
+    "VORRadio.StandbyFrequency",
+    "VORRadio.ToFrom"
+   ]
+  },
+  {
+   "id": "atp/lesson 3",
+   "level": "atp",
+   "ported": false,
+   "source": "FSX",
+   "script": true,
+   "aircraft": "Boeing 737-800",
+   "start": {
+    "lat": 46.638671,
+    "lon": -122.918172,
+    "alt": 18000.22,
+    "onGround": false,
+    "heading": 3.3532925905275044
+   },
+   "radios": [
+    {
+     "freq": 118.05,
+     "kind": "COM",
+     "source": "FLT comm2active"
+    },
+    {
+     "freq": 120.75,
+     "kind": "COM",
+     "source": "FLT comm1active"
+    },
+    {
+     "freq": 124.85,
+     "kind": "COM",
+     "source": "FLT comm1standby"
+    },
+    {
+     "freq": 110.5,
+     "kind": "ILS",
+     "source": "FLT nav1standby"
+    },
+    {
+     "freq": 110.9,
+     "kind": "ILS",
+     "source": "script (sets standby)"
+    },
+    {
+     "freq": 414.0,
+     "kind": "NDB",
+     "source": "FLT adfactive"
+    },
+    {
+     "freq": 113.4,
+     "kind": "VOR",
+     "source": "FLT nav1active"
+    },
+    {
+     "freq": 113.9,
+     "kind": "VOR",
+     "source": "FLT nav2standby"
+    },
+    {
+     "freq": 116.8,
+     "kind": "VOR",
+     "source": "FLT nav2active"
+    }
+   ],
+   "runwayPolygons": [
+    [
+     [
+      47.54041,
+      -122.3117
+     ],
+     [
+      47.54067,
+      -122.311
+     ],
+     [
+      47.51877,
+      -122.2925
+     ],
+     [
+      47.5185,
+      -122.2932
+     ]
+    ]
+   ],
+   "points": [
+    {
+     "name": "kSEA",
+     "lat": 47.4353889,
+     "lon": -122.3096111,
+     "source": "constants"
+    },
+    {
+     "name": "kNOLLA",
+     "lat": 47.6324,
+     "lon": -122.38952,
+     "source": "constants"
+    }
+   ],
+   "boundaries": [],
+   "usesMarkers": false,
+   "members": [
+    "Aircraft.AbsoluteAGLAltitude",
+    "Aircraft.ADFRadio",
+    "Aircraft.Bank",
+    "Aircraft.COMRadio",
+    "Aircraft.Engine",
+    "Aircraft.GaugeDisplay",
+    "Aircraft.Heading",
+    "Aircraft.IndicatedAirspeed",
+    "Aircraft.NumEngines",
+    "Aircraft.OnGround",
+    "Aircraft.Pitch",
+    "Aircraft.Position",
+    "Aircraft.PressureAltitude",
+    "Aircraft.VerticalSpeed",
+    "Aircraft.VORRadio",
+    "AutoPilot.ArmAutoThrottle",
+    "AutoPilot.Heading",
+    "AutoPilot.MASTER",
+    "AutoPilot.Master",
+    "Cockpit.EngineController",
+    "Cockpit.FlapsHandlePos",
+    "Cockpit.LandingGearHandlePos",
+    "Cockpit.LandingLightsOn",
+    "Cockpit.ParkingBrakeOn",
+    "Engine.ManifoldPressure",
+    "Engine.N1",
+    "Engine.RPM",
+    "EngineController.CowlFlaps",
+    "EngineController.Mixture",
+    "EngineController.Prop",
+    "EngineController.Throttle",
+    "Flight.ElapsedTime",
+    "Flight.End",
+    "Flight.FlightAnalysis",
+    "Position.DistanceTo",
+    "Position.Latitude",
+    "Position.Longitude",
+    "Position.MagneticVariation",
+    "Shell.AdvanceSoundQueue",
+    "Shell.GetRemainingSoundTime",
+    "Shell.PlaySound",
+    "Shell.TextMessage",
+    "VORRadio.CourseDeviation",
+    "VORRadio.DMEDistance",
+    "VORRadio.Frequency",
+    "VORRadio.GSDeviation",
+    "VORRadio.OBS",
+    "VORRadio.StandbyFrequency",
+    "VORRadio.ToFrom"
+   ]
+  },
+  {
+   "id": "comm/commercial checkride",
+   "level": "comm",
+   "ported": false,
+   "source": "FSX",
+   "script": true,
+   "aircraft": "Beech Baron 58",
+   "start": {
+    "lat": 47.499501,
+    "lon": -122.755999,
+    "alt": 442.44,
+    "onGround": true,
+    "heading": -147.25227741338028
+   },
+   "radios": [
+    {
+     "freq": 118.05,
+     "kind": "COM",
+     "source": "FLT comm2active"
+    },
+    {
+     "freq": 120.75,
+     "kind": "COM",
+     "source": "FLT comm1active"
+    },
+    {
+     "freq": 124.85,
+     "kind": "COM",
+     "source": "FLT comm1standby"
+    },
+    {
+     "freq": 414.0,
+     "kind": "NDB",
+     "source": "FLT adfactive"
+    },
+    {
+     "freq": 113.4,
+     "kind": "VOR",
+     "source": "FLT nav1active"
+    },
+    {
+     "freq": 113.9,
+     "kind": "VOR",
+     "source": "FLT nav1standby"
+    },
+    {
+     "freq": 116.8,
+     "kind": "VOR",
+     "source": "FLT nav2active"
+    }
+   ],
+   "runwayPolygons": [
+    [
+     [
+      47.90705,
+      -122.103228
+     ],
+     [
+      47.907074,
+      -122.10309
+     ],
+     [
+      47.901838,
+      -122.101014
+     ],
+     [
+      47.901813,
+      -122.101156
+     ]
+    ],
+    [
+     [
+      47.92015,
+      -122.2862
+     ],
+     [
+      47.92015,
+      -122.2855
+     ],
+     [
+      47.89543,
+      -122.285
+     ],
+     [
+      47.89543,
+      -122.2856
+     ]
+    ],
+    [
+     [
+      47.91034,
+      -122.2869
+     ],
+     [
+      47.91049,
+      -122.2867
+     ],
+     [
+      47.90187,
+      -122.2735
+     ],
+     [
+      47.90172,
+      -122.2737
+     ]
+    ],
+    [
+     [
+      47.90642,
+      -122.2719
+     ],
+     [
+      47.90642,
+      -122.2715
+     ],
+     [
+      47.8982,
+      -122.2714
+     ],
+     [
+      47.8982,
+      -122.2718
+     ]
+    ]
+   ],
+   "points": [
+    {
+     "name": "kHarvey",
+     "lat": 47.9081531,
+     "lon": -122.1054072,
+     "source": "constants"
+    },
+    {
+     "name": "kPaine",
+     "lat": 47.9063417,
+     "lon": -122.2815639,
+     "source": "constants"
+    }
+   ],
+   "boundaries": [],
+   "usesMarkers": false,
+   "members": [
+    "Aircraft.AbsoluteAGLAltitude",
+    "Aircraft.ADFRadio",
+    "Aircraft.Autopilot",
+    "Aircraft.Bank",
+    "Aircraft.Cockpit",
+    "Aircraft.COMRadio",
+    "Aircraft.Engine",
+    "Aircraft.GaugeDisplay",
+    "Aircraft.Heading",
+    "Aircraft.IndicatedAirspeed",
+    "Aircraft.NumEngines",
+    "Aircraft.OnGround",
+    "Aircraft.Pitch",
+    "Aircraft.Position",
+    "Aircraft.PressureAltitude",
+    "Aircraft.VerticalSpeed",
+    "Aircraft.VORRadio",
+    "AutoPilot.Heading",
+    "AutoPilot.Master",
+    "Cockpit.EngineController",
+    "Cockpit.FlapsHandlePos",
+    "Cockpit.LandingGearHandlePos",
+    "Cockpit.LandingLightsOn",
+    "Cockpit.ParkingBrakeOn",
+    "Engine.ManifoldPressure",
+    "Engine.N1",
+    "Engine.RPM",
+    "EngineController.CowlFlaps",
+    "EngineController.Mixture",
+    "EngineController.Prop",
+    "EngineController.Throttle",
+    "Flight.ElapsedTime",
+    "Flight.End",
+    "Flight.FlightAnalysis",
+    "Position.BearingTo",
+    "Position.DistanceTo",
+    "Position.Latitude",
+    "Position.Longitude",
+    "Position.MagneticVariation",
+    "Shell.AdvanceSoundQueue",
+    "Shell.GetRemainingSoundTime",
+    "Shell.PlaySound",
+    "Shell.TextMessage",
+    "VORRadio.CourseDeviation",
+    "VORRadio.DMEDistance",
+    "VORRadio.GSDeviation",
+    "VORRadio.OBS",
+    "VORRadio.ToFrom",
+    "World.AircraftByID",
+    "World.CurrentFlight"
+   ]
+  },
+  {
+   "id": "comm/lesson 1",
+   "level": "comm",
+   "ported": false,
+   "source": "FSX",
+   "script": true,
+   "aircraft": "Beech Baron 58",
+   "start": {
+    "lat": 47.499502,
+    "lon": -122.755998,
+    "alt": 425.99,
+    "onGround": true,
+    "heading": -147.2522469426879
+   },
+   "radios": [
+    {
+     "freq": 118.05,
+     "kind": "COM",
+     "source": "FLT comm2active"
+    },
+    {
+     "freq": 120.75,
+     "kind": "COM",
+     "source": "FLT comm1active"
+    },
+    {
+     "freq": 124.85,
+     "kind": "COM",
+     "source": "FLT comm1standby"
+    },
+    {
+     "freq": 414.0,
+     "kind": "NDB",
+     "source": "FLT adfactive"
+    },
+    {
+     "freq": 110.6,
+     "kind": "VOR",
+     "source": "FLT nav1active"
+    },
+    {
+     "freq": 113.9,
+     "kind": "VOR",
+     "source": "FLT nav2active"
+    },
+    {
+     "freq": 116.8,
+     "kind": "VOR",
+     "source": "FLT nav1standby"
+    }
+   ],
+   "runwayPolygons": [
+    [
+     [
+      47.49979,
+      -122.7554
+     ],
+     [
+      47.5,
+      -122.7559
+     ],
+     [
+      47.48573,
+      -122.7695
+     ],
+     [
+      47.48552,
+      -122.769
+     ]
+    ]
+   ],
+   "points": [],
+   "boundaries": [],
+   "usesMarkers": false,
+   "members": [
+    "Aircraft.AbsoluteAGLAltitude",
+    "Aircraft.ADFRadio",
+    "Aircraft.Bank",
+    "Aircraft.COMRadio",
+    "Aircraft.Engine",
+    "Aircraft.GaugeDisplay",
+    "Aircraft.Heading",
+    "Aircraft.IndicatedAirspeed",
+    "Aircraft.NumEngines",
+    "Aircraft.OnGround",
+    "Aircraft.Pitch",
+    "Aircraft.Position",
+    "Aircraft.PressureAltitude",
+    "Aircraft.VerticalSpeed",
+    "Aircraft.VORRadio",
+    "AutoPilot.Altitude",
+    "AutoPilot.AltitudeHold",
+    "AutoPilot.Heading",
+    "AutoPilot.HeadingHold",
+    "AutoPilot.Master",
+    "Cockpit.EngineController",
+    "Cockpit.FlapsHandlePos",
+    "Cockpit.LandingGearHandlePos",
+    "Cockpit.LandingLightsOn",
+    "Cockpit.ParkingBrakeOn",
+    "Engine.ManifoldPressure",
+    "Engine.N1",
+    "Engine.RPM",
+    "EngineController.CowlFlaps",
+    "EngineController.Mixture",
+    "EngineController.Prop",
+    "EngineController.Throttle",
+    "Flight.ElapsedTime",
+    "Flight.End",
+    "Flight.FlightAnalysis",
+    "Position.Latitude",
+    "Position.Longitude",
+    "Position.MagneticVariation",
+    "Shell.AdvanceSoundQueue",
+    "Shell.GetRemainingSoundTime",
+    "Shell.PlaySound",
+    "Shell.TextMessage",
+    "VORRadio.CourseDeviation",
+    "VORRadio.DMEDistance",
+    "VORRadio.GSDeviation",
+    "VORRadio.OBS",
+    "VORRadio.ToFrom"
+   ]
+  },
+  {
+   "id": "comm/lesson 2",
+   "level": "comm",
+   "ported": false,
+   "source": "FSX",
+   "script": true,
+   "aircraft": "Beech Baron 58",
+   "start": {
+    "lat": 47.514833,
+    "lon": -120.488333,
+    "alt": 853.0,
+    "onGround": true,
+    "heading": 90.00137332877814
+   },
+   "radios": [
+    {
+     "freq": 118.05,
+     "kind": "COM",
+     "source": "FLT comm2active"
+    },
+    {
+     "freq": 120.75,
+     "kind": "COM",
+     "source": "FLT comm1active"
+    },
+    {
+     "freq": 124.85,
+     "kind": "COM",
+     "source": "FLT comm1standby"
+    },
+    {
+     "freq": 414.0,
+     "kind": "NDB",
+     "source": "FLT adfactive"
+    },
+    {
+     "freq": 110.6,
+     "kind": "VOR",
+     "source": "FLT nav1active"
+    },
+    {
+     "freq": 113.9,
+     "kind": "VOR",
+     "source": "FLT nav1standby"
+    },
+    {
+     "freq": 116.8,
+     "kind": "VOR",
+     "source": "FLT nav2active"
+    }
+   ],
+   "runwayPolygons": [
+    [
+     [
+      47.51491,
+      -120.4885
+     ],
+     [
+      47.5149,
+      -120.4812
+     ],
+     [
+      47.51478,
+      -120.4811
+     ],
+     [
+      47.51479,
+      -120.4884
+     ]
+    ]
+   ],
+   "points": [],
+   "boundaries": [
+    {
+     "axis": "lon",
+     "op": ">=",
+     "value": -120.48,
+     "var": "nlon"
+    }
+   ],
+   "usesMarkers": false,
+   "members": [
+    "Aircraft.AbsoluteAGLAltitude",
+    "Aircraft.ADFRadio",
+    "Aircraft.Bank",
+    "Aircraft.COMRadio",
+    "Aircraft.Engine",
+    "Aircraft.GaugeDisplay",
+    "Aircraft.Heading",
+    "Aircraft.IndicatedAirspeed",
+    "Aircraft.NumEngines",
+    "Aircraft.OnGround",
+    "Aircraft.Pitch",
+    "Aircraft.Position",
+    "Aircraft.PressureAltitude",
+    "Aircraft.VerticalSpeed",
+    "Aircraft.VORRadio",
+    "AutoPilot.Heading",
+    "AutoPilot.Master",
+    "Cockpit.EngineController",
+    "Cockpit.FlapsHandlePos",
+    "Cockpit.LandingGearHandlePos",
+    "Cockpit.LandingLightsOn",
+    "Cockpit.ParkingBrakeOn",
+    "Engine.ManifoldPressure",
+    "Engine.N1",
+    "Engine.RPM",
+    "EngineController.CowlFlaps",
+    "EngineController.Mixture",
+    "EngineController.Prop",
+    "EngineController.Throttle",
+    "Flight.ElapsedTime",
+    "Flight.End",
+    "Flight.FlightAnalysis",
+    "Position.BearingTo",
+    "Position.DistanceTo",
+    "Position.Latitude",
+    "Position.Longitude",
+    "Position.MagneticVariation",
+    "Shell.AdvanceSoundQueue",
+    "Shell.GetRemainingSoundTime",
+    "Shell.PlaySound",
+    "Shell.TextMessage",
+    "VORRadio.CourseDeviation",
+    "VORRadio.DMEDistance",
+    "VORRadio.GSDeviation",
+    "VORRadio.OBS",
+    "VORRadio.ToFrom"
+   ]
+  },
+  {
+   "id": "comm/lesson 3",
+   "level": "comm",
+   "ported": false,
+   "source": "FSX",
+   "script": true,
+   "aircraft": "Beech Baron 58",
+   "start": {
+    "lat": 47.8885,
+    "lon": -122.416833,
+    "alt": 8100.0,
+    "onGround": false,
+    "heading": 105.0
+   },
+   "radios": [
+    {
+     "freq": 118.05,
+     "kind": "COM",
+     "source": "FLT comm2active"
+    },
+    {
+     "freq": 120.75,
+     "kind": "COM",
+     "source": "FLT comm1active"
+    },
+    {
+     "freq": 124.85,
+     "kind": "COM",
+     "source": "FLT comm1standby"
+    },
+    {
+     "freq": 110.5,
+     "kind": "ILS",
+     "source": "FLT nav1standby"
+    },
+    {
+     "freq": 414.0,
+     "kind": "NDB",
+     "source": "FLT adfactive"
+    },
+    {
+     "freq": 110.6,
+     "kind": "VOR",
+     "source": "FLT nav1active"
+    },
+    {
+     "freq": 113.9,
+     "kind": "VOR",
+     "source": "FLT nav2standby"
+    },
+    {
+     "freq": 116.8,
+     "kind": "VOR",
+     "source": "FLT nav2active"
+    }
+   ],
+   "runwayPolygons": [
+    [
+     [
+      47.92015,
+      -122.2862
+     ],
+     [
+      47.92015,
+      -122.2855
+     ],
+     [
+      47.89543,
+      -122.285
+     ],
+     [
+      47.89543,
+      -122.2856
+     ]
+    ],
+    [
+     [
+      47.91034,
+      -122.2869
+     ],
+     [
+      47.91049,
+      -122.2867
+     ],
+     [
+      47.90187,
+      -122.2735
+     ],
+     [
+      47.90172,
+      -122.2737
+     ]
+    ],
+    [
+     [
+      47.90642,
+      -122.2719
+     ],
+     [
+      47.90642,
+      -122.2715
+     ],
+     [
+      47.8982,
+      -122.2714
+     ],
+     [
+      47.8982,
+      -122.2718
+     ]
+    ],
+    [
+     [
+      47.92249,
+      -122.2862
+     ],
+     [
+      47.9225,
+      -122.2856
+     ],
+     [
+      47.89778,
+      -122.285
+     ],
+     [
+      47.89778,
+      -122.2856
+     ]
+    ],
+    [
+     [
+      47.91035,
+      -122.2868
+     ],
+     [
+      47.91045,
+      -122.2867
+     ],
+     [
+      47.90186,
+      -122.2735
+     ],
+     [
+      47.90175,
+      -122.2737
+     ]
+    ],
+    [
+     [
+      47.9064,
+      -122.2718
+     ],
+     [
+      47.9064,
+      -122.2716
+     ],
+     [
+      47.89822,
+      -122.2715
+     ],
+     [
+      47.89821,
+      -122.2717
+     ]
+    ]
+   ],
+   "points": [
+    {
+     "name": "BearingTo literal",
+     "lat": 47.91437,
+     "lon": -122.2796,
+     "source": "script"
+    }
+   ],
+   "boundaries": [],
+   "usesMarkers": false,
+   "members": [
+    "Aircraft.AbsoluteAGLAltitude",
+    "Aircraft.ADFRadio",
+    "Aircraft.Bank",
+    "Aircraft.COMRadio",
+    "Aircraft.Engine",
+    "Aircraft.GaugeDisplay",
+    "Aircraft.Heading",
+    "Aircraft.IndicatedAirspeed",
+    "Aircraft.NumEngines",
+    "Aircraft.OnGround",
+    "Aircraft.Pitch",
+    "Aircraft.Position",
+    "Aircraft.PressureAltitude",
+    "Aircraft.VerticalSpeed",
+    "Aircraft.VORRadio",
+    "AutoPilot.Master",
+    "Cockpit.EngineController",
+    "Cockpit.FlapsHandlePos",
+    "Cockpit.LandingGearHandlePos",
+    "Cockpit.LandingLightsOn",
+    "Cockpit.ParkingBrakeOn",
+    "Engine.ManifoldPressure",
+    "Engine.N1",
+    "Engine.RPM",
+    "EngineController.CowlFlaps",
+    "EngineController.Mixture",
+    "EngineController.Prop",
+    "EngineController.Throttle",
+    "Flight.ElapsedTime",
+    "Flight.End",
+    "Flight.FlightAnalysis",
+    "Position.BearingTo",
+    "Position.DistanceTo",
+    "Position.Latitude",
+    "Position.Longitude",
+    "Position.MagneticVariation",
+    "Shell.AdvanceSoundQueue",
+    "Shell.GetRemainingSoundTime",
+    "Shell.PlaySound",
+    "Shell.TextMessage",
+    "VORRadio.CourseDeviation",
+    "VORRadio.DMEDistance",
+    "VORRadio.Frequency",
+    "VORRadio.GSDeviation",
+    "VORRadio.OBS",
+    "VORRadio.ToFrom"
+   ]
+  },
+  {
+   "id": "instr/Lesson 1",
+   "level": "instr",
+   "ported": true,
+   "source": "FSX",
+   "script": true,
+   "aircraft": "Cessna Skyhawk 172SP",
+   "start": {
+    "lat": 47.971359,
+    "lon": -122.487185,
+    "alt": 2999.33,
+    "onGround": false,
+    "heading": 110.524884
+   },
+   "radios": [
+    {
+     "freq": 118.05,
+     "kind": "COM",
+     "source": "FLT comm2active"
+    },
+    {
+     "freq": 120.75,
+     "kind": "COM",
+     "source": "FLT comm1active"
+    },
+    {
+     "freq": 124.85,
+     "kind": "COM",
+     "source": "FLT comm1standby"
+    },
+    {
+     "freq": 262.0,
+     "kind": "NDB",
+     "source": "FLT adfactive"
+    },
+    {
+     "freq": 110.6,
+     "kind": "VOR",
+     "source": "FLT nav1active"
+    },
+    {
+     "freq": 111.0,
+     "kind": "VOR",
+     "source": "FLT nav1standby"
+    },
+    {
+     "freq": 116.8,
+     "kind": "VOR",
+     "source": "FLT nav2standby"
+    }
+   ],
+   "runwayPolygons": [
+    [
+     [
+      47.92015,
+      -122.2862
+     ],
+     [
+      47.92015,
+      -122.2855
+     ],
+     [
+      47.89543,
+      -122.285
+     ],
+     [
+      47.89543,
+      -122.2856
+     ]
+    ]
+   ],
+   "points": [],
+   "boundaries": [],
+   "usesMarkers": false,
+   "members": [
+    "Aircraft.AbsoluteAGLAltitude",
+    "Aircraft.ADFRadio",
+    "Aircraft.Bank",
+    "Aircraft.COMRadio",
+    "Aircraft.Engine",
+    "Aircraft.GaugeDisplay",
+    "Aircraft.Heading",
+    "Aircraft.IndicatedAirspeed",
+    "Aircraft.NumEngines",
+    "Aircraft.OnGround",
+    "Aircraft.Pitch",
+    "Aircraft.Position",
+    "Aircraft.PressureAltitude",
+    "Aircraft.Track",
+    "Aircraft.VerticalSpeed",
+    "Aircraft.VORRadio",
+    "AutoPilot.Altitude",
+    "AutoPilot.AltitudeHold",
+    "AutoPilot.Heading",
+    "AutoPilot.Master",
+    "Cockpit.EngineController",
+    "Cockpit.FlapsHandlePos",
+    "Cockpit.LandingGearHandlePos",
+    "Cockpit.LandingLightsOn",
+    "Cockpit.ParkingBrakeOn",
+    "Engine.ManifoldPressure",
+    "Engine.N1",
+    "Engine.RPM",
+    "EngineController.CowlFlaps",
+    "EngineController.Mixture",
+    "EngineController.Prop",
+    "EngineController.Throttle",
+    "Flight.ElapsedTime",
+    "Flight.End",
+    "Flight.FlightAnalysis",
+    "Position.Latitude",
+    "Position.Longitude",
+    "Position.MagneticVariation",
+    "Shell.AdvanceSoundQueue",
+    "Shell.GetRemainingSoundTime",
+    "Shell.PlaySound",
+    "Shell.TextMessage",
+    "VORRadio.CourseDeviation",
+    "VORRadio.DMEDistance",
+    "VORRadio.GSDeviation",
+    "VORRadio.OBS",
+    "VORRadio.ToFrom"
+   ]
+  },
+  {
+   "id": "instr/Lesson 2",
+   "level": "instr",
+   "ported": true,
+   "source": "FSX",
+   "script": true,
+   "aircraft": "Cessna Skyhawk 172SP",
+   "start": {
+    "lat": 47.690231,
+    "lon": -122.506007,
+    "alt": 2200.0,
+    "onGround": false,
+    "heading": 104.987086
+   },
+   "radios": [
+    {
+     "freq": 118.05,
+     "kind": "COM",
+     "source": "FLT comm2active"
+    },
+    {
+     "freq": 120.75,
+     "kind": "COM",
+     "source": "FLT comm1active"
+    },
+    {
+     "freq": 124.85,
+     "kind": "COM",
+     "source": "FLT comm1standby"
+    },
+    {
+     "freq": 110.9,
+     "kind": "ILS",
+     "source": "FLT nav1active"
+    },
+    {
+     "freq": 362.0,
+     "kind": "NDB",
+     "source": "FLT adfactive"
+    },
+    {
+     "freq": 113.9,
+     "kind": "VOR",
+     "source": "FLT nav1standby"
+    },
+    {
+     "freq": 116.8,
+     "kind": "VOR",
+     "source": "FLT nav2active"
+    }
+   ],
+   "runwayPolygons": [
+    [
+     [
+      47.540419,
+      -122.312055
+     ],
+     [
+      47.540706,
+      -122.311311
+     ],
+     [
+      47.518717,
+      -122.292775
+     ],
+     [
+      47.518438,
+      -122.293496
+     ]
+    ]
+   ],
+   "points": [],
+   "boundaries": [],
+   "usesMarkers": true,
+   "members": [
+    "Aircraft.AbsoluteAGLAltitude",
+    "Aircraft.ADFRadio",
+    "Aircraft.Autopilot",
+    "Aircraft.Bank",
+    "Aircraft.Cockpit",
+    "Aircraft.COMRadio",
+    "Aircraft.Engine",
+    "Aircraft.GaugeDisplay",
+    "Aircraft.Heading",
+    "Aircraft.IndicatedAirspeed",
+    "Aircraft.NumEngines",
+    "Aircraft.OnGround",
+    "Aircraft.Pitch",
+    "Aircraft.Position",
+    "Aircraft.PressureAltitude",
+    "Aircraft.VerticalSpeed",
+    "Aircraft.VORRadio",
+    "AutoPilot.Master",
+    "Cockpit.EngineController",
+    "Cockpit.FlapsHandlePos",
+    "Cockpit.LandingGearHandlePos",
+    "Cockpit.LandingLightsOn",
+    "Cockpit.Marker",
+    "Cockpit.ParkingBrakeOn",
+    "Engine.ManifoldPressure",
+    "Engine.N1",
+    "Engine.RPM",
+    "EngineController.CowlFlaps",
+    "EngineController.Mixture",
+    "EngineController.Prop",
+    "EngineController.Throttle",
+    "Flight.ElapsedTime",
+    "Flight.End",
+    "Flight.FlightAnalysis",
+    "Position.Latitude",
+    "Position.Longitude",
+    "Position.MagneticVariation",
+    "Shell.AdvanceSoundQueue",
+    "Shell.GetRemainingSoundTime",
+    "Shell.PlaySound",
+    "Shell.TextMessage",
+    "VORRadio.CourseDeviation",
+    "VORRadio.DMEDistance",
+    "VORRadio.GSDeviation",
+    "VORRadio.OBS",
+    "VORRadio.ToFrom",
+    "World.AircraftByID",
+    "World.CurrentFlight"
+   ]
+  },
+  {
+   "id": "instr/Lesson 3",
+   "level": "instr",
+   "ported": true,
+   "source": "FSX",
+   "script": true,
+   "aircraft": "Cessna Skyhawk 172SP",
+   "start": {
+    "lat": 47.854333,
+    "lon": -122.3125,
+    "alt": 4001.98,
+    "onGround": false,
+    "heading": 20.39018
+   },
+   "radios": [
+    {
+     "freq": 118.05,
+     "kind": "COM",
+     "source": "FLT comm2active"
+    },
+    {
+     "freq": 120.75,
+     "kind": "COM",
+     "source": "FLT comm1active"
+    },
+    {
+     "freq": 124.85,
+     "kind": "COM",
+     "source": "FLT comm1standby"
+    },
+    {
+     "freq": 262.0,
+     "kind": "NDB",
+     "source": "FLT adfactive"
+    },
+    {
+     "freq": 110.6,
+     "kind": "VOR",
+     "source": "FLT nav1active"
+    },
+    {
+     "freq": 111.0,
+     "kind": "VOR",
+     "source": "FLT nav1standby"
+    },
+    {
+     "freq": 113.9,
+     "kind": "VOR",
+     "source": "FLT nav2standby"
+    }
+   ],
+   "runwayPolygons": [],
+   "points": [],
+   "boundaries": [],
+   "usesMarkers": false,
+   "members": [
+    "Aircraft.AbsoluteAGLAltitude",
+    "Aircraft.ADFRadio",
+    "Aircraft.Bank",
+    "Aircraft.COMRadio",
+    "Aircraft.Engine",
+    "Aircraft.GaugeDisplay",
+    "Aircraft.Heading",
+    "Aircraft.IndicatedAirspeed",
+    "Aircraft.NumEngines",
+    "Aircraft.OnGround",
+    "Aircraft.Pitch",
+    "Aircraft.Position",
+    "Aircraft.PressureAltitude",
+    "Aircraft.VerticalSpeed",
+    "Aircraft.VORRadio",
+    "AutoPilot.Heading",
+    "AutoPilot.Master",
+    "Cockpit.EngineController",
+    "Cockpit.FlapsHandlePos",
+    "Cockpit.LandingGearHandlePos",
+    "Cockpit.LandingLightsOn",
+    "Cockpit.ParkingBrakeOn",
+    "Engine.ManifoldPressure",
+    "Engine.N1",
+    "Engine.RPM",
+    "EngineController.CowlFlaps",
+    "EngineController.Mixture",
+    "EngineController.Prop",
+    "EngineController.Throttle",
+    "Flight.ElapsedTime",
+    "Flight.End",
+    "Flight.FlightAnalysis",
+    "Position.Latitude",
+    "Position.Longitude",
+    "Position.MagneticVariation",
+    "Shell.AdvanceSoundQueue",
+    "Shell.GetRemainingSoundTime",
+    "Shell.PlaySound",
+    "Shell.TextMessage",
+    "VORRadio.CourseDeviation",
+    "VORRadio.DMEDistance",
+    "VORRadio.GSDeviation",
+    "VORRadio.OBS",
+    "VORRadio.ToFrom"
+   ]
+  },
+  {
+   "id": "instr/Rating Checkride",
+   "level": "instr",
+   "ported": true,
+   "source": "FSX",
+   "script": true,
+   "aircraft": "Cessna Skyhawk 172SP",
+   "start": {
+    "lat": 47.062359,
+    "lon": -122.384836,
+    "alt": 4997.39,
+    "onGround": false,
+    "heading": 80.477704
+   },
+   "radios": [
+    {
+     "freq": 118.05,
+     "kind": "COM",
+     "source": "FLT comm2active"
+    },
+    {
+     "freq": 120.75,
+     "kind": "COM",
+     "source": "FLT comm1active"
+    },
+    {
+     "freq": 124.85,
+     "kind": "COM",
+     "source": "FLT comm1standby"
+    },
+    {
+     "freq": 110.9,
+     "kind": "ILS",
+     "source": "script (sets)"
+    },
+    {
+     "freq": 281.0,
+     "kind": "NDB",
+     "source": "script (sets)"
+    },
+    {
+     "freq": 362.0,
+     "kind": "NDB",
+     "source": "script (sets)"
+    },
+    {
+     "freq": 367.0,
+     "kind": "NDB",
+     "source": "FLT adfactive"
+    },
+    {
+     "freq": 111.8,
+     "kind": "VOR",
+     "source": "FLT nav1active"
+    },
+    {
+     "freq": 116.8,
+     "kind": "VOR",
+     "source": "script (sets)"
+    }
+   ],
+   "runwayPolygons": [
+    [
+     [
+      47.54041,
+      -122.3117
+     ],
+     [
+      47.54067,
+      -122.311
+     ],
+     [
+      47.51498,
+      -122.2893
+     ],
+     [
+      47.51472,
+      -122.29
+     ]
+    ]
+   ],
+   "points": [
+    {
+     "name": "kSEA",
+     "lat": 47.4353889,
+     "lon": -122.3096111,
+     "source": "constants"
+    },
+    {
+     "name": "kPARKK",
+     "lat": 47.5324,
+     "lon": -122.30694,
+     "source": "constants"
+    },
+    {
+     "name": "kNOLLA",
+     "lat": 47.6324,
+     "lon": -122.38952,
+     "source": "constants"
+    }
+   ],
+   "boundaries": [],
+   "usesMarkers": true,
+   "members": [
+    "ADFRadio.Frequency",
+    "Aircraft.AbsoluteAGLAltitude",
+    "Aircraft.ADFRadio",
+    "Aircraft.Autopilot",
+    "Aircraft.Bank",
+    "Aircraft.Cockpit",
+    "Aircraft.COMRadio",
+    "Aircraft.Engine",
+    "Aircraft.GaugeDisplay",
+    "Aircraft.Heading",
+    "Aircraft.IndicatedAirspeed",
+    "Aircraft.NumEngines",
+    "Aircraft.OnGround",
+    "Aircraft.Pitch",
+    "Aircraft.Position",
+    "Aircraft.PressureAltitude",
+    "Aircraft.VerticalSpeed",
+    "Aircraft.VORRadio",
+    "AutoPilot.Altitude",
+    "AutoPilot.AltitudeHold",
+    "AutoPilot.Heading",
+    "AutoPilot.HeadingHold",
+    "AutoPilot.Master",
+    "AutoPilot.NavHold",
+    "Cockpit.EngineController",
+    "Cockpit.FlapsHandlePos",
+    "Cockpit.LandingGearHandlePos",
+    "Cockpit.LandingLightsOn",
+    "Cockpit.marker",
+    "Cockpit.ParkingBrakeOn",
+    "Engine.ManifoldPressure",
+    "Engine.N1",
+    "Engine.RPM",
+    "EngineController.CowlFlaps",
+    "EngineController.Mixture",
+    "EngineController.Prop",
+    "EngineController.Throttle",
+    "Flight.ElapsedTime",
+    "Flight.End",
+    "Flight.FlightAnalysis",
+    "Position.DistanceTo",
+    "Position.Latitude",
+    "Position.Longitude",
+    "Position.MagneticVariation",
+    "Shell.AdvanceSoundQueue",
+    "Shell.GetRemainingSoundTime",
+    "Shell.PlaySound",
+    "Shell.TextMessage",
+    "VORRadio.CourseDeviation",
+    "VORRadio.DMEDistance",
+    "VORRadio.Frequency",
+    "VORRadio.GSDeviation",
+    "VORRadio.OBS",
+    "VORRadio.ToFrom",
+    "World.AircraftByID",
+    "World.CurrentFlight"
+   ]
+  },
+  {
+   "id": "priv/Lesson 2",
+   "level": "priv",
+   "ported": true,
+   "source": "FSX",
+   "script": true,
+   "aircraft": "Cessna Skyhawk 172SP",
+   "start": {
+    "lat": 47.447262,
+    "lon": -122.97596,
+    "alt": 5000.12,
+    "onGround": false,
+    "heading": 50.206361
+   },
+   "radios": [
+    {
+     "freq": 118.05,
+     "kind": "COM",
+     "source": "FLT comm2active"
+    },
+    {
+     "freq": 120.75,
+     "kind": "COM",
+     "source": "FLT comm1active"
+    },
+    {
+     "freq": 124.85,
+     "kind": "COM",
+     "source": "FLT comm1standby"
+    },
+    {
+     "freq": 110.5,
+     "kind": "ILS",
+     "source": "FLT nav1standby"
+    },
+    {
+     "freq": 111.1,
+     "kind": "ILS",
+     "source": "FLT nav1active"
+    },
+    {
+     "freq": 206.0,
+     "kind": "NDB",
+     "source": "FLT adfactive"
+    },
+    {
+     "freq": 113.9,
+     "kind": "VOR",
+     "source": "FLT nav2standby"
+    },
+    {
+     "freq": 116.8,
+     "kind": "VOR",
+     "source": "FLT nav2active"
+    }
+   ],
+   "runwayPolygons": [],
+   "points": [],
+   "boundaries": [],
+   "usesMarkers": false,
+   "members": [
+    "Aircraft.AbsoluteAGLAltitude",
+    "Aircraft.ADFRadio",
+    "Aircraft.Bank",
+    "Aircraft.COMRadio",
+    "Aircraft.Engine",
+    "Aircraft.GaugeDisplay",
+    "Aircraft.Heading",
+    "Aircraft.IndicatedAirspeed",
+    "Aircraft.NumEngines",
+    "Aircraft.OnGround",
+    "Aircraft.Pitch",
+    "Aircraft.Position",
+    "Aircraft.PressureAltitude",
+    "Aircraft.VerticalSpeed",
+    "Aircraft.VORRadio",
+    "AutoPilot.Altitude",
+    "AutoPilot.AltitudeHold",
+    "AutoPilot.Heading",
+    "AutoPilot.HeadingHold",
+    "AutoPilot.Master",
+    "AutoPilot.WingLeveler",
+    "Cockpit.EngineController",
+    "Cockpit.FlapsHandlePos",
+    "Cockpit.LandingGearHandlePos",
+    "Cockpit.LandingLightsOn",
+    "Cockpit.ParkingBrakeOn",
+    "Engine.ManifoldPressure",
+    "Engine.N1",
+    "Engine.RPM",
+    "EngineController.CowlFlaps",
+    "EngineController.Mixture",
+    "EngineController.Prop",
+    "EngineController.Throttle",
+    "Flight.ElapsedTime",
+    "Flight.End",
+    "Flight.FlightAnalysis",
+    "Position.Latitude",
+    "Position.Longitude",
+    "Position.MagneticVariation",
+    "Shell.AdvanceSoundQueue",
+    "Shell.GetRemainingSoundTime",
+    "Shell.PlaySound",
+    "Shell.TextMessage",
+    "VORRadio.CourseDeviation",
+    "VORRadio.DMEDistance",
+    "VORRadio.GSDeviation",
+    "VORRadio.OBS",
+    "VORRadio.ToFrom"
+   ]
+  },
+  {
+   "id": "priv/Lesson 3",
+   "level": "priv",
+   "ported": true,
+   "source": "FSX",
+   "script": true,
+   "aircraft": "Cessna Skyhawk 172SP",
+   "start": {
+    "lat": 47.793734,
+    "lon": -122.346829,
+    "alt": 4001.98,
+    "onGround": false,
+    "heading": 17.36309
+   },
+   "radios": [
+    {
+     "freq": 118.05,
+     "kind": "COM",
+     "source": "FLT comm2active"
+    },
+    {
+     "freq": 120.75,
+     "kind": "COM",
+     "source": "FLT comm1active"
+    },
+    {
+     "freq": 124.85,
+     "kind": "COM",
+     "source": "FLT comm1standby"
+    },
+    {
+     "freq": 362.0,
+     "kind": "NDB",
+     "source": "FLT adfactive"
+    },
+    {
+     "freq": 110.6,
+     "kind": "VOR",
+     "source": "FLT nav1active"
+    },
+    {
+     "freq": 111.0,
+     "kind": "VOR",
+     "source": "FLT nav1standby"
+    },
+    {
+     "freq": 113.9,
+     "kind": "VOR",
+     "source": "FLT nav2standby"
+    },
+    {
+     "freq": 116.8,
+     "kind": "VOR",
+     "source": "FLT nav2active"
+    }
+   ],
+   "runwayPolygons": [],
+   "points": [],
+   "boundaries": [],
+   "usesMarkers": false,
+   "members": [
+    "Aircraft.AbsoluteAGLAltitude",
+    "Aircraft.ADFRadio",
+    "Aircraft.Bank",
+    "Aircraft.COMRadio",
+    "Aircraft.Engine",
+    "Aircraft.GaugeDisplay",
+    "Aircraft.Heading",
+    "Aircraft.IndicatedAirspeed",
+    "Aircraft.NumEngines",
+    "Aircraft.OnGround",
+    "Aircraft.Pitch",
+    "Aircraft.Position",
+    "Aircraft.PressureAltitude",
+    "Aircraft.VerticalSpeed",
+    "Aircraft.VORRadio",
+    "AutoPilot.Heading",
+    "AutoPilot.Master",
+    "Cockpit.EngineController",
+    "Cockpit.FlapsHandlePos",
+    "Cockpit.LandingGearHandlePos",
+    "Cockpit.LandingLightsOn",
+    "Cockpit.ParkingBrakeOn",
+    "Engine.ManifoldPressure",
+    "Engine.N1",
+    "Engine.RPM",
+    "EngineController.CowlFlaps",
+    "EngineController.Mixture",
+    "EngineController.Prop",
+    "EngineController.Throttle",
+    "Flight.ElapsedTime",
+    "Flight.End",
+    "Flight.FlightAnalysis",
+    "Position.Latitude",
+    "Position.Longitude",
+    "Position.MagneticVariation",
+    "Shell.AdvanceSoundQueue",
+    "Shell.GetRemainingSoundTime",
+    "Shell.PlaySound",
+    "Shell.TextMessage",
+    "VORRadio.CourseDeviation",
+    "VORRadio.DMEDistance",
+    "VORRadio.GSDeviation",
+    "VORRadio.OBS",
+    "VORRadio.ToFrom"
+   ]
+  },
+  {
+   "id": "priv/Lesson 4",
+   "level": "priv",
+   "ported": true,
+   "source": "FSX",
+   "script": true,
+   "aircraft": "Cessna Skyhawk 172SP",
+   "start": {
+    "lat": 47.499502,
+    "lon": -122.755998,
+    "alt": 442.76,
+    "onGround": true,
+    "heading": -147.256745
+   },
+   "radios": [
+    {
+     "freq": 118.05,
+     "kind": "COM",
+     "source": "FLT comm2active"
+    },
+    {
+     "freq": 120.75,
+     "kind": "COM",
+     "source": "FLT comm1active"
+    },
+    {
+     "freq": 124.85,
+     "kind": "COM",
+     "source": "FLT comm1standby"
+    },
+    {
+     "freq": 111.1,
+     "kind": "ILS",
+     "source": "FLT nav1active"
+    },
+    {
+     "freq": 206.0,
+     "kind": "NDB",
+     "source": "FLT adfactive"
+    },
+    {
+     "freq": 113.9,
+     "kind": "VOR",
+     "source": "FLT nav1standby"
+    },
+    {
+     "freq": 116.8,
+     "kind": "VOR",
+     "source": "FLT nav2active"
+    }
+   ],
+   "runwayPolygons": [
+    [
+     [
+      47.49979,
+      -122.7554
+     ],
+     [
+      47.5,
+      -122.7559
+     ],
+     [
+      47.48573,
+      -122.7695
+     ],
+     [
+      47.48552,
+      -122.769
+     ]
+    ]
+   ],
+   "points": [],
+   "boundaries": [
+    {
+     "axis": "lat",
+     "op": "<",
+     "value": 47.483,
+     "var": "nLat"
+    },
+    {
+     "axis": "lon",
+     "op": ">",
+     "value": -122.758,
+     "var": "nLon"
+    },
+    {
+     "axis": "lat",
+     "op": ">=",
+     "value": 47.485,
+     "var": "nLat"
+    },
+    {
+     "axis": "lat",
+     "op": ">=",
+     "value": 47.502,
+     "var": "nLat"
+    }
+   ],
+   "usesMarkers": false,
+   "members": [
+    "ADFRadio.Bearing",
+    "Aircraft.AbsoluteAGLAltitude",
+    "Aircraft.ADFRadio",
+    "Aircraft.Bank",
+    "Aircraft.COMRadio",
+    "Aircraft.Engine",
+    "Aircraft.GaugeDisplay",
+    "Aircraft.Heading",
+    "Aircraft.IndicatedAirspeed",
+    "Aircraft.NumEngines",
+    "Aircraft.OnGround",
+    "Aircraft.Pitch",
+    "Aircraft.Position",
+    "Aircraft.PressureAltitude",
+    "Aircraft.VerticalSpeed",
+    "Aircraft.VORRadio",
+    "AutoPilot.Heading",
+    "AutoPilot.Master",
+    "Cockpit.EngineController",
+    "Cockpit.FlapsHandlePos",
+    "Cockpit.LandingGearHandlePos",
+    "Cockpit.LandingLightsOn",
+    "Cockpit.ParkingBrakeOn",
+    "Engine.ManifoldPressure",
+    "Engine.N1",
+    "Engine.RPM",
+    "EngineController.CowlFlaps",
+    "EngineController.Mixture",
+    "EngineController.Prop",
+    "EngineController.Throttle",
+    "Flight.ElapsedTime",
+    "Flight.End",
+    "Flight.FlightAnalysis",
+    "Position.Latitude",
+    "Position.Longitude",
+    "Position.MagneticVariation",
+    "Shell.AdvanceSoundQueue",
+    "Shell.GetRemainingSoundTime",
+    "Shell.PlaySound",
+    "Shell.TextMessage",
+    "VORRadio.CourseDeviation",
+    "VORRadio.DMEDistance",
+    "VORRadio.GSDeviation",
+    "VORRadio.OBS",
+    "VORRadio.ToFrom"
+   ]
+  },
+  {
+   "id": "priv/Lesson 5",
+   "level": "priv",
+   "ported": true,
+   "source": "FSX",
+   "script": true,
+   "aircraft": "Cessna Skyhawk 172SP",
+   "start": {
+    "lat": 47.494167,
+    "lon": -122.218,
+    "alt": 35.75,
+    "onGround": true,
+    "heading": 90.636386
+   },
+   "radios": [
+    {
+     "freq": 118.05,
+     "kind": "COM",
+     "source": "FLT comm2active"
+    },
+    {
+     "freq": 120.2,
+     "kind": "COM",
+     "source": "script (expected tuning) KPAETower"
+    },
+    {
+     "freq": 120.75,
+     "kind": "COM",
+     "source": "FLT comm1active"
+    },
+    {
+     "freq": 121.6,
+     "kind": "COM",
+     "source": "script (expected tuning) KRNTGround"
+    },
+    {
+     "freq": 124.7,
+     "kind": "COM",
+     "source": "script (expected tuning) KRNTTower"
+    },
+    {
+     "freq": 124.85,
+     "kind": "COM",
+     "source": "FLT comm2standby"
+    },
+    {
+     "freq": 126.95,
+     "kind": "COM",
+     "source": "script (expected tuning) KRNTATIS"
+    },
+    {
+     "freq": 127.3,
+     "kind": "COM",
+     "source": "FLT comm1standby"
+    },
+    {
+     "freq": 362.0,
+     "kind": "NDB",
+     "source": "FLT adfactive"
+    },
+    {
+     "freq": 110.6,
+     "kind": "VOR",
+     "source": "FLT nav1active"
+    },
+    {
+     "freq": 111.0,
+     "kind": "VOR",
+     "source": "FLT nav1standby"
+    },
+    {
+     "freq": 113.9,
+     "kind": "VOR",
+     "source": "FLT nav2standby"
+    },
+    {
+     "freq": 116.8,
+     "kind": "VOR",
+     "source": "FLT nav2active"
+    }
+   ],
+   "runwayPolygons": [
+    [
+     [
+      47.90642,
+      -122.2719
+     ],
+     [
+      47.90642,
+      -122.2715
+     ],
+     [
+      47.8982,
+      -122.2714
+     ],
+     [
+      47.8982,
+      -122.2718
+     ]
+    ]
+   ],
+   "points": [
+    {
+     "name": "KRNT",
+     "lat": 47.4931389,
+     "lon": -122.21575,
+     "source": "constants"
+    },
+    {
+     "name": "KPAE",
+     "lat": 47.8978,
+     "lon": -122.28528,
+     "source": "constants"
+    },
+    {
+     "name": "kRwy16R",
+     "lat": 47.9225,
+     "lon": -122.28589,
+     "source": "constants"
+    }
+   ],
+   "boundaries": [],
+   "usesMarkers": false,
+   "members": [
+    "Aircraft.AbsoluteAGLAltitude",
+    "Aircraft.ADFRadio",
+    "Aircraft.Bank",
+    "Aircraft.COMRadio",
+    "Aircraft.ComRadio",
+    "Aircraft.Engine",
+    "Aircraft.GaugeDisplay",
+    "Aircraft.Heading",
+    "Aircraft.IndicatedAirspeed",
+    "Aircraft.NumEngines",
+    "Aircraft.OnGround",
+    "Aircraft.Pitch",
+    "Aircraft.Position",
+    "Aircraft.PressureAltitude",
+    "Aircraft.Transponder",
+    "Aircraft.VerticalSpeed",
+    "Aircraft.VORRadio",
+    "AutoPilot.Altitude",
+    "AutoPilot.AltitudeHold",
+    "AutoPilot.Heading",
+    "AutoPilot.HeadingHold",
+    "AutoPilot.Master",
+    "AutoPilot.VerticalSpeed",
+    "Cockpit.ElevatorTrim",
+    "Cockpit.EngineController",
+    "Cockpit.FlapsHandlePos",
+    "Cockpit.LandingGearHandlePos",
+    "Cockpit.LandingLightsOn",
+    "Cockpit.ParkingBrakeOn",
+    "COMRadio.Frequency",
+    "Engine.ManifoldPressure",
+    "Engine.N1",
+    "Engine.RPM",
+    "EngineController.CowlFlaps",
+    "EngineController.Mixture",
+    "EngineController.Prop",
+    "EngineController.Throttle",
+    "Flight.ElapsedTime",
+    "Flight.End",
+    "Flight.FlightAnalysis",
+    "Position.BearingTo",
+    "Position.DistanceTo",
+    "Position.Latitude",
+    "Position.Longitude",
+    "Position.MagneticVariation",
+    "Shell.AdvanceSoundQueue",
+    "Shell.GetRemainingSoundTime",
+    "Shell.PlaySound",
+    "Shell.TextMessage",
+    "Transponder.Transpondercode",
+    "Transponder.TransponderCode",
+    "VORRadio.CourseDeviation",
+    "VORRadio.DMEDistance",
+    "VORRadio.GSDeviation",
+    "VORRadio.OBS",
+    "VORRadio.ToFrom"
+   ]
+  },
+  {
+   "id": "priv/Private Pilot checkride",
+   "level": "priv",
+   "ported": true,
+   "source": "FSX",
+   "script": true,
+   "aircraft": "Cessna Skyhawk 172SP",
+   "start": {
+    "lat": 47.499502,
+    "lon": -122.755998,
+    "alt": 442.76,
+    "onGround": true,
+    "heading": -147.256837
+   },
+   "radios": [
+    {
+     "freq": 118.05,
+     "kind": "COM",
+     "source": "FLT comm2active"
+    },
+    {
+     "freq": 120.75,
+     "kind": "COM",
+     "source": "FLT comm1active"
+    },
+    {
+     "freq": 124.85,
+     "kind": "COM",
+     "source": "FLT comm1standby"
+    },
+    {
+     "freq": 110.9,
+     "kind": "ILS",
+     "source": "FLT nav1active"
+    },
+    {
+     "freq": 362.0,
+     "kind": "NDB",
+     "source": "FLT adfactive"
+    },
+    {
+     "freq": 113.9,
+     "kind": "VOR",
+     "source": "FLT nav1standby"
+    },
+    {
+     "freq": 116.8,
+     "kind": "VOR",
+     "source": "FLT nav2active"
+    }
+   ],
+   "runwayPolygons": [
+    [
+     [
+      47.49979,
+      -122.7554
+     ],
+     [
+      47.5,
+      -122.7559
+     ],
+     [
+      47.48573,
+      -122.7695
+     ],
+     [
+      47.48552,
+      -122.769
+     ]
+    ],
+    [
+     [
+      47.26115,
+      -122.5796
+     ],
+     [
+      47.27474,
+      -122.5772
+     ],
+     [
+      47.2747,
+      -122.5766
+     ],
+     [
+      47.26111,
+      -122.579
+     ]
+    ]
+   ],
+   "points": [
+    {
+     "name": "kRwy35",
+     "lat": 47.2611,
+     "lon": -122.57934,
+     "source": "constants"
+    }
+   ],
+   "boundaries": [],
+   "usesMarkers": false,
+   "members": [
+    "Aircraft.AbsoluteAGLAltitude",
+    "Aircraft.ADFRadio",
+    "Aircraft.Bank",
+    "Aircraft.COMRadio",
+    "Aircraft.Engine",
+    "Aircraft.GaugeDisplay",
+    "Aircraft.Heading",
+    "Aircraft.IndicatedAirspeed",
+    "Aircraft.NumEngines",
+    "Aircraft.OnGround",
+    "Aircraft.Pitch",
+    "Aircraft.Position",
+    "Aircraft.PressureAltitude",
+    "Aircraft.VerticalSpeed",
+    "Aircraft.VORRadio",
+    "AutoPilot.Heading",
+    "AutoPilot.Master",
+    "Cockpit.EngineController",
+    "Cockpit.FlapsHandlePos",
+    "Cockpit.LandingGearHandlePos",
+    "Cockpit.LandingLightsOn",
+    "Cockpit.ParkingBrakeOn",
+    "Engine.ManifoldPressure",
+    "Engine.N1",
+    "Engine.RPM",
+    "EngineController.CowlFlaps",
+    "EngineController.Mixture",
+    "EngineController.Prop",
+    "EngineController.Throttle",
+    "Flight.ElapsedTime",
+    "Flight.End",
+    "Flight.FlightAnalysis",
+    "Position.BearingTo",
+    "Position.DistanceTo",
+    "Position.Latitude",
+    "Position.Longitude",
+    "Position.MagneticVariation",
+    "Shell.AdvanceSoundQueue",
+    "Shell.GetRemainingSoundTime",
+    "Shell.PlaySound",
+    "Shell.TextMessage",
+    "VORRadio.CourseDeviation",
+    "VORRadio.DMEDistance",
+    "VORRadio.GSDeviation",
+    "VORRadio.OBS",
+    "VORRadio.ToFrom"
+   ]
+  },
+  {
+   "id": "priv/lesson 1",
+   "level": "priv",
+   "ported": true,
+   "source": "FSX",
+   "script": true,
+   "aircraft": "Cessna Skyhawk 172SP",
+   "start": {
+    "lat": 47.407131,
+    "lon": -122.778384,
+    "alt": 4517.23,
+    "onGround": false,
+    "heading": 200.0
+   },
+   "radios": [
+    {
+     "freq": 118.05,
+     "kind": "COM",
+     "source": "FLT comm2active"
+    },
+    {
+     "freq": 124.85,
+     "kind": "COM",
+     "source": "FLT comm1standby"
+    },
+    {
+     "freq": 127.3,
+     "kind": "COM",
+     "source": "FLT comm1active"
+    },
+    {
+     "freq": 110.5,
+     "kind": "ILS",
+     "source": "FLT nav1active"
+    },
+    {
+     "freq": 414.0,
+     "kind": "NDB",
+     "source": "FLT adfactive"
+    },
+    {
+     "freq": 113.9,
+     "kind": "VOR",
+     "source": "FLT nav1standby"
+    },
+    {
+     "freq": 116.8,
+     "kind": "VOR",
+     "source": "FLT nav2active"
+    }
+   ],
+   "runwayPolygons": [],
+   "points": [],
+   "boundaries": [],
+   "usesMarkers": false,
+   "members": [
+    "Aircraft.AbsoluteAGLAltitude",
+    "Aircraft.ADFRadio",
+    "Aircraft.Bank",
+    "Aircraft.COMRadio",
+    "Aircraft.Engine",
+    "Aircraft.GaugeDisplay",
+    "Aircraft.Heading",
+    "Aircraft.IndicatedAirspeed",
+    "Aircraft.NumEngines",
+    "Aircraft.OnGround",
+    "Aircraft.Pitch",
+    "Aircraft.Position",
+    "Aircraft.PressureAltitude",
+    "Aircraft.VerticalSpeed",
+    "Aircraft.VORRadio",
+    "AutoPilot.Master",
+    "Cockpit.EngineController",
+    "Cockpit.FlapsHandlePos",
+    "Cockpit.LandingGearHandlePos",
+    "Cockpit.LandingLightsOn",
+    "Cockpit.ParkingBrakeOn",
+    "Engine.ManifoldPressure",
+    "Engine.N1",
+    "Engine.RPM",
+    "EngineController.CowlFlaps",
+    "EngineController.Mixture",
+    "EngineController.Prop",
+    "EngineController.Throttle",
+    "Flight.ElapsedTime",
+    "Flight.End",
+    "Flight.FlightAnalysis",
+    "Position.Latitude",
+    "Position.Longitude",
+    "Position.MagneticVariation",
+    "Shell.AdvanceSoundQueue",
+    "Shell.GetRemainingSoundTime",
+    "Shell.PlaySound",
+    "Shell.TextMessage",
+    "VORRadio.CourseDeviation",
+    "VORRadio.DMEDistance",
+    "VORRadio.GSDeviation",
+    "VORRadio.OBS",
+    "VORRadio.ToFrom"
+   ]
+  },
+  {
+   "id": "student/Lesson 1",
+   "level": "student",
+   "ported": true,
+   "source": "FSX",
+   "script": true,
+   "aircraft": "Cessna Skyhawk 172SP",
+   "start": {
+    "lat": 47.386592,
+    "lon": -122.849951,
+    "alt": 5000.12,
+    "onGround": false,
+    "heading": -149.771606
+   },
+   "radios": [
+    {
+     "freq": 118.05,
+     "kind": "COM",
+     "source": "FLT comm2active"
+    },
+    {
+     "freq": 120.75,
+     "kind": "COM",
+     "source": "FLT comm1active"
+    },
+    {
+     "freq": 124.85,
+     "kind": "COM",
+     "source": "FLT comm2standby"
+    },
+    {
+     "freq": 127.3,
+     "kind": "COM",
+     "source": "FLT comm1standby"
+    },
+    {
+     "freq": 110.5,
+     "kind": "ILS",
+     "source": "FLT nav1standby"
+    },
+    {
+     "freq": 206.0,
+     "kind": "NDB",
+     "source": "FLT adfactive"
+    },
+    {
+     "freq": 113.4,
+     "kind": "VOR",
+     "source": "FLT nav2active"
+    },
+    {
+     "freq": 113.9,
+     "kind": "VOR",
+     "source": "FLT nav2standby"
+    },
+    {
+     "freq": 116.8,
+     "kind": "VOR",
+     "source": "FLT nav1active"
+    }
+   ],
+   "runwayPolygons": [],
+   "points": [],
+   "boundaries": [],
+   "usesMarkers": false,
+   "members": [
+    "Aircraft.AbsoluteAGLAltitude",
+    "Aircraft.ADFRadio",
+    "Aircraft.Bank",
+    "Aircraft.COMRadio",
+    "Aircraft.Engine",
+    "Aircraft.GaugeDisplay",
+    "Aircraft.Heading",
+    "Aircraft.IndicatedAirspeed",
+    "Aircraft.NumEngines",
+    "Aircraft.OnGround",
+    "Aircraft.Pitch",
+    "Aircraft.Position",
+    "Aircraft.PressureAltitude",
+    "Aircraft.VerticalSpeed",
+    "Aircraft.VORRadio",
+    "AutoPilot.Altitude",
+    "AutoPilot.AltitudeHold",
+    "AutoPilot.AttitudeHold",
+    "AutoPilot.Master",
+    "Cockpit.ElevatorTrim",
+    "Cockpit.EngineController",
+    "Cockpit.FlapsHandlePos",
+    "Cockpit.LandingGearHandlePos",
+    "Cockpit.LandingLightsOn",
+    "Cockpit.ParkingBrakeOn",
+    "Engine.ManifoldPressure",
+    "Engine.N1",
+    "Engine.RPM",
+    "EngineController.CowlFlaps",
+    "EngineController.Mixture",
+    "EngineController.Prop",
+    "EngineController.Throttle",
+    "Flight.ElapsedTime",
+    "Flight.End",
+    "Flight.FlightAnalysis",
+    "Position.Latitude",
+    "Position.Longitude",
+    "Position.MagneticVariation",
+    "Shell.AdvanceSoundQueue",
+    "Shell.GetRemainingSoundTime",
+    "Shell.PlaySound",
+    "Shell.TextMessage",
+    "VORRadio.CourseDeviation",
+    "VORRadio.DMEDistance",
+    "VORRadio.GSDeviation",
+    "VORRadio.OBS",
+    "VORRadio.ToFrom"
+   ]
+  },
+  {
+   "id": "student/Lesson 2",
+   "level": "student",
+   "ported": true,
+   "source": "FSX",
+   "script": true,
+   "aircraft": "Cessna Skyhawk 172SP",
+   "start": {
+    "lat": 47.442971,
+    "lon": -122.761321,
+    "alt": 4997.39,
+    "onGround": false,
+    "heading": -70.011008
+   },
+   "radios": [
+    {
+     "freq": 118.05,
+     "kind": "COM",
+     "source": "FLT comm2active"
+    },
+    {
+     "freq": 120.75,
+     "kind": "COM",
+     "source": "FLT comm1active"
+    },
+    {
+     "freq": 124.85,
+     "kind": "COM",
+     "source": "FLT comm2standby"
+    },
+    {
+     "freq": 127.3,
+     "kind": "COM",
+     "source": "FLT comm1standby"
+    },
+    {
+     "freq": 206.0,
+     "kind": "NDB",
+     "source": "FLT adfactive"
+    },
+    {
+     "freq": 110.6,
+     "kind": "VOR",
+     "source": "FLT nav2standby"
+    },
+    {
+     "freq": 113.4,
+     "kind": "VOR",
+     "source": "FLT nav2active"
+    },
+    {
+     "freq": 116.8,
+     "kind": "VOR",
+     "source": "FLT nav1active"
+    }
+   ],
+   "runwayPolygons": [],
+   "points": [],
+   "boundaries": [],
+   "usesMarkers": false,
+   "members": [
+    "Aircraft.AbsoluteAGLAltitude",
+    "Aircraft.ADFRadio",
+    "Aircraft.Bank",
+    "Aircraft.COMRadio",
+    "Aircraft.Engine",
+    "Aircraft.GaugeDisplay",
+    "Aircraft.Heading",
+    "Aircraft.IndicatedAirspeed",
+    "Aircraft.NumEngines",
+    "Aircraft.OnGround",
+    "Aircraft.Pitch",
+    "Aircraft.Position",
+    "Aircraft.PressureAltitude",
+    "Aircraft.VerticalSpeed",
+    "Aircraft.VORRadio",
+    "AutoPilot.Heading",
+    "AutoPilot.HeadingHold",
+    "AutoPilot.Master",
+    "AutoPilot.WingLeveler",
+    "Cockpit.ElevatorTrim",
+    "Cockpit.EngineController",
+    "Cockpit.FlapsHandlePos",
+    "Cockpit.LandingGearHandlePos",
+    "Cockpit.LandingLightsOn",
+    "Cockpit.ParkingBrakeOn",
+    "Engine.ManifoldPressure",
+    "Engine.N1",
+    "Engine.RPM",
+    "EngineController.CowlFlaps",
+    "EngineController.Mixture",
+    "EngineController.Prop",
+    "EngineController.Throttle",
+    "Flight.ElapsedTime",
+    "Flight.End",
+    "Flight.FlightAnalysis",
+    "Position.Latitude",
+    "Position.Longitude",
+    "Position.MagneticVariation",
+    "Shell.AdvanceSoundQueue",
+    "Shell.GetRemainingSoundTime",
+    "Shell.PlaySound",
+    "Shell.TextMessage",
+    "VORRadio.CourseDeviation",
+    "VORRadio.DMEDistance",
+    "VORRadio.GSDeviation",
+    "VORRadio.OBS",
+    "VORRadio.ToFrom"
+   ]
+  },
+  {
+   "id": "student/Lesson 3",
+   "level": "student",
+   "ported": true,
+   "source": "FSX",
+   "script": true,
+   "aircraft": "Cessna Skyhawk 172SP",
+   "start": {
+    "lat": 47.438867,
+    "lon": -122.797137,
+    "alt": 2999.33,
+    "onGround": false,
+    "heading": 10.0
+   },
+   "radios": [
+    {
+     "freq": 118.05,
+     "kind": "COM",
+     "source": "FLT comm2active"
+    },
+    {
+     "freq": 120.75,
+     "kind": "COM",
+     "source": "FLT comm1active"
+    },
+    {
+     "freq": 124.85,
+     "kind": "COM",
+     "source": "FLT comm1standby"
+    },
+    {
+     "freq": 110.5,
+     "kind": "ILS",
+     "source": "FLT nav1standby"
+    },
+    {
+     "freq": 111.1,
+     "kind": "ILS",
+     "source": "FLT nav1active"
+    },
+    {
+     "freq": 206.0,
+     "kind": "NDB",
+     "source": "FLT adfactive"
+    },
+    {
+     "freq": 113.9,
+     "kind": "VOR",
+     "source": "FLT nav2standby"
+    },
+    {
+     "freq": 116.8,
+     "kind": "VOR",
+     "source": "FLT nav2active"
+    }
+   ],
+   "runwayPolygons": [],
+   "points": [],
+   "boundaries": [],
+   "usesMarkers": false,
+   "members": [
+    "Aircraft.AbsoluteAGLAltitude",
+    "Aircraft.ADFRadio",
+    "Aircraft.Bank",
+    "Aircraft.COMRadio",
+    "Aircraft.Engine",
+    "Aircraft.GaugeDisplay",
+    "Aircraft.Heading",
+    "Aircraft.IndicatedAirspeed",
+    "Aircraft.NumEngines",
+    "Aircraft.OnGround",
+    "Aircraft.Pitch",
+    "Aircraft.Position",
+    "Aircraft.PressureAltitude",
+    "Aircraft.VerticalSpeed",
+    "Aircraft.VORRadio",
+    "AutoPilot.AirSpeedHold",
+    "AutoPilot.Altitude",
+    "AutoPilot.AltitudeHold",
+    "AutoPilot.Heading",
+    "AutoPilot.HeadingHold",
+    "AutoPilot.Master",
+    "AutoPilot.VerticalSpeed",
+    "Cockpit.ElevatorTrim",
+    "Cockpit.EngineController",
+    "Cockpit.FlapsHandlePos",
+    "Cockpit.LandingGearHandlePos",
+    "Cockpit.LandingLightsOn",
+    "Cockpit.ParkingBrakeOn",
+    "Engine.ManifoldPressure",
+    "Engine.N1",
+    "Engine.RPM",
+    "EngineController.CowlFlaps",
+    "EngineController.Mixture",
+    "EngineController.Prop",
+    "EngineController.Throttle",
+    "Flight.ElapsedTime",
+    "Flight.End",
+    "Flight.FlightAnalysis",
+    "Position.Latitude",
+    "Position.Longitude",
+    "Position.MagneticVariation",
+    "Shell.AdvanceSoundQueue",
+    "Shell.GetRemainingSoundTime",
+    "Shell.PlaySound",
+    "Shell.TextMessage",
+    "VORRadio.CourseDeviation",
+    "VORRadio.DMEDistance",
+    "VORRadio.GSDeviation",
+    "VORRadio.OBS",
+    "VORRadio.ToFrom"
+   ]
+  },
+  {
+   "id": "student/Lesson 4",
+   "level": "student",
+   "ported": true,
+   "source": "FSX",
+   "script": true,
+   "aircraft": "Cessna Skyhawk 172SP",
+   "start": {
+    "lat": 47.317452,
+    "lon": -122.855636,
+    "alt": 4001.98,
+    "onGround": false,
+    "heading": -159.864825
+   },
+   "radios": [
+    {
+     "freq": 118.05,
+     "kind": "COM",
+     "source": "FLT comm2active"
+    },
+    {
+     "freq": 120.75,
+     "kind": "COM",
+     "source": "FLT comm1active"
+    },
+    {
+     "freq": 124.85,
+     "kind": "COM",
+     "source": "FLT comm1standby"
+    },
+    {
+     "freq": 362.0,
+     "kind": "NDB",
+     "source": "FLT adfactive"
+    },
+    {
+     "freq": 110.6,
+     "kind": "VOR",
+     "source": "FLT nav1active"
+    },
+    {
+     "freq": 113.9,
+     "kind": "VOR",
+     "source": "FLT nav1standby"
+    },
+    {
+     "freq": 116.8,
+     "kind": "VOR",
+     "source": "FLT nav2active"
+    }
+   ],
+   "runwayPolygons": [],
+   "points": [],
+   "boundaries": [],
+   "usesMarkers": false,
+   "members": [
+    "Aircraft.AbsoluteAGLAltitude",
+    "Aircraft.ADFRadio",
+    "Aircraft.Autopilot",
+    "Aircraft.Bank",
+    "Aircraft.Cockpit",
+    "Aircraft.COMRadio",
+    "Aircraft.Engine",
+    "Aircraft.GaugeDisplay",
+    "Aircraft.Heading",
+    "Aircraft.IndicatedAirspeed",
+    "Aircraft.NumEngines",
+    "Aircraft.OnGround",
+    "Aircraft.Pitch",
+    "Aircraft.Position",
+    "Aircraft.PressureAltitude",
+    "Aircraft.VerticalSpeed",
+    "Aircraft.VORRadio",
+    "AutoPilot.AltitudeHold",
+    "AutoPilot.Master",
+    "AutoPilot.WingLeveler",
+    "Cockpit.ElevatorTrim",
+    "Cockpit.EngineController",
+    "Cockpit.FlapsHandlePos",
+    "Cockpit.LandingGearHandlePos",
+    "Cockpit.LandingLightsOn",
+    "Cockpit.ParkingBrakeOn",
+    "Engine.ManifoldPressure",
+    "Engine.N1",
+    "Engine.RPM",
+    "EngineController.CowlFlaps",
+    "EngineController.Mixture",
+    "EngineController.Prop",
+    "EngineController.Throttle",
+    "Flight.ElapsedTime",
+    "Flight.End",
+    "Flight.FlightAnalysis",
+    "Position.Latitude",
+    "Position.Longitude",
+    "Position.MagneticVariation",
+    "Shell.AdvanceSoundQueue",
+    "Shell.GetRemainingSoundTime",
+    "Shell.PlaySound",
+    "Shell.TextMessage",
+    "VORRadio.CourseDeviation",
+    "VORRadio.DMEDistance",
+    "VORRadio.GSDeviation",
+    "VORRadio.OBS",
+    "VORRadio.ToFrom",
+    "World.AircraftByID",
+    "World.CurrentFlight"
+   ]
+  },
+  {
+   "id": "student/Lesson 5",
+   "level": "student",
+   "ported": true,
+   "source": "FSX",
+   "script": true,
+   "aircraft": "Cessna Skyhawk 172SP",
+   "start": {
+    "lat": 47.497333,
+    "lon": -122.758883,
+    "alt": 442.06,
+    "onGround": true,
+    "heading": 121.039781
+   },
+   "radios": [
+    {
+     "freq": 118.05,
+     "kind": "COM",
+     "source": "FLT comm2active"
+    },
+    {
+     "freq": 120.75,
+     "kind": "COM",
+     "source": "FLT comm1active"
+    },
+    {
+     "freq": 124.85,
+     "kind": "COM",
+     "source": "FLT comm1standby"
+    },
+    {
+     "freq": 111.1,
+     "kind": "ILS",
+     "source": "FLT nav1active"
+    },
+    {
+     "freq": 206.0,
+     "kind": "NDB",
+     "source": "FLT adfactive"
+    },
+    {
+     "freq": 113.9,
+     "kind": "VOR",
+     "source": "FLT nav1standby"
+    },
+    {
+     "freq": 116.8,
+     "kind": "VOR",
+     "source": "FLT nav2active"
+    }
+   ],
+   "runwayPolygons": [
+    [
+     [
+      47.49979,
+      -122.7554
+     ],
+     [
+      47.5,
+      -122.7559
+     ],
+     [
+      47.48573,
+      -122.7695
+     ],
+     [
+      47.48552,
+      -122.769
+     ]
+    ]
+   ],
+   "points": [],
+   "boundaries": [],
+   "usesMarkers": false,
+   "members": [
+    "Aircraft.AbsoluteAGLAltitude",
+    "Aircraft.ADFRadio",
+    "Aircraft.Bank",
+    "Aircraft.COMRadio",
+    "Aircraft.Engine",
+    "Aircraft.GaugeDisplay",
+    "Aircraft.Heading",
+    "Aircraft.IndicatedAirspeed",
+    "Aircraft.NumEngines",
+    "Aircraft.OnGround",
+    "Aircraft.Pitch",
+    "Aircraft.Position",
+    "Aircraft.PressureAltitude",
+    "Aircraft.VerticalSpeed",
+    "Aircraft.VORRadio",
+    "AutoPilot.Master",
+    "Cockpit.ElevatorTrim",
+    "Cockpit.EngineController",
+    "Cockpit.FlapsHandlePos",
+    "Cockpit.LandingGearHandlePos",
+    "Cockpit.LandingLightsOn",
+    "Cockpit.ParkingBrakeOn",
+    "Engine.ManifoldPressure",
+    "Engine.N1",
+    "Engine.RPM",
+    "EngineController.CowlFlaps",
+    "EngineController.Mixture",
+    "EngineController.Prop",
+    "EngineController.Throttle",
+    "Flight.ElapsedTime",
+    "Flight.End",
+    "Flight.FlightAnalysis",
+    "Position.Latitude",
+    "Position.Longitude",
+    "Position.MagneticVariation",
+    "Shell.AdvanceSoundQueue",
+    "Shell.GetRemainingSoundTime",
+    "Shell.PlaySound",
+    "Shell.TextMessage",
+    "VORRadio.CourseDeviation",
+    "VORRadio.DMEDistance",
+    "VORRadio.GSDeviation",
+    "VORRadio.OBS",
+    "VORRadio.ToFrom"
+   ]
+  },
+  {
+   "id": "student/lesson 6a",
+   "level": "student",
+   "ported": true,
+   "source": "FSX",
+   "script": true,
+   "aircraft": "Cessna Skyhawk 172SP",
+   "start": {
+    "lat": 47.570833,
+    "lon": -122.688264,
+    "alt": 2115.0,
+    "onGround": false,
+    "heading": -148.743053
+   },
+   "radios": [
+    {
+     "freq": 118.05,
+     "kind": "COM",
+     "source": "FLT comm2active"
+    },
+    {
+     "freq": 120.75,
+     "kind": "COM",
+     "source": "FLT comm1active"
+    },
+    {
+     "freq": 124.85,
+     "kind": "COM",
+     "source": "FLT comm1standby"
+    },
+    {
+     "freq": 110.5,
+     "kind": "ILS",
+     "source": "FLT nav1standby"
+    },
+    {
+     "freq": 111.1,
+     "kind": "ILS",
+     "source": "FLT nav1active"
+    },
+    {
+     "freq": 206.0,
+     "kind": "NDB",
+     "source": "FLT adfactive"
+    },
+    {
+     "freq": 113.9,
+     "kind": "VOR",
+     "source": "FLT nav2standby"
+    },
+    {
+     "freq": 116.8,
+     "kind": "VOR",
+     "source": "FLT nav2active"
+    }
+   ],
+   "runwayPolygons": [
+    [
+     [
+      47.49979,
+      -122.7554
+     ],
+     [
+      47.5,
+      -122.7559
+     ],
+     [
+      47.48573,
+      -122.7695
+     ],
+     [
+      47.48552,
+      -122.769
+     ]
+    ]
+   ],
+   "points": [
+    {
+     "name": "kPWT",
+     "lat": 47.499,
+     "lon": -122.75564,
+     "source": "constants"
+    }
+   ],
+   "boundaries": [],
+   "usesMarkers": false,
+   "members": [
+    "Aircraft.AbsoluteAGLAltitude",
+    "Aircraft.ADFRadio",
+    "Aircraft.Bank",
+    "Aircraft.COMRadio",
+    "Aircraft.Engine",
+    "Aircraft.GaugeDisplay",
+    "Aircraft.Heading",
+    "Aircraft.IndicatedAirspeed",
+    "Aircraft.NumEngines",
+    "Aircraft.OnGround",
+    "Aircraft.Pitch",
+    "Aircraft.Position",
+    "Aircraft.PressureAltitude",
+    "Aircraft.VerticalSpeed",
+    "Aircraft.VORRadio",
+    "AutoPilot.AltitudeHold",
+    "AutoPilot.AttitudeHold",
+    "AutoPilot.GlideSlopeHold",
+    "AutoPilot.Master",
+    "Cockpit.EngineController",
+    "Cockpit.FlapsHandlePos",
+    "Cockpit.LandingGearHandlePos",
+    "Cockpit.LandingLightsOn",
+    "Cockpit.ParkingBrakeOn",
+    "Engine.ManifoldPressure",
+    "Engine.N1",
+    "Engine.RPM",
+    "EngineController.CowlFlaps",
+    "EngineController.Mixture",
+    "EngineController.Prop",
+    "EngineController.Throttle",
+    "Flight.ElapsedTime",
+    "Flight.End",
+    "Flight.FlightAnalysis",
+    "Position.DistanceTo",
+    "Position.Latitude",
+    "Position.Longitude",
+    "Position.MagneticVariation",
+    "Shell.AdvanceSoundQueue",
+    "Shell.GetRemainingSoundTime",
+    "Shell.PlaySound",
+    "Shell.TextMessage",
+    "VORRadio.CourseDeviation",
+    "VORRadio.DMEDistance",
+    "VORRadio.GSDeviation",
+    "VORRadio.OBS",
+    "VORRadio.ToFrom"
+   ]
+  },
+  {
+   "id": "student/lesson 6b",
+   "level": "student",
+   "ported": true,
+   "source": "FSX",
+   "script": true,
+   "aircraft": "Cessna Skyhawk 172SP",
+   "start": {
+    "lat": 47.570833,
+    "lon": -122.688264,
+    "alt": 2115.0,
+    "onGround": false,
+    "heading": -148.743053
+   },
+   "radios": [
+    {
+     "freq": 118.05,
+     "kind": "COM",
+     "source": "FLT comm2active"
+    },
+    {
+     "freq": 120.75,
+     "kind": "COM",
+     "source": "FLT comm1active"
+    },
+    {
+     "freq": 124.85,
+     "kind": "COM",
+     "source": "FLT comm1standby"
+    },
+    {
+     "freq": 110.5,
+     "kind": "ILS",
+     "source": "FLT nav1standby"
+    },
+    {
+     "freq": 111.1,
+     "kind": "ILS",
+     "source": "FLT nav1active"
+    },
+    {
+     "freq": 206.0,
+     "kind": "NDB",
+     "source": "FLT adfactive"
+    },
+    {
+     "freq": 113.9,
+     "kind": "VOR",
+     "source": "FLT nav2standby"
+    },
+    {
+     "freq": 116.8,
+     "kind": "VOR",
+     "source": "FLT nav2active"
+    }
+   ],
+   "runwayPolygons": [
+    [
+     [
+      47.49979,
+      -122.7554
+     ],
+     [
+      47.5,
+      -122.7559
+     ],
+     [
+      47.48573,
+      -122.7695
+     ],
+     [
+      47.48552,
+      -122.769
+     ]
+    ]
+   ],
+   "points": [
+    {
+     "name": "kPWT",
+     "lat": 47.499,
+     "lon": -122.75564,
+     "source": "constants"
+    }
+   ],
+   "boundaries": [],
+   "usesMarkers": false,
+   "members": [
+    "Aircraft.AbsoluteAGLAltitude",
+    "Aircraft.ADFRadio",
+    "Aircraft.Bank",
+    "Aircraft.COMRadio",
+    "Aircraft.Engine",
+    "Aircraft.GaugeDisplay",
+    "Aircraft.Heading",
+    "Aircraft.IndicatedAirspeed",
+    "Aircraft.NumEngines",
+    "Aircraft.OnGround",
+    "Aircraft.Pitch",
+    "Aircraft.Position",
+    "Aircraft.PressureAltitude",
+    "Aircraft.VerticalSpeed",
+    "Aircraft.VORRadio",
+    "AutoPilot.AltitudeHold",
+    "AutoPilot.ApproachHold",
+    "AutoPilot.AttitudeHold",
+    "AutoPilot.GlideSlopeHold",
+    "AutoPilot.Master",
+    "AutoPilot.NavHold",
+    "Cockpit.EngineController",
+    "Cockpit.FlapsHandlePos",
+    "Cockpit.LandingGearHandlePos",
+    "Cockpit.LandingLightsOn",
+    "Cockpit.ParkingBrakeOn",
+    "Engine.ManifoldPressure",
+    "Engine.N1",
+    "Engine.RPM",
+    "EngineController.CowlFlaps",
+    "EngineController.Mixture",
+    "EngineController.Prop",
+    "EngineController.Throttle",
+    "Flight.ElapsedTime",
+    "Flight.End",
+    "Flight.FlightAnalysis",
+    "Position.DistanceTo",
+    "Position.Latitude",
+    "Position.Longitude",
+    "Position.MagneticVariation",
+    "Shell.AdvanceSoundQueue",
+    "Shell.GetRemainingSoundTime",
+    "Shell.PlaySound",
+    "Shell.TextMessage",
+    "VORRadio.CourseDeviation",
+    "VORRadio.DMEDistance",
+    "VORRadio.GSDeviation",
+    "VORRadio.OBS",
+    "VORRadio.ToFrom"
+   ]
+  },
+  {
+   "id": "student/lesson 7",
+   "level": "student",
+   "ported": true,
+   "source": "FSX",
+   "script": true,
+   "aircraft": "Cessna Skyhawk 172SP",
+   "start": {
+    "lat": 47.499502,
+    "lon": -122.755998,
+    "alt": 442.76,
+    "onGround": true,
+    "heading": -147.256745
+   },
+   "radios": [
+    {
+     "freq": 118.05,
+     "kind": "COM",
+     "source": "FLT comm2active"
+    },
+    {
+     "freq": 120.75,
+     "kind": "COM",
+     "source": "FLT comm1active"
+    },
+    {
+     "freq": 124.85,
+     "kind": "COM",
+     "source": "FLT comm1standby"
+    },
+    {
+     "freq": 111.1,
+     "kind": "ILS",
+     "source": "FLT nav1active"
+    },
+    {
+     "freq": 206.0,
+     "kind": "NDB",
+     "source": "FLT adfactive"
+    },
+    {
+     "freq": 113.9,
+     "kind": "VOR",
+     "source": "FLT nav1standby"
+    },
+    {
+     "freq": 116.8,
+     "kind": "VOR",
+     "source": "FLT nav2active"
+    }
+   ],
+   "runwayPolygons": [
+    [
+     [
+      47.49979,
+      -122.7554
+     ],
+     [
+      47.5,
+      -122.7559
+     ],
+     [
+      47.48573,
+      -122.7695
+     ],
+     [
+      47.48552,
+      -122.769
+     ]
+    ]
+   ],
+   "points": [],
+   "boundaries": [
+    {
+     "axis": "lat",
+     "op": "<=",
+     "value": 47.4833,
+     "var": "nLat"
+    },
+    {
+     "axis": "lat",
+     "op": "<=",
+     "value": 47.4667,
+     "var": "nLat"
+    },
+    {
+     "axis": "lat",
+     "op": "<=",
+     "value": 47.475,
+     "var": "nLat"
+    },
+    {
+     "axis": "lon",
+     "op": ">=",
+     "value": -122.7583,
+     "var": "nLon"
+    },
+    {
+     "axis": "lon",
+     "op": ">=",
+     "value": -122.73,
+     "var": "nLon"
+    },
+    {
+     "axis": "lon",
+     "op": ">=",
+     "value": -122.74,
+     "var": "nLon"
+    },
+    {
+     "axis": "lat",
+     "op": ">",
+     "value": 47.4745,
+     "var": "nLat"
+    },
+    {
+     "axis": "lat",
+     "op": ">=",
+     "value": 47.5,
+     "var": "nLat"
+    },
+    {
+     "axis": "lat",
+     "op": ">",
+     "value": 47.525,
+     "var": "nLat"
+    },
+    {
+     "axis": "lat",
+     "op": ">=",
+     "value": 47.5167,
+     "var": "nLat"
+    },
+    {
+     "axis": "lon",
+     "op": "<=",
+     "value": -122.7266,
+     "var": "nLon"
+    },
+    {
+     "axis": "lon",
+     "op": "<",
+     "value": -122.75,
+     "var": "nLon"
+    },
+    {
+     "axis": "lon",
+     "op": "<=",
+     "value": -122.7417,
+     "var": "nLon"
+    }
+   ],
+   "usesMarkers": false,
+   "members": [
+    "Aircraft.AbsoluteAGLAltitude",
+    "Aircraft.ADFRadio",
+    "Aircraft.Bank",
+    "Aircraft.COMRadio",
+    "Aircraft.Engine",
+    "Aircraft.GaugeDisplay",
+    "Aircraft.Heading",
+    "Aircraft.IndicatedAirspeed",
+    "Aircraft.NumEngines",
+    "Aircraft.OnGround",
+    "Aircraft.Pitch",
+    "Aircraft.Position",
+    "Aircraft.PressureAltitude",
+    "Aircraft.VerticalSpeed",
+    "Aircraft.VORRadio",
+    "AutoPilot.Heading",
+    "AutoPilot.Master",
+    "Cockpit.EngineController",
+    "Cockpit.FlapsHandlePos",
+    "Cockpit.LandingGearHandlePos",
+    "Cockpit.LandingLightsOn",
+    "Cockpit.ParkingBrakeOn",
+    "Engine.ManifoldPressure",
+    "Engine.N1",
+    "Engine.RPM",
+    "EngineController.CowlFlaps",
+    "EngineController.Mixture",
+    "EngineController.Prop",
+    "EngineController.Throttle",
+    "Flight.ElapsedTime",
+    "Flight.End",
+    "Flight.FlightAnalysis",
+    "Position.Latitude",
+    "Position.Longitude",
+    "Position.MagneticVariation",
+    "Shell.AdvanceSoundQueue",
+    "Shell.GetRemainingSoundTime",
+    "Shell.PlaySound",
+    "Shell.TextMessage",
+    "VORRadio.CourseDeviation",
+    "VORRadio.DMEDistance",
+    "VORRadio.GSDeviation",
+    "VORRadio.OBS",
+    "VORRadio.ToFrom"
+   ]
+  }
+ ]
+}
