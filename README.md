@@ -2,7 +2,7 @@
 
 **Rod Machado's flying lessons are back.** The interactive, voice-guided lessons that taught a whole generation to fly in Microsoft Flight Simulator 2002, 2004 and X, rebuilt for **Microsoft Flight Simulator 2024**, with Rod's voice, his checkrides, his certificates and the FSX Learning Center.
 
-![Rod Machado's lesson in MSFS 2024](docs/images/hero.png)
+![Rod Machado's lesson in MSFS 2024](docs/images/hero.jpg)
 
 > Free mod by **matti157**, version **0.9.0**. It contains none of Rod's lessons, voice or texts: the setup takes them from **your own copy of FSX**.
 
@@ -31,14 +31,15 @@
 - **Easy mode**, with wider tolerances, if Rod is too strict.
 - **The look you grew up with**: FSX, FS2004 or FS2002 theme for the setup and the panel, plus a night version.
 
-![Activities menu](docs/images/activities.png)
+![Activities menu](docs/images/activities.jpg)
+
+![Every lesson opens with its own briefing screen](docs/images/pre-briefing.jpg)
 
 | | |
 |---|---|
 | ![Lesson Briefing](docs/images/briefing.png) | ![Flight analysis](docs/images/flight-analysis.png) |
 | ![Logbook and certificates](docs/images/logbook.png) | ![A certificate](docs/images/certificate.png) |
-| ![FSX Learning](docs/images/fsx-learning.png) | ![Charts](docs/images/charts.png) |
-| ![FS2004 theme](docs/images/theme-fs2004.png) | ![FS2002 theme](docs/images/theme-fs2002.png) |
+| ![Charts](docs/images/charts.png) | ![FS2004 theme](docs/images/theme-fs2004.png) |
 | ![The cockpit tablet](docs/images/efb.png) | ![Setup](docs/images/setup.png) |
 
 ---

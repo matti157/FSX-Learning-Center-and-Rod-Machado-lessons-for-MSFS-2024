@@ -436,3 +436,6 @@ FodyWeavers.xsd
 _PackageInt/
 # Screenshots of the original simulators used as references for the themes (not published: Microsoft software)
 msfs/ui-prototype/reference/
+
+# original, uncropped screenshots (the README uses docs/images)
+screenshot-originali/
