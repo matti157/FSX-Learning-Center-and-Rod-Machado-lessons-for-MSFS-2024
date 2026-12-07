@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question or idea to discuss
+    url: https://github.com/matti157/FSX-Learning-Center-and-Rod-Machado-lessons-for-MSFS-2024/discussions
+    about: How to do something, which airplane to use, ideas still to shape... ask in Discussions.
+  - name: Security problem
+    url: https://github.com/matti157/FSX-Learning-Center-and-Rod-Machado-lessons-for-MSFS-2024/security/policy
+    about: Please do not open a public issue for a security problem.

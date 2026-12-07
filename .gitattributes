@@ -1,0 +1,12 @@
+# Binary files: never touched by line-ending conversion or diffs
+*.png binary
+*.jpg binary
+*.ico binary
+*.ttf binary
+*.bgl binary
+*.spb binary
+*.bin binary
+*.gltf -diff
+
+# Language statistics: compiled MSFS packages are not source code
+msfs/**/bin/** linguist-generated

@@ -1,5 +1,10 @@
 # FSX Learning Center and Rod Machado lessons for MSFS 2024
 
+[![Build and test](https://github.com/matti157/FSX-Learning-Center-and-Rod-Machado-lessons-for-MSFS-2024/actions/workflows/build.yml/badge.svg)](https://github.com/matti157/FSX-Learning-Center-and-Rod-Machado-lessons-for-MSFS-2024/actions/workflows/build.yml)
+[![Version](https://img.shields.io/badge/version-0.9.0-blue)](CHANGELOG.md)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+![MSFS 2024](https://img.shields.io/badge/MSFS-2024-0b3d91)
+
 **Rod Machado's flying lessons are back.** The interactive, voice-guided lessons that taught a whole generation to fly in Microsoft Flight Simulator 2002, 2004 and X, rebuilt for **Microsoft Flight Simulator 2024**, with Rod's voice, his checkrides, his certificates and the FSX Learning Center.
 
 ![Rod Machado's lesson in MSFS 2024](docs/images/hero.jpg)
@@ -83,10 +88,11 @@ Bought the C172 Classic or the Baron G58 on the Marketplace, or got them with MS
 
 ## Install
 
-1. **Close MSFS 2024.**
-2. Run **`FsxLearningCenter.Setup.exe`**. The setup is not signed, so Windows SmartScreen may say "unknown publisher": choose *More info → Run anyway*.
-3. Choose where your FSX is (the setup finds it by itself when it can), type your pilot's name for the certificates, and install.
-4. Start MSFS 2024 and open **Activities → FSX Rod Machado**.
+1. Download the [latest release](../../releases/latest).
+2. **Close MSFS 2024.**
+3. Run **`FsxLearningCenter.Setup.exe`**. The setup is not signed, so Windows SmartScreen may say "unknown publisher": choose *More info → Run anyway*.
+4. Choose where your FSX is (the setup finds it by itself when it can), type your pilot's name for the certificates, and install.
+5. Start MSFS 2024 and open **Activities → FSX Rod Machado**.
 
 The setup also installs the **instructor**, the small program that runs Rod's lessons. MSFS 2024 starts it in the background, without windows, and closes it when you quit. You can turn this off in the setup or in the panel (*Commands → Start with MSFS 2024*): then start *FSX Learning Center and Rod Machado lessons for MSFS 2024* from the Start menu before flying a lesson.
 
@@ -106,7 +112,7 @@ Rod expects to be your only instructor. In the MSFS 2024 assistance options, **t
 
 ## Something wrong?
 
-The instructor keeps a log of the last 30 days. In the panel, choose **Commands → Report a problem → Make the zip**, then open an [issue](../../issues) with the zip and a few words: which lesson, at what time, what you did. Your Windows user name and your pilot's name are not in the logs.
+The instructor keeps a log of the last 30 days. In the panel, choose **Commands → Report a problem → Make the zip**, then open an issue with the [*Something does not work* form](../../issues/new?template=bug_report.yml) and attach the zip, with a few words: which lesson, at what time, what you did. If Rod says something that does not match MSFS 2024, use the [*lesson behaves differently* form](../../issues/new?template=lesson_differs.yml). Questions and ideas are welcome in [Discussions](../../discussions). Your Windows user name and your pilot's name are not in the logs.
 
 ### Uninstall
 
@@ -134,7 +140,11 @@ I am a programmer and analyst. I built this mod in about three and a half weeks,
 - Map tiles © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors.
 - Built with .NET, SkiaSharp, DiscUtils and Microsoft WebView2.
 
-For developers: see [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md).
+For developers: see [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md) and [CONTRIBUTING.md](CONTRIBUTING.md). What changed in each version: [CHANGELOG.md](CHANGELOG.md).
+
+## License
+
+The code of the mod is released under the [MIT license](LICENSE). Pictures, fonts and contents of third parties keep their own owners and terms: see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
 ## Legal notice
 

@@ -1,0 +1,51 @@
+name: A lesson behaves differently from FSX
+description: Rod says or checks something that does not match MSFS 2024 (a runway, a frequency, an instrument, the autopilot...).
+title: "[Lesson] "
+labels: ["lesson", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The lessons were written for FSX in 2006. Many differences of MSFS 2024 are already patched or explained in the **FSX differences** tab: have a look there first.
+  - type: input
+    id: lesson
+    attributes:
+      label: Lesson
+      placeholder: "Instrument Lesson 2"
+    validations:
+      required: true
+  - type: textarea
+    id: rod
+    attributes:
+      label: What Rod says or expects
+      description: Copy the sentence from the Messages tab if you can.
+    validations:
+      required: true
+  - type: textarea
+    id: msfs
+    attributes:
+      label: What is different in MSFS 2024
+      description: For example the runway number, the frequency, where the instrument is, what the autopilot does.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Drag here the zip made with *Commands → Report a problem → Make the zip*.
+  - type: dropdown
+    id: airplane
+    attributes:
+      label: Airplane
+      options:
+        - C172 Classic
+        - C172 G1000
+        - Baron G58
+        - 737 MAX 8
+  - type: input
+    id: version
+    attributes:
+      label: Version of the mod
+      placeholder: "0.9.0"
+    validations:
+      required: true

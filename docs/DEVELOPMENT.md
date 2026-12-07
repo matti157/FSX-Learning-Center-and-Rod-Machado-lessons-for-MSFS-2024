@@ -101,3 +101,10 @@ The user's folder is written as `%USERPROFILE%` and the pilot's name as `<pilot>
 - Texts the user sees are in English; the lessons speak the language of the user's FSX.
 - Names: "FSX Learning Center and Rod Machado lessons for MSFS 2024" outside MSFS, "Learning Center" in the toolbar and the panel, "FSX Learning Center" in the tablet, "FSX Rod Machado" in the Activities (`ModInfo`, `LessonCatalog.MenuGroup`).
 - The version is in `Directory.Build.props`.
+
+## Continuous integration and contributions
+
+- `.github/workflows/build.yml` builds the solution in Release and runs the tests on Windows at every push and pull request. Without FSX on the runner, the tests that read the real lesson scripts skip themselves: run them on your PC with `FSX_ROOT` set.
+- Dependabot proposes NuGet and GitHub Actions updates once a month.
+- Issue forms are in `.github/ISSUE_TEMPLATE` (bug, lesson that differs from FSX, idea); blank issues are off and questions go to Discussions.
+- Rules for pull requests: [CONTRIBUTING.md](../CONTRIBUTING.md). Version history: [CHANGELOG.md](../CHANGELOG.md); the version number is in `Directory.Build.props`.
