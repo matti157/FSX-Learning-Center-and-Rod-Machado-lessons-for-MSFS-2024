@@ -9,7 +9,12 @@
 
 ![Rod Machado's lesson in MSFS 2024](docs/images/hero.jpg)
 
-> Free mod by **matti157**, version **0.9.0**. It contains none of Rod's lessons, voice or texts: the setup takes them from **your own copy of FSX**.
+> [!IMPORTANT]
+> **You need your own copy of Microsoft Flight Simulator X.** This mod does **not** contain or redistribute Rod Machado's lessons, his voice, his texts, the lesson flights, the FSX Learning Center, the certificates, the charts or any other content owned by Microsoft, Rod Machado or Jeppesen. FSX is the **data source**: during the setup the mod reads that content from **your own copy** (Steam Edition, installed FSX, DVD or ISO image), copies it to your PC and converts it for MSFS 2024. It never leaves your PC. No FSX, no lessons.
+>
+> The only pieces of the original games inside the mod are a few interface pictures for the FSX, FS2004 and FS2002 themes (logos, box art, buttons), used as a tribute: see the [legal notice](#legal-notice).
+
+Free mod by **matti157**, version **0.9.0**.
 
 ### Before you take off
 
@@ -53,6 +58,26 @@ So: **not everything will be perfect**. Sometimes Rod may ask for a power settin
 | ![FS2004 theme](docs/images/theme-fs2004.png) | ![FS2002 theme](docs/images/theme-fs2002.png) |
 | ![FSX Learning](docs/images/fsx-learning.png) | ![Charts](docs/images/charts.png) |
 | ![The cockpit tablet](docs/images/efb.png) | ![Setup](docs/images/setup.png) |
+
+---
+
+## The story behind it
+
+I am a programmer and analyst. I built this mod in about three and a half weeks, from 15 November to 8 December 2026, after my 9 hours of daily work... until late at night, and on weekends :) More than 300 commits, two thirds of them between 10 PM and 5 AM. All so that Rod could teach again, in a simulator that deserves him.
+
+### "Isn't this just AI slop?"
+
+Fair question, so here is the honest answer. **Yes, most of the code was typed by an AI** (Claude, by Anthropic). With a full-time job and a few weeks of evenings, it was that or no mod at all.
+
+But slop is what you get when nobody is at the controls. Here somebody was, every night:
+
+- **the decisions were mine**: which road to take every time there were three (and there were always three), what to rebuild and what to leave as Rod wrote it, where a compromise was acceptable and where it was not, the look of every screen;
+- **the limits were mine**: nothing taken from Microsoft's games beyond what your own copy gives you, no tricks on MSFS, no shortcuts on licences, no personal data;
+- **the testing was mine**: lessons flown in MSFS 2024, crashed, flown again, their logs sent back, the fix tried again the next night. The AI does not own a joystick.
+
+Think of it as a very fast co-pilot who never gets tired of reading log files. The captain still decides where the airplane goes, and still takes the blame for a bad landing. Slop does not get its takeoff trim retuned over seven test flights.
+
+**The mod is completely free.** If you like it and want to reward the time it took, you can make a donation with **[paypal.me/matti157](https://www.paypal.me/matti157)**. Thank you!
 
 ---
 
@@ -142,26 +167,6 @@ For now by hand, with MSFS 2024 closed:
 2. delete `FsxLearningCenter_by_matti157` from your `Community2024` folder;
 3. delete `%LOCALAPPDATA%\FsxLearningCenter` (your flights and logbook are there: keep a copy if you want them);
 4. delete *FSX Learning Center and Rod Machado lessons for MSFS 2024* from the Start menu.
-
----
-
-## The story behind it
-
-I am a programmer and analyst. I built this mod in about three and a half weeks, from 15 November to 8 December 2026, after my 9 hours of daily work... until late at night, and on weekends :) More than 300 commits, two thirds of them between 10 PM and 5 AM. All so that Rod could teach again, in a simulator that deserves him.
-
-### "Isn't this just AI slop?"
-
-Fair question, so here is the honest answer. **Yes, most of the code was typed by an AI** (Claude, by Anthropic). With a full-time job and a few weeks of evenings, it was that or no mod at all.
-
-But slop is what you get when nobody is at the controls. Here somebody was, every night:
-
-- **the decisions were mine**: which road to take every time there were three (and there were always three), what to rebuild and what to leave as Rod wrote it, where a compromise was acceptable and where it was not, the look of every screen;
-- **the limits were mine**: nothing taken from Microsoft's games beyond what your own copy gives you, no tricks on MSFS, no shortcuts on licences, no personal data;
-- **the testing was mine**: lessons flown in MSFS 2024, crashed, flown again, their logs sent back, the fix tried again the next night. The AI does not own a joystick.
-
-Think of it as a very fast co-pilot who never gets tired of reading log files. The captain still decides where the airplane goes, and still takes the blame for a bad landing. Slop does not get its takeoff trim retuned over seven test flights.
-
-**The mod is completely free.** If you like it and want to reward the time it took, you can make a donation with **[paypal.me/matti157](https://www.paypal.me/matti157)**. Thank you!
 
 ---
 
