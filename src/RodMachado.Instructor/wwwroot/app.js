@@ -39,15 +39,6 @@
   }
   window.Rml = { clear, k, layout: () => layout(), ui, saveUi };
 
-  // errors of the page in the instructor's console (the MSFS panel has no developer tools)
-  window.addEventListener('error', e => {
-    try {
-      fetch('/api/clientlog?t=' + encodeURIComponent(token), {
-        method: 'POST', body: `${e.message} (${(e.filename || '').split('/').pop()}:${e.lineno})`,
-      });
-    } catch (x) { /* nothing to do */ }
-  });
-
   // ------------------------------------------------------------------ text size
   // MSFS draws the panel at the screen resolution without the Windows scaling a browser applies: in 4K the 13 px text
   // of a browser is tiny. Automatic size: screen height / 1080 inside the panel, 1 in a browser; A-/A+ on top.

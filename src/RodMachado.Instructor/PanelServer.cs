@@ -204,15 +204,6 @@ public sealed class PanelServer : IAsyncDisposable
         });
 
         // script errors of the page (the MSFS panel has no developer tools): in the instructor's console
-        app.MapPost("/api/clientlog", async (HttpContext c) =>
-        {
-            if (!Authorized(c)) return Results.StatusCode(StatusCodes.Status403Forbidden);
-            using var reader = new StreamReader(c.Request.Body);
-            var text = await reader.ReadToEndAsync();
-            log($"command center page: {(text.Length > 300 ? text[..300] : text)}");
-            return Results.Ok();
-        });
-
         // state of the page (tab, text sizes, map view, documentation page...): the MSFS panel forgets everything when
         // it is closed, so it is kept by the instructor (%LOCALAPPDATA%\FsxLearningCenter\ui.json)
         var uiFile = Path.Combine(RodMachado.FsxAssets.UserSettings.DefaultFolder, "ui.json");
@@ -326,9 +317,16 @@ public sealed class PanelServer : IAsyncDisposable
             catch (Exception e) { return Results.Json(new { error = e.Message }); }
         });
         var clientErrors = 0;
-        app.MapPost("/api/clientlog", (HttpContext c, string? msg) =>
+        // errors of the page (the MSFS panel has no developer tools): the message in ?msg=, or in the body. One route only:
+        // two handlers on the same route made every call fail with an ambiguous match (8/12, found by the CI build).
+        app.MapPost("/api/clientlog", async (HttpContext c, string? msg) =>
         {
             if (!Authorized(c)) return Results.StatusCode(StatusCodes.Status403Forbidden);
+            if (string.IsNullOrWhiteSpace(msg))
+            {
+                using var reader = new StreamReader(c.Request.Body);
+                msg = await reader.ReadToEndAsync();
+            }
             // at most 100 lines per run: a script error repeated every second must not fill the log
             if (Interlocked.Increment(ref clientErrors) <= 100 && !string.IsNullOrWhiteSpace(msg))
                 log($"[panel] {msg[..Math.Min(1000, msg.Length)]}");

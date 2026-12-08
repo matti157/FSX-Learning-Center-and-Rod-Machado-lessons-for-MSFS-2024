@@ -136,7 +136,7 @@ public class CommandCenterTests
             if (nLocalizerTolerance == 1) then
             nT = nElapsedTime - nToleranceTimeWarn;
             """;
-        var easy = Difficulty.EasyCheckLibrary(source).Split('\n');
+        var easy = Difficulty.EasyCheckLibrary(source).ReplaceLineEndings("\n").Split('\n');
         Assert.Equal("nSpeedToleranceMax = 5;", easy[0]);
         Assert.Equal("if ((nIASnow - nSpeedTarget) > (nSpeedToleranceMax * 1.25)) then // nSpeedToleranceMax here stays", easy[1]);
         Assert.Equal("if ((nLocalizerTolerance * 1.25) == 1) then", easy[2]);
