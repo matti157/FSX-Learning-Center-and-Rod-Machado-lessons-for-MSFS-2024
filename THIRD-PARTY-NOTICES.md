@@ -23,4 +23,4 @@ Rod Machado's lessons, voice recordings and texts, the FSX Learning Center pages
 | Microsoft.Web.WebView2 | Microsoft (BSD-style) license of the WebView2 SDK |
 | xUnit, coverlet, Microsoft.NET.Test.Sdk (tests only) | Apache-2.0 / MIT |
 
-`SimConnect.dll` and the MSFS 2024 SDK tools are **not** in the repository: each developer uses the copy of their own MSFS 2024 SDK (see [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md)).
+`SimConnect.dll` and the MSFS 2024 SDK tools are **not** in the repository: each developer uses the copy of their own MSFS 2024 SDK (see [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md)). The released setup includes `SimConnect.dll` from the MSFS 2024 SDK (© Microsoft Corporation), which the instructor needs to talk to the simulator.

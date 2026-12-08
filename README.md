@@ -97,11 +97,21 @@ Copying the files over would have taken an afternoon. Making the lessons **work*
 - Runways have been renumbered since 2006 (Bremerton was 01/19 on the charts, it is 02/20 now) and Rod's runway checks had to learn the new numbers.
 - Many NDBs and marker beacons used by the lessons have been switched off in the real world, so they are missing in MSFS 2024. This mod brings them back, at the FSX positions and frequencies, in a small navaid package of its own. Some VORs are received much closer than in FSX (Paine: 60 nm in FSX, about 39 in MSFS 2024), so they got their FSX range back too.
 - The ILS glide slopes are not always the same angle (Paine 16R: 2.80° in FSX, 3.00° today).
-- The weather files of FSX do not exist in MSFS 2024: each lesson now has the weather Rod describes in his briefing.
+
+**Weather, decoded by hand.** FSX saved each lesson's weather in its own binary `.wx` files, undocumented and in three different formats; MSFS 2024 uses XML weather presets that apply to the whole world. The compact formats were decoded byte by byte and checked against the FSX weather dialog, then rewritten as MSFS 2024 presets: altitudes, cloud layers, visibility, wind, temperature and pressure. The big per-station files could not be decoded (and a preset cannot vary from station to station anyway), and in a few lessons the file did not even match what Rod says in the briefing. There the weather was rebuilt from Rod's own words: "mostly cloudy with some rain, low ceilings" became an overcast layer from 1,200 to 6,000 ft with light rain and 4 miles of visibility, "15 knots wind straight down the runway" became exactly that.
 
 **Different airplanes and autopilots.** When Rod takes the controls, the mod flies the real autopilot of each airplane: the KAP 140 of the C172, the GFC 700 of the G1000, the Baron's and the 737's. Figuring out the 737 needed dedicated test probes: its autothrottle engages only if you arm it first and then press SPD (just like the real one), and its APP mode, once on, does not want to switch off. Rod's instruments are also highlighted in the MSFS cockpits, which put them in different places.
 
-**Pieces that simply were not there.** FSX drew the "EFIS hoops" of the ILS lesson with its own graphics engine: this mod has its own 3D model of them. Rod's voice plays through the simulator, with his subtitles, and stops when you press Ctrl+] as in FSX.
+**Pieces that simply were not there.** FSX drew the "EFIS hoops" of the ILS lesson with its own graphics engine: this mod has its own 3D model of them, placed along the approach.
+
+**Digging into the darkest corners of SimConnect.** The easy way would have been an external program that plays Rod's voice from your speakers and shouts at you from a separate window. That is not how FSX did it, so it is not how this mod does it either:
+
+- **Rod speaks through MSFS 2024 itself**, as he did in FSX: his original recordings play through the simulator's own mission dialogs, with his subtitles on screen. To get there the mod ships a small mission script of its own, compiled with the MSFS 2024 SDK, that the instructor drives with SimConnect's `ExecuteAction` and a few local variables. The same channel highlights the instrument Rod is talking about, and stops him mid-sentence when you press Ctrl+], exactly as in FSX.
+- **Ctrl+[ and Ctrl+]** are captured with SimConnect input groups, so the old FSX lesson keys still work.
+- **The 737's buttons are not reachable with the classic simulator events.** The mod lists, reads and presses the airplane's own *input events* (833 of them on the MAX) to drive the MCP, the autothrottle and the speed modes, and to know what is engaged.
+- **The map of Flight analysis is MSFS 2024's world**, not FSX's: airports, runways, VORs, NDBs and ILS localizers and glide slopes are read from the simulator through the facilities API.
+- **Restart, crashes and pauses**: a lesson reloads its own flight, a crash is recognised from the simulator's events, and the lesson starts paused on Rod's briefing until you are ready.
+- **MSFS starts the instructor** in the background and closes it when you quit, and the Learning Center is both a toolbar panel and an app in the cockpit tablet.
 
 **And a lot of testing.** More than 40 targeted fixes to the lesson scripts, each with its reason written down; about 70 hints that tell you where things are in the MSFS cockpits; a "robot student" that flies all the scripted lessons in about a minute, to catch what a fix breaks elsewhere; and many, many real flights in MSFS 2024. Where a fix would have changed an exam, it was **not** made: the checkrides keep Rod's tolerances, and the hints tell you how to meet them. An exam is an exam.
 
@@ -162,12 +172,17 @@ The instructor keeps a log of the last 30 days. In the panel, choose **Commands 
 
 ### Uninstall
 
-For now by hand, with MSFS 2024 closed:
+There is no automatic uninstaller yet. By hand, with **MSFS 2024 closed**:
 
-1. turn off *Commands → Start with MSFS 2024* (or untick it in the setup);
-2. delete `FsxLearningCenter_by_matti157` from your `Community2024` folder;
-3. delete `%LOCALAPPDATA%\FsxLearningCenter` (your flights and logbook are there: keep a copy if you want them);
-4. delete *FSX Learning Center and Rod Machado lessons for MSFS 2024* from the Start menu.
+1. **Take the instructor out of MSFS's startup list.** Open `exe.xml` with Notepad:
+   - Microsoft Store edition: `%LOCALAPPDATA%\Packages\Microsoft.Limitless_8wekyb3d8bbwe\LocalCache\exe.xml`
+   - Steam edition: `%APPDATA%\Microsoft Flight Simulator 2024\exe.xml`
+
+   Delete the whole block from `<Launch.Addon>` to `</Launch.Addon>` whose `<Name>` is *FSX Learning Center and Rod Machado lessons for MSFS 2024 - instructor*, leave everything else as it is, and save. (The setup kept a copy of the file before changing it, `exe.xml.fsxlearningcenter-backup`: restore it only if you installed no other add-on since.)
+2. **Remove the mod's package**: delete the folder `FsxLearningCenter_by_matti157` from `Community2024`. You find `Community2024` next to the `Community` folder, in the packages folder of MSFS 2024 (the `InstalledPackagesPath` line of `UserCfg.opt`, in the same folder as `exe.xml`).
+3. **Remove the instructor and its data**: delete `%LOCALAPPDATA%\FsxLearningCenter`. Your flights, logbook and logs are there: keep a copy if you want them.
+4. **Remove the Start menu shortcut** *FSX Learning Center and Rod Machado lessons for MSFS 2024* (right-click → *Open file location*, then delete it).
+5. Optional: delete `Documents\FSX Learning Center` (your certificates and exports) and `%TEMP%\FsxLearningCenter.Setup` (the setup's temporary files).
 
 ---
 
