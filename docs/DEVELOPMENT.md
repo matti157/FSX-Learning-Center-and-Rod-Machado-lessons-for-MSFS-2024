@@ -52,6 +52,14 @@ On Linux or macOS add `-p:EnableWindowsTargeting=true` (build and tests work; th
 
 Building the setup also builds the instructor: the installer copies it from `src/RodMachado.Instructor/bin/<configuration>/net10.0-windows` (or from an `instructor` folder next to the setup, for a packaged build). Run `FsxLearningCenter.Setup.exe` from `src/RodMachado.Setup/bin/...` to install what you built.
 
+### The package users download
+
+`pwsh tools/publish.ps1` (Windows, with the MSFS 2024 SDK) builds `publish/FsxLearningCenter` and `publish/FsxLearningCenter-<version>.zip`, the file to attach to the GitHub release:
+
+- **.NET is included** (`--self-contained`, `win-x64`): users install nothing. The setup has the .NET 10 desktop runtime; the instructor, in `instructor/`, has its own copy with ASP.NET Core, because the setup copies it alone to `%LOCALAPPDATA%\FsxLearningCenter\app` and MSFS 2024 starts it in the background, where a missing runtime would fail silently.
+- English resources only, no symbols (about 120 MB zipped).
+- The script stops if `SimConnect.dll` or one of the SDK-compiled packages (`msfs/*/bin`, hoops) is missing.
+
 ### Debug and Release
 
 - **Release** (published): the instructor only follows MSFS 2024 (`--auto`), with no developer console and no test aids.

@@ -439,3 +439,6 @@ msfs/ui-prototype/reference/
 
 # original, uncropped screenshots (the README uses docs/images)
 screenshot-originali/
+
+# package built by tools/publish.ps1
+publish/

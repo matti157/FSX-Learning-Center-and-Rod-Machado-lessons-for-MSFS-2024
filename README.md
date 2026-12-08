@@ -77,7 +77,7 @@ But slop is what you get when nobody is at the controls. Here somebody was, ever
 
 Think of it as a very fast co-pilot who never gets tired of reading log files. The captain still decides where the airplane goes, and still takes the blame for a bad landing. Slop does not get its takeoff trim retuned over seven test flights.
 
-**The mod is completely free.** If you like it and want to reward the time it took, you can make a donation with **[paypal.me/matti157](https://www.paypal.me/matti157)**. Thank you!
+**The mod is completely free.** If you like it and want to reward the time it took, you can make a donation on **[paypal.me/matti157](https://www.paypal.me/matti157)**. Thank you!
 
 ---
 
@@ -109,6 +109,7 @@ Copying the files over would have taken an afternoon. Making the lessons **work*
 
 ## What you need
 
+- **Windows 10 or 11, 64-bit.** Nothing else to install: .NET is included in the download.
 - **Microsoft Flight Simulator 2024** on PC. The mod never installs into MSFS 2020.
 - **Your copy of Microsoft Flight Simulator X**, any of:
   - the Steam Edition;
