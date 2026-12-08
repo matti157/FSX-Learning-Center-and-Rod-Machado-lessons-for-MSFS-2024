@@ -1,0 +1,9 @@
+<Project>
+  <!-- Publishing (tools/publish.ps1): symbols are of no use to users, and the native libSkiaSharp.pdb of the SkiaSharp
+       package alone is about 100 MB. Builds are not affected. -->
+  <Target Name="RmlDropSymbolsFromPublish" AfterTargets="ComputeResolvedFilesToPublishList">
+    <ItemGroup>
+      <ResolvedFileToPublish Remove="@(ResolvedFileToPublish)" Condition="'%(Extension)' == '.pdb'" />
+    </ItemGroup>
+  </Target>
+</Project>

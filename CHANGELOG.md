@@ -13,6 +13,6 @@ First public version.
 - Easy mode; FSX, FS2004 and FS2002 themes with night versions.
 - Setup from the FSX Steam Edition, an FSX installation, DVD or ISO image; edition check of MSFS 2024 and of the airplanes.
 - Logs of the last 30 days, zipped from the panel to report problems.
-- .NET 10 included in the download: nothing else to install.
+- One file to download, `FsxLearningCenter.Setup.exe`, with .NET 10 inside: nothing else to install.
 
 [0.9.0]: ../../releases/tag/v0.9.0

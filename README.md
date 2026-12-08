@@ -134,9 +134,9 @@ Bought the C172 Classic or the Baron G58 on the Marketplace, or got them with MS
 
 ## Install
 
-1. Download the [latest release](../../releases/latest).
+1. Download **`FsxLearningCenter.Setup.exe`** from the [latest release](../../releases/latest): one file, everything is inside.
 2. **Close MSFS 2024.**
-3. Run **`FsxLearningCenter.Setup.exe`**. The setup is not signed, so Windows SmartScreen may say "unknown publisher": choose *More info → Run anyway*.
+3. Double-click it. The first start takes a few seconds (the setup unpacks itself). The setup is not signed, so Windows SmartScreen may say "unknown publisher": choose *More info → Run anyway*.
 4. Choose where your FSX is (the setup finds it by itself when it can), type your pilot's name for the certificates, and install.
 5. Start MSFS 2024 and open **Activities → FSX Rod Machado**.
 

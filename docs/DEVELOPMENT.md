@@ -52,13 +52,14 @@ On Linux or macOS add `-p:EnableWindowsTargeting=true` (build and tests work; th
 
 Building the setup also builds the instructor: the installer copies it from `src/RodMachado.Instructor/bin/<configuration>/net10.0-windows` (or from an `instructor` folder next to the setup, for a packaged build). Run `FsxLearningCenter.Setup.exe` from `src/RodMachado.Setup/bin/...` to install what you built.
 
-### The package users download
+### The file users download
 
-`pwsh tools/publish.ps1` (Windows, with the MSFS 2024 SDK) builds `publish/FsxLearningCenter` and `publish/FsxLearningCenter-<version>.zip`, the file to attach to the GitHub release:
+`pwsh tools/publish.ps1` (Windows, with the MSFS 2024 SDK) builds **one file**, `publish/FsxLearningCenter.Setup.exe` (about 120 MB), plus `publish/FsxLearningCenter-<version>.zip` with it inside (for flightsim.to). Users double-click the exe: the setup starts and installs everything.
 
-- **.NET is included** (`--self-contained`, `win-x64`): users install nothing. The setup has the .NET 10 desktop runtime; the instructor, in `instructor/`, has its own copy with ASP.NET Core, because the setup copies it alone to `%LOCALAPPDATA%\FsxLearningCenter\app` and MSFS 2024 starts it in the background, where a missing runtime would fail silently.
-- English resources only, no symbols (about 120 MB zipped).
-- The script stops if `SimConnect.dll` or one of the SDK-compiled packages (`msfs/*/bin`, hoops) is missing.
+- First the instructor is published **self-contained** (`win-x64`, .NET 10 with ASP.NET Core): the setup copies it alone to `%LOCALAPPDATA%\FsxLearningCenter\app`, and MSFS 2024 starts it in the background, where a missing runtime would fail silently.
+- Then the setup is published as a **single self-contained file** (`PublishSingleFile`, `IncludeAllContentForSelfExtract`, compressed) that also bundles the installer's files and the instructor (`InstructorPublishDir`, in `RodMachado.Setup.csproj`). At its first start .NET extracts it to `%TEMP%\.net\FsxLearningCenter.Setup\<hash>` and `AppContext.BaseDirectory` points there, so the code finds `wwwroot`, `bridge`, `panel`, `instructor`... as in a normal build. The setup removes the extractions of older versions.
+- English resources only; symbols are dropped from every publish (`Directory.Build.targets`).
+- The script stops if `SimConnect.dll` or one of the SDK-compiled packages (`msfs/*/bin`, hoops) is missing, or if the setup is not a single file.
 
 ### Debug and Release
 
