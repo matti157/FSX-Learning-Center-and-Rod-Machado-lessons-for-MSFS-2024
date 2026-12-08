@@ -112,7 +112,7 @@ Rod expects to be your only instructor. In the MSFS 2024 assistance options, **t
 
 ## Something wrong?
 
-The instructor keeps a log of the last 30 days. In the panel, choose **Commands → Report a problem → Make the zip**, then open an issue with the [*Something does not work* form](../../issues/new?template=bug_report.yml) and attach the zip, with a few words: which lesson, at what time, what you did. If Rod says something that does not match MSFS 2024, use the [*lesson behaves differently* form](../../issues/new?template=lesson_differs.yml). Questions and ideas are welcome in [Discussions](../../discussions). Your Windows user name and your pilot's name are not in the logs.
+The instructor keeps a log of the last 30 days. In the panel, choose **Commands → Report a problem → Make the zip**, then open an issue with the [*Something does not work* form](../../issues/new?template=1-bug-report.yml) and attach the zip, with a few words: which lesson, at what time, what you did. If Rod says something that does not match MSFS 2024, use the [*lesson behaves differently* form](../../issues/new?template=2-lesson-differs.yml). Questions and ideas are welcome in [Discussions](../../discussions). Your Windows user name and your pilot's name are not in the logs.
 
 ### Uninstall
 
