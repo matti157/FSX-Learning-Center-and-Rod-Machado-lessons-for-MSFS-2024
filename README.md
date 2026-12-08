@@ -11,6 +11,12 @@
 
 > Free mod by **matti157**, version **0.9.0**. It contains none of Rod's lessons, voice or texts: the setup takes them from **your own copy of FSX**.
 
+### Before you take off
+
+Let's be honest from the start: **this was not an easy port**. These lessons were written in 2006 for a different simulator, with different physics, different airplanes, different airports and a world that has changed in twenty years. Rod's scripts expect FSX to answer the way FSX did, and MSFS 2024 has opinions of its own.
+
+So: **not everything will be perfect**. Sometimes Rod may ask for a power setting that feels a bit off, or be stricter (or kinder) than you expect at some point of a lesson. Most of these spots have been found, flown again and patched; the ones that could not be patched are explained in the *FSX differences* tab, and *Easy* mode is there for the rest. If you find a new one, please [tell me](#something-wrong): every report makes the next pilot's lesson better.
+
 ---
 
 ## What you get
@@ -52,13 +58,27 @@
 
 ## Not a simple conversion
 
-The lessons were written for FSX in 2006, for its airplanes, its airports and its radios. Run unchanged in MSFS 2024 they do not work, so this mod rebuilds them with fixes:
+Copying the files over would have taken an afternoon. Making the lessons **work** took weeks of test flights, log files read line by line, and a lot of compromises between "what Rod wrote" and "what MSFS 2024 does". Some examples:
 
-- the lesson scripts run in a new engine, with known bugs of the originals fixed and patches where MSFS 2024 differs (moved runways, faster airplanes, different autopilots);
-- when Rod takes the controls, the real autopilot of each airplane flies (KAP 140, GFC 700, Baron and 737 autopilots);
-- each lesson has the weather Rod describes in his briefing;
-- the instruments Rod points at are highlighted in the MSFS cockpits (C172 Classic, Baron G58, 737 MAX 8);
-- a tab, *FSX differences*, tells you what is different from FSX in every lesson.
+**Different physics.** The flight models of MSFS 2024 are far more detailed than those of FSX, and they do not always agree with Rod's numbers.
+
+- In the Airline Transport lessons Rod says "set about 55% N1" to cruise at 280 knots. The LEAP engines of the 737 MAX 8 need much more N1 than the CFM56 of the FSX 737-800 for the same thrust: at 55% the MAX slowed from 297 to 251 knots in two minutes, and Rod ended the lesson because "you seem to be distracted". The windows Rod checks were widened, flight after flight, until a pilot flying by the book passes.
+- With the FSX takeoff trim the 737 lifted off **by itself** at 95 knots, long before Rod's "rotate". The trim was retuned over seven test flights.
+- The Baron G58 flies different speeds and manifold pressures from the FSX Baron 58, so the checks of the Commercial lessons were adapted to it.
+- When Rod holds the power in FSX, the simulator obeys. In MSFS 2024 your physical throttle lever has a say too: the lessons tell you where to put it before Rod hands the airplane back.
+
+**A different world.**
+
+- Runways have been renumbered since 2006 (Bremerton was 01/19 on the charts, it is 02/20 now) and Rod's runway checks had to learn the new numbers.
+- Many NDBs and marker beacons used by the lessons have been switched off in the real world, so they are missing in MSFS 2024. This mod brings them back, at the FSX positions and frequencies, in a small navaid package of its own. Some VORs are received much closer than in FSX (Paine: 60 nm in FSX, about 39 in MSFS 2024), so they got their FSX range back too.
+- The ILS glide slopes are not always the same angle (Paine 16R: 2.80° in FSX, 3.00° today).
+- The weather files of FSX do not exist in MSFS 2024: each lesson now has the weather Rod describes in his briefing.
+
+**Different airplanes and autopilots.** When Rod takes the controls, the mod flies the real autopilot of each airplane: the KAP 140 of the C172, the GFC 700 of the G1000, the Baron's and the 737's. Figuring out the 737 needed dedicated test probes: its autothrottle engages only if you arm it first and then press SPD (just like the real one), and its APP mode, once on, does not want to switch off. Rod's instruments are also highlighted in the MSFS cockpits, which put them in different places.
+
+**Pieces that simply were not there.** FSX drew the "EFIS hoops" of the ILS lesson with its own graphics engine: this mod has its own 3D model of them. Rod's voice plays through the simulator, with his subtitles, and stops when you press Ctrl+] as in FSX.
+
+**And a lot of testing.** More than 40 targeted fixes to the lesson scripts, each with its reason written down; about 70 hints that tell you where things are in the MSFS cockpits; a "robot student" that flies all the scripted lessons in about a minute, to catch what a fix breaks elsewhere; and many, many real flights in MSFS 2024. Where a fix would have changed an exam, it was **not** made: the checkrides keep Rod's tolerances, and the hints tell you how to meet them. An exam is an exam.
 
 ---
 
@@ -128,6 +148,18 @@ For now by hand, with MSFS 2024 closed:
 ## The story behind it
 
 I am a programmer and analyst. I built this mod in about three and a half weeks, from 15 November to 8 December 2026, after my 9 hours of daily work... until late at night, and on weekends :) More than 300 commits, two thirds of them between 10 PM and 5 AM. All so that Rod could teach again, in a simulator that deserves him.
+
+### "Isn't this just AI slop?"
+
+Fair question, so here is the honest answer. **Yes, most of the code was typed by an AI** (Claude, by Anthropic). With a full-time job and a few weeks of evenings, it was that or no mod at all.
+
+But slop is what you get when nobody is at the controls. Here somebody was, every night:
+
+- **the decisions were mine**: which road to take every time there were three (and there were always three), what to rebuild and what to leave as Rod wrote it, where a compromise was acceptable and where it was not, the look of every screen;
+- **the limits were mine**: nothing taken from Microsoft's games beyond what your own copy gives you, no tricks on MSFS, no shortcuts on licences, no personal data;
+- **the testing was mine**: lessons flown in MSFS 2024, crashed, flown again, their logs sent back, the fix tried again the next night. The AI does not own a joystick.
+
+Think of it as a very fast co-pilot who never gets tired of reading log files. The captain still decides where the airplane goes, and still takes the blame for a bad landing. Slop does not get its takeoff trim retuned over seven test flights.
 
 **The mod is completely free.** If you like it and want to reward the time it took, you can make a donation with **[paypal.me/matti157](https://www.paypal.me/matti157)**. Thank you!
 
