@@ -24,10 +24,21 @@
     <Content Include="wwwroot\**\*" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 
-  <!-- The single exe users download (tools/publish.ps1): the script publishes the instructor first, self-contained, and
-       passes its folder here; it goes into the setup's bundle as "instructor", where InstructorInstall.Source() finds it
-       (with IncludeAllContentForSelfExtract the bundle is extracted to a temporary folder, AppContext.BaseDirectory). -->
-  <ItemGroup Condition="'$(InstructorPublishDir)' != ''">
-    <Content Include="$([MSBuild]::EnsureTrailingSlash('$(InstructorPublishDir)'))**\*" LinkBase="instructor" CopyToOutputDirectory="Never" CopyToPublishDirectory="PreserveNewest" />
+  <!-- The single exe users download (tools/publish.ps1, 8/12): the script passes PayloadDir, a folder with files.zip
+       (wwwroot, bridge, navaids, hoops, panel, charts) and instructor.zip (the self-contained instructor). They are
+       embedded in the setup (Payload.cs unpacks them), so the loose copies of those folders are not published (nor the
+       XML docs of the WebView2 package and the installer's runtimeconfig: the setup runs the installer's code itself). -->
+  <PropertyGroup Condition="'$(PayloadDir)' != ''">
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(PayloadDir)' != ''">
+    <EmbeddedResource Include="$([MSBuild]::EnsureTrailingSlash('$(PayloadDir)'))files.zip" LogicalName="payload.files.zip" />
+    <EmbeddedResource Include="$([MSBuild]::EnsureTrailingSlash('$(PayloadDir)'))instructor.zip" LogicalName="payload.instructor.zip" />
   </ItemGroup>
+  <Target Name="RmlPublishOnlyTheExe" AfterTargets="ComputeResolvedFilesToPublishList" Condition="'$(PayloadDir)' != ''">
+    <ItemGroup>
+      <ResolvedFileToPublish Remove="@(ResolvedFileToPublish)"
+                             Condition="$([System.Text.RegularExpressions.Regex]::IsMatch('%(ResolvedFileToPublish.RelativePath)', '^((wwwroot|bridge|navaids|hoops|panel|charts)[\\/]|[^\\/]+\.xml$|FsxLearningCenter\.Installer\.runtimeconfig\.json$)'))" />
+    </ItemGroup>
+  </Target>
 </Project>

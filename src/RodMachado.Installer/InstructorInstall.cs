@@ -1,4 +1,5 @@
 using System.Diagnostics;
+using System.IO.Compression;
 using RodMachado.FsxAssets;
 using RodMachado.Msfs;
 
@@ -15,12 +16,16 @@ public static class InstructorInstall
     // the instructor's own assembly: there on every build (the .exe launcher only on Windows)
     private const string MainDll = RodMachado.Lessons.ModInfo.Id + ".Instructor.dll";
 
+    /// <summary>The instructor of the published setup: a zip inside the exe (<see cref="Payload"/>).</summary>
+    public const string EmbeddedSource = "the setup (embedded)";
+
     /// <summary>
-    /// The instructor's files: "instructor" next to the installer (the published setup), else the instructor built in the
+    /// The instructor's files: the zip embedded in the published setup, "instructor" next to the installer (the published setup), else the instructor built in the
     /// same repository and configuration (development: src\RodMachado.Instructor\bin\&lt;config&gt;\net10.0-windows).
     /// </summary>
     public static string? Source()
     {
+        if (Payload.HasInstructor) return EmbeddedSource;
         var here = AppContext.BaseDirectory;
         var packaged = Path.Combine(here, "instructor");
         if (File.Exists(Path.Combine(packaged, MainDll))) return packaged;
@@ -47,6 +52,22 @@ public static class InstructorInstall
             if (Directory.Exists(entry)) Folders.Delete(entry); else File.Delete(entry);
         }
         var count = 0;
+        if (source == EmbeddedSource)
+        {
+            using var stream = Payload.OpenInstructor() ?? throw new IOException("the instructor is not in the setup");
+            using var zip = new ZipArchive(stream, ZipArchiveMode.Read);
+            var root = Path.GetFullPath(AppFolder) + Path.DirectorySeparatorChar;
+            foreach (var entry in zip.Entries)
+            {
+                if (entry.FullName.EndsWith('/') || entry.FullName.EndsWith('\\')) continue;
+                var target = Path.GetFullPath(Path.Combine(AppFolder, entry.FullName));
+                if (!target.StartsWith(root, StringComparison.OrdinalIgnoreCase)) continue;
+                Directory.CreateDirectory(Path.GetDirectoryName(target)!);
+                entry.ExtractToFile(target, overwrite: true);
+                count++;
+            }
+            return count;
+        }
         foreach (var file in Directory.EnumerateFiles(source, "*", SearchOption.AllDirectories))
         {
             var relative = Path.GetRelativePath(source, file);

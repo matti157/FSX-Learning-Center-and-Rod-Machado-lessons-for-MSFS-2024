@@ -15,34 +15,10 @@ namespace RodMachado.Setup;
 /// </summary>
 internal static class Program
 {
-    /// <summary>
-    /// The setup users download is one exe (tools/publish.ps1) that .NET extracts at its first start into
-    /// %TEMP%\.net\FsxLearningCenter.Setup\&lt;hash&gt;, about 300 MB: a new version gets a new folder. The folders of the
-    /// other versions are removed here; the one in use (AppContext.BaseDirectory) stays. Nothing happens in a normal build.
-    /// </summary>
-    private static void RemoveOldExtractions()
-    {
-        try
-        {
-            var current = new DirectoryInfo(AppContext.BaseDirectory.TrimEnd(Path.DirectorySeparatorChar));
-            var parent = current.Parent;
-            if (parent is null || parent.Parent is null
-                || !string.Equals(parent.Name, "FsxLearningCenter.Setup", StringComparison.OrdinalIgnoreCase)
-                || !string.Equals(parent.Parent.Name, ".net", StringComparison.OrdinalIgnoreCase)) return;
-            foreach (var old in parent.EnumerateDirectories())
-            {
-                if (string.Equals(old.FullName, current.FullName, StringComparison.OrdinalIgnoreCase)) continue;
-                try { old.Delete(recursive: true); } catch (IOException) { } catch (UnauthorizedAccessException) { }
-            }
-        }
-        catch (Exception e) when (e is IOException or UnauthorizedAccessException or System.Security.SecurityException) { }
-    }
-
     [STAThread]
     private static void Main()
     {
         ApplicationConfiguration.Initialize();
-        RemoveOldExtractions();
         var window = new SetupWindow();
         // the splash of the theme's simulator, as the simulator showed it at start (6/12: FSX dlgsplash.bmp), while
         // WebView2 starts and loads the page in the hidden window
@@ -107,7 +83,7 @@ internal sealed class SplashWindow : Form
     public static SplashWindow? ForTheme(string? theme)
     {
         var name = (theme ?? "FSX").ToLowerInvariant();
-        var file = Path.Combine(AppContext.BaseDirectory, "wwwroot", "img", $"splash_{name}.png");
+        var file = Path.Combine(RodMachado.Installer.Payload.Root, "wwwroot", "img", $"splash_{name}.png");
         return File.Exists(file) && Captions.TryGetValue(name, out var caption) ? new SplashWindow(file, caption) : null;
     }
 
@@ -218,7 +194,7 @@ internal sealed class SetupWindow : Form
         core.Settings.AreDevToolsEnabled = System.Diagnostics.Debugger.IsAttached;
         core.Settings.IsStatusBarEnabled = false;
         core.Settings.AreDefaultContextMenusEnabled = false;
-        core.SetVirtualHostNameToFolderMapping("setup.rml", Path.Combine(AppContext.BaseDirectory, "wwwroot"), CoreWebView2HostResourceAccessKind.Allow);
+        core.SetVirtualHostNameToFolderMapping("setup.rml", Path.Combine(RodMachado.Installer.Payload.Root, "wwwroot"), CoreWebView2HostResourceAccessKind.Allow);
         // handled after the event returns: a modal dialog (the file dialog) opened inside a WebView2 event handler runs a
         // nested message loop that WebView2 does not allow (5/12: the setup ended with 0x80000003 while browsing a network
         // drive in the file dialog)

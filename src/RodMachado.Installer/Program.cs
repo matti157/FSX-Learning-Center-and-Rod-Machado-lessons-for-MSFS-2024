@@ -231,7 +231,7 @@ Console.WriteLine($"Voice clips: {fsx.VoiceClips().Count()}");
 
 // Activities (Activities > Custom content > Learning Center)
 // Navaids missing from the MSFS 2024 navdata: NDBs and marker beacons of the FSX lessons (msfs/navaids)
-var navaids = Path.Combine(AppContext.BaseDirectory, "navaids", "RML_Navaids.bgl");
+var navaids = Path.Combine(Payload.Root, "navaids", "RML_Navaids.bgl");
 if (File.Exists(navaids))
 {
     writer.AddFile(navaids, "scenery/matti157/RML_Navaids.bgl");
@@ -240,8 +240,8 @@ if (File.Exists(navaids))
 else Console.WriteLine("Navaids: not found (NDBs and marker beacons of the lessons missing in MSFS 2024)");
 
 // EFIS hoops of Student 6a (msfs/hoops): the SimObject "RML Hoop", compiled by the developer if available
-var hoopsCompiled = Path.Combine(AppContext.BaseDirectory, "hoops", "compiled");
-var hoopsSource = Path.Combine(AppContext.BaseDirectory, "hoops", "source");
+var hoopsCompiled = Path.Combine(Payload.Root, "hoops", "compiled");
+var hoopsSource = Path.Combine(Payload.Root, "hoops", "source");
 var hoops = Directory.Exists(hoopsCompiled) && Directory.EnumerateFiles(hoopsCompiled, "*", SearchOption.AllDirectories).Any() ? hoopsCompiled
           : Directory.Exists(hoopsSource) ? hoopsSource : null;
 if (hoops is not null)
@@ -301,8 +301,8 @@ else
 }
 settings.C172Aircraft = RodMachado.Lessons.AircraftProfile.C172.Id;
 try { settings.Save(); } catch (IOException ex) { Console.WriteLine($"Settings not saved: {ex.Message}"); }
-var panelSpb = Path.Combine(AppContext.BaseDirectory, "panel", "RodMachadoLessons.spb");
-var panelUi = Path.Combine(AppContext.BaseDirectory, "panel", "html_ui");
+var panelSpb = Path.Combine(Payload.Root, "panel", "RodMachadoLessons.spb");
+var panelUi = Path.Combine(Payload.Root, "panel", "html_ui");
 if (File.Exists(panelSpb) && Directory.Exists(panelUi))
 {
     writer.AddFile(panelSpb, "InGamePanels/RodMachadoLessons.spb");
@@ -316,11 +316,11 @@ if (File.Exists(panelSpb) && Directory.Exists(panelUi))
 else Console.WriteLine("Toolbar panel: not compiled yet (msfs/panel), the command center is in the desktop window and in the browser");
 
 // Mission bridge (developer-compiled RML_Bridge.spb shipped next to the installer, optional)
-var bridgeSpb = Path.Combine(AppContext.BaseDirectory, "bridge", "RML_Bridge.spb");
+var bridgeSpb = Path.Combine(Payload.Root, "bridge", "RML_Bridge.spb");
 Console.WriteLine(File.Exists(bridgeSpb) ? $"Mission bridge: {bridgeSpb}" : "Mission bridge: not found (activities without native audio/highlight)");
 
 // Airports and navaids of MSFS 2024 for the charts in the pictures of the activities (msfs/charts, from the instructor's "chartdata")
-var chartFile = Path.Combine(AppContext.BaseDirectory, "charts", "chartdata.json");
+var chartFile = Path.Combine(Payload.Root, "charts", "chartdata.json");
 var chart = File.Exists(chartFile) ? RodMachado.Lessons.MapData.FromJson(File.ReadAllText(chartFile)) : null;
 Console.WriteLine(chart is null ? "Charts: no data (the pictures show the start only)"
     : $"Charts: {chart.Airports.Count} airports, {chart.Navaids.Count} navaids");
