@@ -142,6 +142,16 @@ Bought the C172 Classic or the Baron G58 on the Marketplace, or got them with MS
 
 ---
 
+## Disclaimer
+
+**Please read this before installing.** This is a free, non-professional project, made by one person in his spare time. It is provided **"as is", without warranty of any kind**, express or implied, as the [MIT license](LICENSE) says.
+
+By installing or using it you accept that **you do so at your own risk**. The author is **not responsible for any damage or loss** of any kind, including but not limited to: problems with Microsoft Flight Simulator 2024 or its settings, add-ons, packages or saved data; problems with your copy of FSX, FS2002 or FS2004; problems with Windows, your computer, its files or your hardware; lost flights, logbooks or certificates. Back up what matters to you (for example your `exe.xml` and your `Community2024` folder) before installing.
+
+It is a training game for a flight simulator: **it does not teach you to fly a real airplane** and it is no substitute for a real flight instructor. And no, it does not cause nuclear explosions, though Rod may raise his voice if you stall on final.
+
+---
+
 ## Install
 
 1. Download **`FsxLearningCenter.Setup.exe`** from the [latest release](../../releases/latest): one file, everything is inside.
@@ -200,6 +210,8 @@ For developers: see [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md) and [CONTRIBUTING
 The code of the mod is released under the [MIT license](LICENSE). Pictures, fonts and contents of third parties keep their own owners and terms: see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
 ## Legal notice
+
+See also the [disclaimer](#disclaimer): the mod comes with no warranty, and you use it at your own risk.
 
 Microsoft Flight Simulator 2002, Microsoft Flight Simulator 2004, Microsoft Flight Simulator X and Microsoft Flight Simulator 2024, their names, logos and box art are trademarks and the exclusive property of Microsoft Corporation. This mod uses some pictures of their interfaces (logos, box art, splash screens, parts of controls) only as a tribute to the beauty of the original games, with no commercial purpose. It is free, and it is not affiliated with, endorsed or sponsored by Microsoft, Asobo Studio or Rod Machado in any way.
 
