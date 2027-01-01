@@ -9,8 +9,8 @@
     <!-- the pictures of the activities (ActivityImages): drawing, and the DejaVu fonts (Bitstream Vera licence) -->
     <PackageReference Include="SkiaSharp" Version="4.159.0" />
     <!-- the FSX disc images read without mounting them (UDF, ISO 9660) -->
-    <PackageReference Include="LTRData.DiscUtils.Udf" Version="1.0.92" />
-    <PackageReference Include="LTRData.DiscUtils.Iso9660" Version="1.0.92" />
+    <PackageReference Include="LTRData.DiscUtils.Udf" Version="1.0.93" />
+    <PackageReference Include="LTRData.DiscUtils.Iso9660" Version="1.0.93" />
     <EmbeddedResource Include="Fonts\*.ttf" LogicalName="Fonts.%(Filename)%(Extension)" />
   </ItemGroup>
 
